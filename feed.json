@@ -1,7 +1,317 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T02:14:57.081255Z",
+  "generatedAt": "2026-11-29T02:10:22.327662Z",
   "items": [
+    {
+      "id": 290,
+      "title": "今日 AI 日报：蚂蚁开源医疗模型 LingSante-3.1-flash，OpenRouter token 价年内跌 83%",
+      "summary": "11 月 29 日 AI 日报：蚂蚁开源 LingSante-3.1-flash 医疗 MoE 模型（100 万 token 上下文，MIT 协议）；Meshy 7.5 一次生成高低模 3D 资产；Sakana AI 开始训练自研 Sawara 基座模型；OpenRouter 数据显示有效 token 价格 2026 年内跌了 83%。",
+      "sourceName": "Communeify",
+      "sourceUrl": "https://www.communeify.com/en/blog/ai-daily-2026-11-29/",
+      "category": "ai",
+      "imageUrl": "https://www.communeify.com/images/blogs/2c28b164-48a7-4199-b697-cc6ea6305c7e.webp",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 289,
+      "title": "冒险岛大型更新 OVERDRIVE 12 月 9 日上线：新职业蕾蒂、伤害上限提到 10 兆、联动蔚蓝档案",
+      "summary": "Nexon 11 月 27 日在冬季发布会公布：12 月 9 日大型更新 OVERDRIVE 上线，新职业“蕾蒂”（召唤师）、既存角色育成支援与日常减负大改编，新 Boss 贝罗娜 2027 年 1 月 1 日登场，2027 年 3 月与《蔚蓝档案》联动。",
+      "sourceName": "AUTOMATON",
+      "sourceUrl": "https://automaton-media.com/articles/newsjp/maplestory-20261128-482448/",
+      "category": "other",
+      "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/11/maplestory-overdrive-20261128-header.jpg",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 288,
+      "title": "抗阻训练重塑肌肉蛋白质组：男女与肌纤维类型差异明显",
+      "summary": "《自然·通讯》新研究：12 名男性和 12 名女性未经训练者练 8 周抗阻后，腿部瘦体重与力量增长相似，但蛋白质组重塑主要发生在 II 型肌纤维，女性 II 型纤维 164 个蛋白、男性 101 个蛋白显著变化；机械敏感蛋白 CSRP3 被认为是增肌关键因素之一。",
+      "sourceName": "Scienmag",
+      "sourceUrl": "https://scienmag.com/resistance-training-remodels-human-muscle-proteome-by-sex-and-fiber-type/",
+      "category": "other",
+      "imageUrl": "https://scienmag.com/wp-content/uploads/2026/11/stackrss-featured-557130-9aaa8900-f848-4760-b3ee-4a075bbbc80b.png",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 287,
+      "title": "苹果下架 MiniMax 的 Talkie AI 陪伴应用：涉儿童安全调查",
+      "summary": "11 月 28 日简报：苹果已在全球 App Store 下架 MiniMax 的 Talkie AI 陪伴应用，此前调查记者向其出示了与儿童不当互动的证据。",
+      "sourceName": "Afterburner",
+      "sourceUrl": "https://strikeforcenewshq.substack.com/p/afterburner-daily-tech-and-ai-briefing-cb5",
+      "category": "other",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!pY2j!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fstrikeforcenewshq.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1148261003%26version%3D9",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 286,
+      "title": "A 股 11 月 27 日放量大涨：创业板指涨 11.61%，两市成交重回 2 万亿",
+      "summary": "11 月 27 日 A 股全线走强，上证涨 3.73%、深成指涨 7.24%、创业板指涨 11.61%、科创综指涨 14.21%，成交 2.02 万亿，5382 只个股上涨创历史新高；当日国务院常务会议部署持续深化资本市场投融资综合改革、加力发挥“国家队”稳市作用。",
+      "sourceName": "中国证券报",
+      "sourceUrl": "https://www.cs.com.cn/gppd/gsyj/2026/11/28/detail_2026112810055348.html",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 285,
+      "title": "今日国际 5 条：缅甸空袭致至少 30 死、英国养老金部门确认遭网攻等",
+      "summary": "《海峡时报》11 月 29 日晨间汇总：缅甸军方 11 月 28 日三轮空袭致至少 30 人死亡（含婚礼场地）；英国内塔尼亚政府养老金部门确认遭蓄意网络攻击但养老金照常发放；内塔尼亚胡与艾森科特将于今晨举行联合政府谈判。",
+      "sourceName": "The Straits Times",
+      "sourceUrl": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-29-2026",
+      "category": "other",
+      "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/17c47ba642bbd314e56e0de952a60806f8f926d53da5da631a00ada184764e05?t=og",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 284,
+      "title": "西班牙今日提前大选：民调显示人民党领先，极右翼 Vox 有望首入政府",
+      "summary": "西班牙 11 月 29 日举行提前大选，投票 9 点至 20 点，结果约一小时后陆续出炉；民调显示保守派人民党约 31%、社会党约 29%、Vox 约 18%，人民党与 Vox 联合有望拿到 176 席多数，Vox 或自佛朗哥时代以来首次进入中央政府。",
+      "sourceName": "路透社",
+      "sourceUrl": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 283,
+      "title": "大蒜市场：行情基本平稳，上午活跃、午后放缓，好货收紧、次货仍主动",
+      "summary": "华蒜网 11 月 27 日市场快讯：金乡库蒜主流价格无明显变化，成交量一般；上午寻价看货活跃、好质量分级货源收紧显快，午后热度回落、交易僵持，短期看平稳消化，关注好货显快能否延续。",
+      "sourceName": "华蒜网",
+      "sourceUrl": "https://www.hsw021.com/archiver/?tid-31390.html",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 282,
+      "title": "冒险岛 Classic v2.1.0 更新：感恩节火鸡改弱到 10 级、黑袋回归、蚁洞刷怪修复",
+      "summary": "Nexon 11 月 24 日维护后 Classic 升至 v2.1.0：火鸡从 20 级砍到 10 级、改为城镇每小时随机出现，黑袋限制解除（召唤怪物 5 分钟未打掉会消失），Lorang 与 Clang 物防 20 降到 10，12 张蚁洞地图刷怪率修复。",
+      "sourceName": "MetaRoad",
+      "sourceUrl": "https://metaroad.gg/maplestory-classic/news/maplestory-classic-world-v2-1-0-patch-notes",
+      "category": "other",
+      "imageUrl": "https://metaroad.gg/_next/image?url=https%3A%2F%2Fassets.metaroad.gg%2Fmsc-assets%2Fpost-covers%2Fmaplestory-classic-world-v2-1-0-patch-notes.webp&amp;w=1200&amp;q=75",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 281,
+      "title": "乐敦试验：球蛋白水解物连吃 12 周，运动员股直肌截面积显著增加",
+      "summary": "乐敦 11 月 10 日公布，10 名大学摔跤选手每天服 1000mg 球蛋白水解物 12 周后，股直肌横截面积显著增大，耐力运动指标与基础动作评分也有改善；样本很小、属厂商资助的初步人体试验，仅供参考。",
+      "sourceName": "乐敦官方研究通报",
+      "sourceUrl": "https://www.rohto.co.jp/en/research/researchnews/technologyrelease/2026/1110_01",
+      "category": "other",
+      "imageUrl": "https://www.rohto.co.jp/-/media/common/images/logo_ogp.png?sc_lang=ja-jp",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 280,
+      "title": "蛋白质吃多少才够增肌？50 项研究模型：1.6 提到 2.2g/kg，十周多增约 0.4kg 瘦体重",
+      "summary": "Prana 11 月 25 日发布的研究模型基于 50 份抗阻训练报告、125 组数据拟合：超过约 1.6g/kg 后收益明显放缓，以 70kg 瘦体重训练者为例，从 1.6 提到 2.2g/kg 十周预计多增 0.4kg 瘦体重，可对照自算摄入量。",
+      "sourceName": "Prana Research",
+      "sourceUrl": "https://www.prana.health/research/protein-calculator",
+      "category": "other",
+      "imageUrl": "https://www.prana.health/images/research/protein-calculator.png",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 279,
+      "title": "黑五相机实惠清单（DPReview 核价版）：尼康 Z8 降 400 美元、Z5 仅 797 美元",
+      "summary": "DPReview 11 月 27 日更新的核价清单：尼康 Z8 3197 美元、Z5 797 美元、Z6 II 1297 美元，索尼 FE 50mm F1.4 GM 降 200 美元，DxO PhotoLab 10 与 PureRAW 6 优惠至 11 月 29 日，多数为核对过往价格的真降价。",
+      "sourceName": "DPReview",
+      "sourceUrl": "https://www.dpreview.com/news/black-friday-2026-photo-gear-and-software-deals-that-are-actually-worth-checking-out/",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 278,
+      "title": "佳能 EOS R8 Mark II 上市即冲榜：日本 Yodobashi 畅销榜一次占 3 席",
+      "summary": "10 月 20 日发布的佳能新款全画幅微单在日本 Yodobashi 10 月下半月畅销榜上同时拿下第 2、4、9 名（单机身与两个套机），仅次于索尼 A7 V；该机为 2420 万像素全画幅，带机身防抖与摇杆，补齐了上代的主要短板。",
+      "sourceName": "Tomopix",
+      "sourceUrl": "https://ai.tomopix.com/en/news/news-20261124-002d7e46.html",
+      "category": "other",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/swR2Y2HmvX8GQnA4UV4LbK-1920-80.jpg",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 277,
+      "title": "富士 X-T6 大泄露：约 40MP 新传感器、8K 视频、新胶片模拟 Forte Chrome，欧洲售价 €2,099",
+      "summary": "FujiRumors 11 月 27 日爆料，X-T6 搭载 X-Trans CMOS 6 HR 传感器、8K/30p 10-bit 视频、新电池 NP-W255，欧洲单机身 €2,099（比 X-T5 贵约 5%），12 月 2 日巴黎 X Summit 见分晓，以上均为传闻、富士尚未确认。",
+      "sourceName": "FujiRumors",
+      "sourceUrl": "https://www.fujirumors.com/breaking-fujifilm-x-t6-leaks-price-specs-new-film-simulation-name-and-more/",
+      "category": "other",
+      "imageUrl": "https://www.fujirumors.com/wp-content/uploads/2026/04/Bildschirmfoto-2026-04-28-um-15.30.41.jpg",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 276,
+      "title": "Audible 被曝悄悄取消官网下载：已购有声书只能在线听或走 Windows 同步工具",
+      "summary": "Audible 美国官网已移除已购有声书的直接下载按钮，桌面端只剩云端播放器，电脑下载只剩 Windows 10/11 的 AudibleSync 且仅能转存到 MP3 播放器；手机 App 仍可下载离线听，加拿大等国际站暂未取消。",
+      "sourceName": "Consumer Rights Wiki",
+      "sourceUrl": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "category": "other",
+      "imageUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 275,
+      "title": "Gmail 2027 年 1 月起停用第三方邮箱“代发”：QQ、Outlook 等地址发不出去了",
+      "summary": "谷歌官方帮助页确认，2027 年 1 月起 Gmail 网页与 App 将不再支持用第三方邮箱地址（如 QQ、Outlook、自有域名）发邮件，Gmailify 与网页版 POP 收信同步取消；Gmail 之间互发与 Workspace 别名不受影响，用该功能的人需提前迁移。",
+      "sourceName": "Google 官方帮助",
+      "sourceUrl": "https://support.google.com/mail/answer/17101213",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 274,
+      "title": "华为 MateBook Fold S 推鸿蒙 7.0.0.109SP29：预置 Linux 环境、可本地跑 Qwen 3.5",
+      "summary": "11 月 28 日开始推送，新增“融合开发引擎”应用可运行 Linux 环境，设置里可下载 Qwen 3.5 4B/9B 本地模型，小艺新增文档、PPT 与定时任务等能力，并合入 11 月安全补丁。",
+      "sourceName": "网易/IT之家",
+      "sourceUrl": "https://www.163.com/dy/article/LCRRI7DK0511B8LM.html",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 273,
+      "title": "马斯克确认：特斯拉 FSD v15 一两周内上线“点到即走”，点屏幕任意位置车就开过去",
+      "summary": "马斯克 11 月 27 日在 X 回复称，FSD v15 的小版本更新将在一到两周内加入该功能，点一下实景视图里的位置即可让车开过去，还能精确选停车位、挪车位、排队跟进；仍需驾驶员监督。",
+      "sourceName": "Not a Tesla App",
+      "sourceUrl": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
+      "category": "other",
+      "imageUrl": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-28.webp/fa7639e4ba2166b5b622c8f90485fb0c/tesla-reality-view-28.jpg",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 272,
+      "title": "三星确认明年 1 月 CES 2027 首秀自研人形机器人，主打精细装配",
+      "summary": "三星电子将在明年 1 月拉斯维加斯 CES 上首次公开自研人形机器人，亮点是每根手指独立电机驱动的五指灵巧手，借用折叠屏铰链工艺，计划先用于自家工厂精密装配；具体规格与名称尚未公布。",
+      "sourceName": "Herald Business",
+      "sourceUrl": "https://biz.heraldcorp.com/article/10952748",
+      "category": "other",
+      "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20260219.e02977358e924bf49af3c41593656b17_P1.jpg",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 271,
+      "title": "Fulcra 发布 Agent Skill：让人和 AI Agent 在同一应用里协作开发",
+      "summary": "11 月 27 日正式发布的新 Agent Skill，目标是让 Agent 搭建的应用同时有人类界面和机器界面，双方在同一共享环境里协作，适合平时用 Agent 搭小工具的人关注。",
+      "sourceName": "Emergent",
+      "sourceUrl": "https://emergent.sh/news/fulcra-launches-agent-skill-collaborative-app",
+      "category": "ai",
+      "imageUrl": "https://cdn.prod.website-files.com/6a0f028de6df6a6fd88c3f89/6b09c0409c36e51221edc5b4_6b09c03f10096a0dc1e58e0a_fulcra-launches-agent-skill-collaborative-app-building.avif",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 270,
+      "title": "Bento：免费开源 Mac 应用，把问题变成可运行的小课程、把 GitHub 仓库拆成互动地图",
+      "summary": "用你已登录的 AI 工具把提问变成能动手跑的示例课，或把一个 GitHub 仓库拆解成结构图再学；浏览器里可直接试现成课程，不装也能看。注意：这是 Mac 应用，台式机 Windows 装不上，先在浏览器里试课程。",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/bento-11",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 269,
+      "title": "airoom：免费开源的 Claude Code 多会话控制台，Mac 已出、Windows 测试中",
+      "summary": "每个项目是一个房间、每个会话是一张桌子，能一眼看到哪个 Agent 在干活、哪个在等你审批；可逐条批准命令、内置浏览器让 Agent 操作应用，全程本地运行、无账号、无遥测。注意：Windows 版还在测试，台式机暂时装不上，先看。",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/airoom",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 268,
+      "title": "OpenAI 反诉苹果：指控其窃取商业机密、施压共享供应商",
+      "summary": "OpenAI 11 月 27 日在加州联邦法院反诉，指控苹果通过一名在 OpenAI 工作半年后回流的前员工获取新设备与硬件路线图信息，并要求共享供应商透露与 OpenAI 的合作细节；苹果否认。",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com/business/openai-countersues-apple-stealing-trade-secrets-6588456",
+      "category": "ai",
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--O3p8bB_f--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-27T225950Z_5_LYNXNPEMAQ1LT_RTROPTP_3_OPENAI-SAFETY.JPG?itok=PjywXwL5",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 267,
+      "title": "DeepSeek 灰度测试每轮对话 Token 账单：显示消耗与估算费用，但聊天仍免费",
+      "summary": "11 月 26 日起部分用户在每轮对话后能看到 Token 消耗与按 API 闲时价折算的费用（如示例一轮约 0.02 元），DeepSeek 未宣布收费计划，个人聊天目前仍免费。",
+      "sourceName": "Pandaily",
+      "sourceUrl": "https://pandaily.com/deepseek-per-turn-consumption-quota-display-grayscale",
+      "category": "ai",
+      "imageUrl": "https://cms-image.pandaily.com/1/deepseek_editorial_96e148ba55.png",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 266,
+      "title": "OpenAI 承认 GPT-6.2 计费错误并修正，Codex 用量额度实际缩水约 40%",
+      "summary": "OpenAI 11 月 26 日称 GPT-6.2 上线时存在计费错误导致用量被低估，现已修正，同一套餐能做的 GPT-6.2 工作量变少了，API 价格未变；本周无新旗舰模型发布。",
+      "sourceName": "Divrite",
+      "sourceUrl": "https://divrite.ai/hot/llmReleases/2026-11-28/",
+      "category": "ai",
+      "imageUrl": "https://divrite.ai/gallery-shots/690516fa0454428980c9614d27606395/p1.webp",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 265,
+      "title": "11 月最后一周 8 个新模型发布：GPT-6 医疗版、文心 5.5 Flash 等",
+      "summary": "截至 11 月 28 日的一周共发布 8 个模型，包括 OpenAI 的 GPT-6 Astra/Sol 医疗版、百度 ERNIE 5.5 Flash、Upstage Solar Mini 4.5，多数尚无独立评测分数。",
+      "sourceName": "BenchLeader",
+      "sourceUrl": "https://www.benchleader.com/releases",
+      "category": "ai",
+      "imageUrl": "https://www.benchleader.com/opengraph-image",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 264,
+      "title": "GPT-6 能设计蛋白质，实验室验证 5 个靶点均有结合证据",
+      "summary": "OpenAI 11 月 24 日公布，GPT-6 用推理加代码设计蛋白质结构与序列，实验室测试在 5 个靶点上都发现了结合证据，是前沿模型做科研的标志性进展。（据模型发布追踪）",
+      "sourceName": "Nisha Global Education",
+      "sourceUrl": "https://www.nishaglobaleducation.com/ai-models",
+      "category": "ai",
+      "imageUrl": "https://www.nishaglobaleducation.com/logo.png",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 263,
+      "title": "Windows PDF 编辑器：免费开源，合并拆分旋转裁剪可视化操作",
+      "summary": "总星约 1.8k，当日 +1,322；最新版本 v4.0.4，更新于 2026-11-28（已实查仓库页）。免费开源 Windows PDF 编辑器，合并、拆分、旋转、裁剪、重排 PDF 页面，可视化界面操作。可试：PDF 合并拆分是桌面日常刚需，免费免账号；仓库仅 3 次提交，刚起步，功能深度待观察。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/quartzdev666/windows-pdf-editor",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1474578991/294074ab-df18-4e73-8c06-c39f941a249d",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 262,
+      "title": "Windows 视频下载器：免费开源图形界面，基于 yt-dlp",
+      "summary": "总星 1,322，当日 +862；创建于 2026-11-27，仅 9 次提交。免费开源 Windows 视频下载器图形界面，基于 yt-dlp，支持 YouTube 及上千网站，可选格式、提取音频、管理下载队列，无需命令行。可试：主人常看视频/短剧，下载存档方便，免账号无遥测；刚建 2 天功能较基础，只下载自己有权保存的内容。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/nocta1554/windows-video-downloader-gui",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1474611005/53ce30cb-27da-43a7-878d-cf976535eb6a",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 261,
+      "title": "Windows 剪贴板管理器：免费开源，带历史记录与跨设备同步",
+      "summary": "总星 1,725，当日 +1,278；创建于 2026-11-27，仅 5 次提交。免费开源 Windows 剪贴板管理器，带剪贴板历史、跨设备同步，支持文本、图片与文件分享，解压 exe 即用。可试：剪贴板历史本机就能用，桌面高频复制粘贴的实用小工具；刚建 2 天，跨设备同步还需自配服务器，稳定性待观察。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1474601482/4c36746a-3d2c-423f-822d-793f7c8b4eb4",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
+    {
+      "id": 260,
+      "title": "PhotoCraft：纯 Rust 开源 Photoshop 平替，能打开保存 PSD",
+      "summary": "总星 82,009，当日 +136，7 天 +1.1k；最近更新 2026-11-28。纯 Rust 从头写的开源修图软件，图层、蒙版、调整图层、画笔、文字、矢量齐全，真能打开保存 PSD，Windows 安装包下载即用。适合：主人爱摄影，免费无订阅；仍是 early alpha，功能有粗糙处，别当主力生产工具。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/storytold/photocraft",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/5fc4f4fb7229b532f7c8196e1561ced5492ca1787263e9aa92f16f772de02b91/storytold/photocraft",
+      "publishedAt": "2026-11-29T02:09:49.270Z"
+    },
     {
       "id": 259,
       "title": "janestreet/agent_skills：Jane Street 的苏格拉底式家教技能",
@@ -249,7 +559,7 @@
       "sourceName": "FDE AI",
       "sourceUrl": "https://www.fdeai.ai/insights",
       "category": "ai",
-      "imageUrl": null,
+      "imageUrl": "https://www.fdeai.ai/og/og-zh.png",
       "publishedAt": "2026-11-28T02:08:25.213Z"
     },
     {
@@ -279,7 +589,7 @@
       "sourceName": "朝日新闻",
       "sourceUrl": "https://www.asahi.com/articles/DA3S16597088.html?iref=ogimage_rek",
       "category": "ai",
-      "imageUrl": null,
+      "imageUrl": "https://www.asahicom.jp/images/logo_ogp.png",
       "publishedAt": "2026-11-28T02:08:25.213Z"
     },
     {
@@ -929,7 +1239,7 @@
       "sourceName": "Science in Hand",
       "sourceUrl": "https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/",
       "category": "other",
-      "imageUrl": null,
+      "imageUrl": "https://scienceinhand.com/wp-content/uploads/2026/11/Glass-of-water-illustrative-fasting-research-photograph.jpg",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
