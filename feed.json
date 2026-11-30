@@ -1,7 +1,187 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T02:10:22.327662Z",
+  "generatedAt": "2026-11-30T02:07:39.521911Z",
   "items": [
+    {
+      "id": 308,
+      "title": "美国两年来最大银行倒闭：United Fidelity 被接管，储户资金不受影响",
+      "summary": "美国监管机构上周五关闭印第安纳州 United Fidelity 银行（资产 59 亿美元），为 2024 年 4 月以来最大银行倒闭；First Citizens 接手存款与资产，22 家分行改挂其招牌，FDIC 称储户资金全部保留。存款保险基金预计损失 18.3 亿美元。",
+      "sourceName": "CNN",
+      "sourceUrl": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic?cid=external-feeds_iluminar_meta",
+      "category": "other",
+      "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2287379479.jpg?c=16x9&q=w_800,c_fill",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 307,
+      "title": "西班牙大选：人民党+Vox 拿下多数，桑切斯认输结束 8 年执政",
+      "summary": "11 月 29 日提前大选开票近 99%：人民党 132-134 席、社会党约 116 席，极右翼 Vox 从 33 席涨到 52-53 席；右翼合计约 185 席过半，桑切斯已电话祝贺对手。Vox 有望自佛朗哥时代以来首次进入中央政府。",
+      "sourceName": "Ynet",
+      "sourceUrl": "https://www.ynetnews.com/article/hy11jmhqkqe",
+      "category": "other",
+      "imageUrl": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/SJvPb00Yy7x/SJvPb00Yy7x_0_0_850_479_0_large.jpg",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 306,
+      "title": "网络星期一相机降价最后一天：尼康 Z8 降 1100 美元，佳能 R5 降 900 美元",
+      "summary": "黑五优惠延到今晚截止：尼康 Z8 3,197 美元（降 1,100）、佳能 EOS R5 2,399 美元（降 900）、索尼 A7 IV 1,998 美元（降 502）、佳能 RP 699 美元。女朋友是摄影师，可对照看看有没有需要的镜头配件。",
+      "sourceName": "Daily Camera News",
+      "sourceUrl": "https://www.dailycameranews.com/2026/11/cyber-monday-camera-deals/",
+      "category": "other",
+      "imageUrl": "https://www.dailycameranews.com/wp-content/uploads/2026/11/cyber-monday-camera-deals.webp",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 305,
+      "title": "冒险岛台服 OVERDRIVE 序号 TERRYTOGETHER：领宠物、核心宝石×1000 等",
+      "summary": "台服冬季大改版 OVERDRIVE 专属序号 TERRYTOGETHER，游戏内商城右上角优惠券处输入，领到 2027 年 4 月 6 日。奖励含小泰里宠物组合包、核心宝石×1000、符文交换券、HEXA 强化卷轴等。",
+      "sourceName": "巴哈姆特",
+      "sourceUrl": "https://home.gamer.com.tw/artwork.php?sn=6436157",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 304,
+      "title": "训练中喝碳水：血糖升了，力量没明显变强（15 人试点试验）",
+      "summary": "11 月 26 日发表于 BMC 的试点试验：15 名训练者练中喝 60g 麦芽糊精，血糖平均升 19 mg/dL，但握力、弹跳无明确差异，腿屈伸多 2-3 次的信号也不确定。结论：练中喝糖水主要升血糖，别指望它直接涨力量。",
+      "sourceName": "CLIPIN",
+      "sourceUrl": "https://www.clipin.fit/en/news/carbohydrates-during-strength-training-pilot-trial",
+      "category": "other",
+      "imageUrl": "https://www.clipin.fit/images/news/1576163677206216716/1.png",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 303,
+      "title": "金乡大蒜最新价：一般混级 4.65-4.70 元/斤，大混级 4.75-4.85",
+      "summary": "11 月 29 日更新：金乡南店子杂交红蒜一般混级 4.65-4.70 元/斤，大混级 4.75-4.85，6.0 级蒜 4.90-5.10；金乡本地 5.0 级蒜约 4.80 元/斤。行情整体平稳，好质量分级货源收紧。",
+      "sourceName": "农讯网",
+      "sourceUrl": "https://www.nongxun.net/wdd3912",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 302,
+      "title": "Banned from Google：谷歌账号被封后，19 项服务的替代迁移指南",
+      "summary": "独立指南站：账号被封申诉值得提，但不能当作备用方案；分步讲 Gmail、Google 登录、Chrome 密码、照片、验证器等 19 项依赖的迁移路径。主人有多个谷歌账号，值得收藏一份以防万一。",
+      "sourceName": "bannedfromgoogle.com",
+      "sourceUrl": "https://bannedfromgoogle.com",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 301,
+      "title": "iPod nano 也能跑 iOS 了，但先别装：已有设备变砖",
+      "summary": "开源项目 iOS on iPod nano 把 iPhone OS 1 到 iOS 10 搬上 2012 年第七代 iPod nano（31 克），还能用蓝牙上网；但 iOS 10 开机要 11 分钟，且已有用户重启后卡在苹果标志，作者已撤下下载并在做修复工具。观望即可，等修复后再试。",
+      "sourceName": "MacRumors",
+      "sourceUrl": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "category": "other",
+      "imageUrl": "https://images.macrumors.com/t/hJ78vKq0II83qnRdkmE-KuNVvBg=/2844x/article-new/2026/11/ipod-nano-7-ios-project.jpeg",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 300,
+      "title": "Simon Willison：让大模型直接写代码画图，比专用生图模型更好用",
+      "summary": "11 月 28 日文章：Claude Opus 5.5、GPT-6 Astra、Gemini 4 Neon 等前沿模型写 SVG、HTML/Canvas、Blender 脚本画出的图，可逐元素修改，比 Nano Banana、ChatGPT Images 等位图模型更实用；实测用 Gemini 4 Neon 在 AI Studio 画了卡卡波保护海报。可试：做示意图、海报直接让模型出 SVG。",
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/",
+      "category": "ai",
+      "imageUrl": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 299,
+      "title": "21 位顶级密码学家成立 CIRG，应对 AI 破解加密的传闻",
+      "summary": "Dan Boneh、Matthew Green 等 21 位密码学家成立密码学事件审查小组，负责评估密码破解进展并指导披露。此前网上疯传某 AI 实验室已破解 RSA 等传闻，但至今没有任何公开证据；该小组称首份声明即将发布，成员以个人身份参与。",
+      "sourceName": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 298,
+      "title": "Vibe-coding 工具 Rocket.new 12 月 31 日关停，用户须提前导出代码",
+      "summary": "印度 vibe-coding 创业公司 Rocket.new 宣布 12 月 31 日停运，已停止新购；CEO 9 月底突发严重心脏疾病后融资告吹。曾有 150 万用户，用过的人记得在年底前下载代码和数据。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "category": "ai",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 297,
+      "title": "Claude 开始拒绝协助 GTA6 非官方 PC 移植，Take-Two 下架 3000 多个仓库",
+      "summary": "Anthropic 新增限制，禁止 Claude 重制现有电子游戏及可能侵权的逆向工程；参与 GTA6 非官方 PC 移植的开发者称 Claude 已拒绝协助。Take-Two 对 GitHub 上 3000 多个相关仓库发 DMCA，部分开发者转用本地模型继续。Rockstar 仍未公布 PC 版日期。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/034/265.htm",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 296,
+      "title": "Z.ai 发布 GLM-5.4：首个 Loop Transformer 旗舰，100 万 token 上下文",
+      "summary": "11 月 23 日发布，750B 规模、28 层共享层循环跑两遍，号称达到 2-3T 参数模型的水平；支持图文视频输入、128K 输出。已在 Z.ai Chat、ZCode 和 GLM Coding Plan 上线，按量 API 与开源权重都还没出。可试：Coding Plan 用户现在就能选 glm-5.4。",
+      "sourceName": "technology.org",
+      "sourceUrl": "https://www.technology.org/2026/11/25/zhipu-glm-5-4-loop-transformer-vision-1m-context/",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 295,
+      "title": "Antigravity 自定义 Agent 被曝按 4 倍扣额度，官方称是有意为之",
+      "summary": "GitHub issue #1890 实测：1.5.17 起用 --agent 跑自定义 agent，每 token 消耗的周额度是默认 agent 的 4 倍；维护者 11 月 27 日关闭 issue 称是计费设计、非 bug。想按标准费率：别用 --agent，把指令写进 AGENTS.md 或技能里。直接关系主人的 AI Pro 用量。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "category": "ai",
+      "imageUrl": "https://opengraph.githubassets.com/0ba4810e49d655a2d359d554093aa97d9d1bc35e82f68597344db25dc36f5d4d/google-antigravity/antigravity-cli/issues/1890",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 294,
+      "title": "HyperFrames：开源 AI 视频编辑器，写 HTML 就能出 MP4，免费版有 Windows 应用",
+      "summary": "总星 92,757，当日 +627，8,339 次提交。HeyGen 开源的 AI 视频编辑器：描述需求或导入自己的素材，逐帧可改；免费 Studio 应用支持 Mac/Windows/Linux，也可把技能装进 Codex 等 Agent。适合：主人常做视频，免费版就能剪自己的素材。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 293,
+      "title": "unkernel：真 Linux 内核编译成 WASM，浏览器里不到 1 秒进 shell",
+      "summary": "总星 4,232，当日 +714，11 月 12 日才创建的新项目。真实 Linux 内核编译成 WASM，打开 unkernel.dev 就有一台带包管理器的 Alpine Linux，手机浏览器也能用；终端 npx unkernel 即可跑。适合：好玩又能直接点开试，不用装东西。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/pithings/unkernel",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/4c4027b685c48beb54d1f60008617727e6654063bf0dfc59b3c2027fb479f1c1/pithings/unkernel",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 292,
+      "title": "Agency Agents：17 万星的 AI Agent 人格合集，支持一键装进 DSH",
+      "summary": "总星 171,784，当日 +805，864 次提交持续维护。按工程、设计、营销等分组的数百个 Agent 人格，Windows 桌面 App 可一键装进 Claude Code、Codex、Gemini CLI，安装脚本明确支持 --tool dsh。适合：直接给 DSH 加一队分工明确的助手。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/msitarzewski/agency-agents",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/b2877992ca7ad7039e6827a9dfe7ebc186e9336965e3406e706ab6c37b0ab639/msitarzewski/agency-agents",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
+    {
+      "id": 291,
+      "title": "Gemini DemoLab：谷歌官方 Agent 技能库，deep-research 与前端设计技能可直接装进 Codex/Antigravity",
+      "summary": "总星 3,081（GitHub 实查），当日 +1,210。Gemini 团队的技能库，含 deep-research（多智能体并行检索核实）和 gemini-frontend-design 两个技能，支持 Codex、Antigravity、Claude Code、Cursor 一键安装。适合：主人有 Google AI Pro、用 Antigravity，deep-research 技能能直接提升日常调研质量。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/google-gemini/demolab",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/a4514c073e09a6d27d4d1873799e9836dfaa2f689b0566180cdae57db3d768ac/google-gemini/demolab",
+      "publishedAt": "2026-11-30T02:05:41.566Z"
+    },
     {
       "id": 290,
       "title": "今日 AI 日报：蚂蚁开源医疗模型 LingSante-3.1-flash，OpenRouter token 价年内跌 83%",
@@ -309,7 +489,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/storytold/photocraft",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/5fc4f4fb7229b532f7c8196e1561ced5492ca1787263e9aa92f16f772de02b91/storytold/photocraft",
+      "imageUrl": "https://opengraph.githubassets.com/ecfc289dbe833df26d1f526a194d0c96fb9e93f02cfbf45625103a376623d045/storytold/photocraft",
       "publishedAt": "2026-11-29T02:09:49.270Z"
     },
     {
@@ -319,7 +499,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/janestreet/agent_skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/a8fa78e629862f4ee07c3e1d095b8d0f9c991d0f0ef3732af011bb405c9c8af4/janestreet/agent_skills",
+      "imageUrl": "https://opengraph.githubassets.com/1b06d80ea490e28772834d4b118a573b7877908c0e00cd9b98804cdc6d84157a/janestreet/agent_skills",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -329,7 +509,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/a768329b31027fa1e2d84052cd40edd9b6b1e2ccbe3fda1a5e870615e7abed30/deepseek-ai/dsh-superagent-prototype",
+      "imageUrl": "https://opengraph.githubassets.com/38b906064f23302485afdbed6e60a8b55f26b034c210b78bcc8887a5eca98962/deepseek-ai/dsh-superagent-prototype",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -339,7 +519,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/vercel-labs/agent-desktop",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/e0185efc1f5235d5da958a8d6d61f5178455c2d49bf4f3ac1bf3f098f81c4250/vercel-labs/agent-desktop",
+      "imageUrl": "https://opengraph.githubassets.com/bf5896a05f7260d329dc72f9deb111af563d3ae32ffc004fcd7b0adb1c83a653/vercel-labs/agent-desktop",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -359,7 +539,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/addyosmani/agent-skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/cecb368f31c842db6bac3c8970320cd0478c4c074bbdecf6eed4f70ce4011718/addyosmani/agent-skills",
+      "imageUrl": "https://opengraph.githubassets.com/4802c2724de3a62a11aac587d3c543f160c76ececc96cdef757f4c21a02c6dd0/addyosmani/agent-skills",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -389,7 +569,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/a1e3cf281d6f02a86c18216024b9bb1df7a21580dde937aabeeabb6807e4764b/multica-ai/andrej-karpathy-skills",
+      "imageUrl": "https://opengraph.githubassets.com/6f3104ec2701d616d5332bc775fd7a9bda821e407b0ecc54a000d18cd233a876/multica-ai/andrej-karpathy-skills",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -399,7 +579,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/anthropics/skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/dc85908dc84ce409341af29b6e40700d450aa2e3e457333afedcb5a0314f4632/anthropics/skills",
+      "imageUrl": "https://opengraph.githubassets.com/2ea3dc7f3f398b1f7890f6c7c6bb43487ab79d2127ac528221cf461db741d6e8/anthropics/skills",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -409,7 +589,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/mattpocock/skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/6859a447ed94f229696743d7ad1399d4a90140888f3304200d1ab3293a8acf84/mattpocock/skills",
+      "imageUrl": "https://opengraph.githubassets.com/8d871d5ceede49901c0029e3544d525f85b15c7bea263c16d7744925bc02c0c9/mattpocock/skills",
       "publishedAt": "2026-11-28T02:14:15.566Z"
     },
     {
@@ -459,7 +639,7 @@
       "sourceName": "MapleClassic Wiki",
       "sourceUrl": "https://mapleclassic.wiki/wiki/Update:18_November_2026_Forgotten_Hollow",
       "category": "other",
-      "imageUrl": "https://mapleclassic.wiki/rest.php/maplewiki/v1/card.png?title=Update%3A18%20November%202026%20Forgotten%20Hollow&amp;cv=4&amp;v=92585",
+      "imageUrl": null,
       "publishedAt": "2026-11-28T02:08:25.213Z"
     },
     {
@@ -659,7 +839,7 @@
       "sourceName": "KuCoin News",
       "sourceUrl": "https://www.kucoin.com/news/flash/xai-releases-grok-build-1-0-92-with-enhanced-headless-agent-reliability",
       "category": "ai",
-      "imageUrl": "https://assets.staticimg.com/@kudos/runtime/1.0.1/assets/og-ea52b6f9440e857c.jpg",
+      "imageUrl": "https://assets.staticimg.com/@kudos/runtime/1.0.1/assets/tw-ea52b6f9440e857c.jpg",
       "publishedAt": "2026-11-28T02:08:25.213Z"
     },
     {
@@ -1069,7 +1249,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/lbc9168/antigravity-codex-worker",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/75cc76378a4da82b351b4dac395d0705791f51504233250ea0b785464c5e43f3/lbc9168/antigravity-codex-worker",
+      "imageUrl": "https://opengraph.githubassets.com/0201bc59bf3f172de076a35404f6c85e987044c97a90797c06955b3956d13149/lbc9168/antigravity-codex-worker",
       "publishedAt": "2026-11-27T02:11:22.039Z"
     },
     {
@@ -1079,7 +1259,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/blotato/contentskills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/a823b901bdb0647deac241c449277524fd1890508b274b48b5c67ee4f4c0ed29/blotato/contentskills",
+      "imageUrl": "https://opengraph.githubassets.com/240840f1edebfa9804987051286935e3eace3f31ad42042833d8ad65a9c3b6f5/blotato/contentskills",
       "publishedAt": "2026-11-27T02:11:22.039Z"
     },
     {
@@ -1089,7 +1269,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/f9d40e665902fd36d08bea0b6d71c5c19665e74a06336eaa7415f48fb7e529da/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "imageUrl": "https://opengraph.githubassets.com/298e82dbd82eed3c73224691fabbadffe57b2bb8005e2c32d07def17e4b7ed23/Avaneesh-Inamdar/Stream-Tube-Desktop",
       "publishedAt": "2026-11-27T02:11:22.039Z"
     },
     {
@@ -1099,7 +1279,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/alesha-pro/llm.asm",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/fd08c7c24acc470eb6418e61ae1a9ea2b5e40d14ced847d016a8c567773d5203/alesha-pro/llm.asm",
+      "imageUrl": "https://opengraph.githubassets.com/84ad2db9aa947b874e3b5117920b5a4211943b2bde5be6c8ab22053471f9c5a9/alesha-pro/llm.asm",
       "publishedAt": "2026-11-27T02:11:22.039Z"
     },
     {
@@ -1139,7 +1319,7 @@
       "sourceName": "Deal Hunter",
       "sourceUrl": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress/",
       "category": "deal",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2585860/41fa2a7406b1804a4598a6d63e7401fa7c057154/capsule_616x353.jpg?t=1795600857",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2585860/8b475e79b67fc21249f063ab904b2a05cf8142da/capsule_616x353.jpg?t=1795893192",
       "publishedAt": "2026-11-26T08:57:22.809Z"
     },
     {
@@ -1319,7 +1499,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
       "category": "ai",
-      "imageUrl": "https://opengraph.githubassets.com/d05d6660ca6763f265662de358050e70d4a089f6f2e137fe01d5d909b1d3c390/google-research/google-research",
+      "imageUrl": "https://opengraph.githubassets.com/4b6a6e4bf44b522053faad5cc5ba2f8bbb1a452c4ef8a2e3f422343b4c4b410e/google-research/google-research",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1329,7 +1509,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/lsernau/grh-lean",
       "category": "ai",
-      "imageUrl": "https://opengraph.githubassets.com/feca92ae9596a821e1f7e6467216a2122024407bbca7b124e63d51fc6dd29624/lsernau/grh-lean",
+      "imageUrl": "https://opengraph.githubassets.com/7c1db403575a7bcdfb5d8781b6ea55d017b202bc1494e2bc8e732609c7c8ddb8/lsernau/grh-lean",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1349,7 +1529,7 @@
       "sourceName": "SXF Brief",
       "sourceUrl": "https://sxf.si/brief/",
       "category": "ai",
-      "imageUrl": "https://sxf.si/assets/og/sxf-ai-social.webp",
+      "imageUrl": "https://sxf.si/assets/og/sxf-brief-social.webp",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1409,7 +1589,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/tradermonty/claude-trading-skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/f4233ec7ff2a1b3715d95c2b2766ae340cf029d2c1d99be62d4bf47ff9e73eda/tradermonty/claude-trading-skills",
+      "imageUrl": "https://opengraph.githubassets.com/ea3aba6498ec42f74ed5441a3f50629ed353ca6a0d85c3624cb97920e14185a1/tradermonty/claude-trading-skills",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1419,7 +1599,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/ag-ui-protocol/ag-ui",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/f97901de74b695926f5fe64f9575594320911c54556e6abe549d6848f5df8ddf/ag-ui-protocol/ag-ui",
+      "imageUrl": "https://opengraph.githubassets.com/25aabfc6d7dee1a9456ef2a303e98ab7552bf00675d55057fb242604776424f3/ag-ui-protocol/ag-ui",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1429,7 +1609,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/backnotprop/plannotator",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/135f79fed4d627d87fb2ed5368cb282fb5e166a2c0e0052130159991488b1600/backnotprop/plannotator",
+      "imageUrl": "https://opengraph.githubassets.com/18b92e1f64ce682fc03a283f507eeff5ed982f7f1bca82311d675715bc2f18f2/backnotprop/plannotator",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -1659,7 +1839,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/715efc500363adc0b797e4f3521f32b0826548e90e4fd37a0faa8cdeea88d1d1/GoogleChrome/modern-web-guidance-src",
+      "imageUrl": "https://opengraph.githubassets.com/caf8ddd30d2fe967cc59bbae0e303652245bdd71fd15b585da579a430df34e3b/GoogleChrome/modern-web-guidance-src",
       "publishedAt": "2026-11-25T02:05:39.874Z"
     },
     {
@@ -1679,7 +1859,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/9c471784a2c7936a2f9268dc9b882b6fce2cc11017709a6cc60160b2db6583fa/ChromeDevTools/chrome-devtools-mcp",
+      "imageUrl": "https://opengraph.githubassets.com/4f1fa6d7ce04a5324eb12c817a6d06abe8db791eaba3aa929e354c9179a9e66b/ChromeDevTools/chrome-devtools-mcp",
       "publishedAt": "2026-11-25T02:05:39.874Z"
     },
     {
@@ -1769,7 +1949,7 @@
       "sourceName": "Keyabode",
       "sourceUrl": "https://keyabode.eu/news/eyedrpx",
       "category": "other",
-      "imageUrl": "https://ts2.mm.bing.net/th?q=キューバの海で 貨物船が沈没し、1人の船員が死亡し、エジプトとインドネシアに所属する 乗組員3人が行方不明に",
+      "imageUrl": "https://ts2.mm.bing.net/th?q=海の獅子の命令：ハンブルクが フォークランド諸島に関して 決定したことと、放置したこと – 考察",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
@@ -1889,7 +2069,7 @@
       "sourceName": "The Durability Curve",
       "sourceUrl": "https://durabilitycurve.com/chart/",
       "category": "ai",
-      "imageUrl": "https://durabilitycurve.com/og/chart/releases-by-lab.png?v=07811bed",
+      "imageUrl": "https://durabilitycurve.com/og/chart/releases-by-lab.png?v=274031ad",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
@@ -1959,7 +2139,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/microsoft/markitdown",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/3503f372e0e396b1e906bc32c2ca41ccd92e2cd6dd9b4a28687a0e40f1bb660e/microsoft/markitdown",
+      "imageUrl": "https://opengraph.githubassets.com/79163e1519cdd536bad469a42ba2aba1bf5667f664a773c3aaba52377b5ad44e/microsoft/markitdown",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
@@ -1969,7 +2149,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/ea0d27772af9e2ed3805fdbd8294f99ef6f93e7497f96e45f2bd41b1a672023a/mjmirza/app-store-compliance",
+      "imageUrl": "https://opengraph.githubassets.com/b7647316666094fc86a650558f159b0cf451090f40e50f83299ba10ba8bfb91d/mjmirza/app-store-compliance",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
@@ -1979,7 +2159,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/zhouxiaoka/autoclip",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/d8de433017227b1e7ff8246b0b05102e2c3f034d598790c125f1da053d512a41/zhouxiaoka/autoclip",
+      "imageUrl": "https://opengraph.githubassets.com/f89dbb572ce6986b13bfbb29f31b0d2ae70a115e2e4062a38ce049681f22e0ac/zhouxiaoka/autoclip",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
@@ -2039,7 +2219,7 @@
       "sourceName": "联合新闻网",
       "sourceUrl": "https://udn.com/news/amp/story/6809/9895239",
       "category": "other",
-      "imageUrl": "https://p.udn.com.tw/upf/2017_news/noimg_cid7225_9.jpg",
+      "imageUrl": "https://p.udn.com.tw/upf/2017_news/noimg_cid7225_0.jpg",
       "publishedAt": "2026-11-23T02:05:28.585Z"
     },
     {
@@ -2179,7 +2359,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/a852df7d8e7b92db650879b14bf74e9a1c6e37346d307abafea92395185fdf2c/cathrynlavery/diagram-design",
+      "imageUrl": "https://opengraph.githubassets.com/bf437e72302c6987bed0241ae22df4ac09ff549884c9e2dc5a2e95cfea4d34a8/cathrynlavery/diagram-design",
       "publishedAt": "2026-11-23T02:05:28.585Z"
     },
     {
@@ -2189,7 +2369,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/mvanhorn/last30days-skill",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/769f28fc6d4df146aaa676c686259d2019b7377ef03827e4dc5c1c9ed0dc6d49/mvanhorn/last30days-skill",
+      "imageUrl": "https://opengraph.githubassets.com/43631c25fd48b02de19977db607813faea550daefbdd0d5b2896fcefca04ce05/mvanhorn/last30days-skill",
       "publishedAt": "2026-11-23T02:05:28.585Z"
     },
     {
@@ -2389,7 +2569,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/Graphify-Labs/graphify",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/7936477a0f732a74a4044b1b8f966fd77dd6e3918481d6ecec2af8d3d3b03be1/Graphify-Labs/graphify",
+      "imageUrl": "https://opengraph.githubassets.com/05a7fcf51c5a7419fbd0c00dd24400de5c7f8dbd984c9b84703e02dd6f8ba500/Graphify-Labs/graphify",
       "publishedAt": "2026-11-22T02:04:07.295Z"
     },
     {
@@ -2399,7 +2579,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/google-labs-code/stitch-skills",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/35ea584a929bab47446796bad5a2206c17bfd13efe28e47806ece612fb3378f0/google-labs-code/stitch-skills",
+      "imageUrl": "https://opengraph.githubassets.com/3c2e7d5e51c9afac7ff4fb97e50d21274036a8cdff15e6fcc20de3073f0d2777/google-labs-code/stitch-skills",
       "publishedAt": "2026-11-22T02:04:07.295Z"
     },
     {
@@ -2419,7 +2599,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/tashfeenahmed/freellmapi",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/e02df6a19c0eb8b953b889565fc21366b5b36f167e54e76ab940e48afb13b351/tashfeenahmed/freellmapi",
+      "imageUrl": "https://opengraph.githubassets.com/9c54b8f6bdd72d31d2cdeaeaed84aae37c889fd962093c2383264005ad974573/tashfeenahmed/freellmapi",
       "publishedAt": "2026-11-22T02:04:07.295Z"
     },
     {
@@ -2429,7 +2609,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/obra/superpowers",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/8af82363f52181df72ce630a63fdcb3fb8ce5f0b7a0096b88672730b9f79a61d/obra/superpowers",
+      "imageUrl": "https://opengraph.githubassets.com/84ad2db9aa947b874e3b5117920b5a4211943b2bde5be6c8ab22053471f9c5a9/obra/superpowers",
       "publishedAt": "2026-11-22T02:04:07.295Z"
     },
     {
@@ -2439,7 +2619,7 @@
       "sourceName": "GitHub",
       "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/c40ac45d5fe4291c09b94549a2da1686f6089210cc8efa5bf6af8fb09459aae8/Ebony-Vinyl/dsh-our-free-model",
+      "imageUrl": "https://opengraph.githubassets.com/1e1797cdfe0ffec50d61ac7fe196ea628f0db033c70128238066ccb0ebaf6dcf/Ebony-Vinyl/dsh-our-free-model",
       "publishedAt": "2026-11-22T02:04:07.295Z"
     },
     {
@@ -2499,7 +2679,7 @@
       "sourceName": "GitHub · NousResearch/hermes-agent",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/130e922b9d2a2b5968132d88f938b26d5351b8b5a2a153bb2d03a1afced41701/NousResearch/hermes-agent",
+      "imageUrl": "https://opengraph.githubassets.com/68332ead97919502f4e1cb7018af4a6ff02e52e6f6a2fd7e853e6f5c7fadc143/NousResearch/hermes-agent",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2509,7 +2689,7 @@
       "sourceName": "GitHub · milind-soni/OpenMausBot",
       "sourceUrl": "https://github.com/milind-soni/OpenMausBot",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/86de0493898f38ad67b731962a7e02853e575b19bf8fa9f1183439e7a1cd083a/milind-soni/OpenMausBot",
+      "imageUrl": "https://opengraph.githubassets.com/806ba7b2829fa8d3a462d20bbdba10e21753e3be05fcbfb89dc31c86324920fa/milind-soni/OpenMausBot",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2519,7 +2699,7 @@
       "sourceName": "GitHub · openclaw/openclaw",
       "sourceUrl": "https://github.com/openclaw/openclaw",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/fdaf50aba17267a426b1b5c8345d0d8e086ae86b829b4e696c0009439764a396/openclaw/openclaw",
+      "imageUrl": "https://opengraph.githubassets.com/9b8ce88350fdec0dbe7e9ed548cec615ed3c4ed19318105041d57336b0bfa057/openclaw/openclaw",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2539,7 +2719,7 @@
       "sourceName": "GitHub · cloudflare/security-audit-skill",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/30d977094174a2bff357f40d5b5269625f90beed0da5d154bbffd2a976aca22c/cloudflare/security-audit-skill",
+      "imageUrl": "https://opengraph.githubassets.com/b10b3e2f7d826eccb120b2c5e94b40ab2a76f3efcd6755bb56d378ab50896397/cloudflare/security-audit-skill",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2549,7 +2729,7 @@
       "sourceName": "GitHub · stablyai/orca",
       "sourceUrl": "https://github.com/stablyai/orca",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/48fb95729133da335e070a641be2f9d97a4d185e66ff62c215cb04e1742320e2/stablyai/orca",
+      "imageUrl": "https://opengraph.githubassets.com/862d2db7bb9ccec2eed73b6412dda05278fe1ea70e8e1d3d8e7471a0865df487/stablyai/orca",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2559,7 +2739,7 @@
       "sourceName": "GitHub · vercel-labs/agent-browser",
       "sourceUrl": "https://github.com/vercel-labs/agent-browser",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/5700b168cb30c593f0d40741a80a7d5b6f3ebcaeb14f3af8f15a5d47307d071e/vercel-labs/agent-browser",
+      "imageUrl": "https://opengraph.githubassets.com/21a4abe3e1c8e9147a3c79f5d15eaddbbead64ad91bc81229254314ea12b3d91/vercel-labs/agent-browser",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2569,7 +2749,7 @@
       "sourceName": "GitHub · affaan-m/ECC",
       "sourceUrl": "https://github.com/affaan-m/ECC",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/f9f74ea8e05427e1210acb980966901a6f37b45f39cef36986a5787e926fdcab/affaan-m/ECC",
+      "imageUrl": "https://opengraph.githubassets.com/deebc613e19344d6df30cd7b2a2c39256cd475891ab51a80a1d16d28c54e185e/affaan-m/ECC",
       "publishedAt": "2026-11-21T05:03:17.583Z"
     },
     {
@@ -2589,7 +2769,7 @@
       "sourceName": "GitHub · HKUDS/CLI-Anything",
       "sourceUrl": "https://github.com/HKUDS/CLI-Anything",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/ef521d577f701aed19644883fff4f48fe2fa3c4e51d5059685df2dae312f06cb/HKUDS/CLI-Anything",
+      "imageUrl": "https://opengraph.githubassets.com/76307d7bd8780f7268d97ada658753cc58c3f46674b6eabb51de9913a7e662eb/HKUDS/CLI-Anything",
       "publishedAt": "2026-11-21T03:45:52.889Z"
     },
     {
@@ -2609,7 +2789,7 @@
       "sourceName": "GitHub · pingdotgg/t3code",
       "sourceUrl": "https://github.com/pingdotgg/t3code",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/73aa0331ed557465c3209bb8462b85abf5a6704105a54112291c6d7d8dcdac76/pingdotgg/t3code",
+      "imageUrl": "https://opengraph.githubassets.com/dc0808e9459d109d5fa51bd50b0150c6955641df507a1aaeafa76a33a397a19e/pingdotgg/t3code",
       "publishedAt": "2026-11-21T03:45:52.889Z"
     },
     {
@@ -2629,7 +2809,7 @@
       "sourceName": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/",
       "category": "other",
-      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/11/17/windows_11_haedpic.jpg",
+      "imageUrl": null,
       "publishedAt": "2026-11-20T09:25:35.000Z"
     },
     {
@@ -2719,7 +2899,7 @@
       "sourceName": "GitHub · rddmwmddr/android-ad-cleaner",
       "sourceUrl": "https://github.com/rddmwmddr/android-ad-cleaner",
       "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/e2944a35768a06134ad5f1bdd2cfad5e381c05411dbdf0c5d7414bc8f149b23f/rddmwmddr/android-ad-cleaner",
+      "imageUrl": "https://opengraph.githubassets.com/7628ae95f2e1bb275093ed8ea1b7261cc4cc7c1d2fb52141ce77050ccbb0827a/rddmwmddr/android-ad-cleaner",
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
@@ -2821,26 +3001,6 @@
       "category": "other",
       "imageUrl": "https://fitarchive.app/images/blog/research-2026-11b/social-en.jpg",
       "publishedAt": "2026-11-11T00:00:00.000Z"
-    },
-    {
-      "id": 9,
-      "title": "PhoneBox：旧安卓手机变身桌面面板，监控电脑、管 AI 编程会话",
-      "summary": "免费开源，Windows 桌面端 + 安卓 App（无需 root、无云端账号），126 个小部件、30 个模板，可显示 CPU/GPU、Claude/Codex 用量与会话、GitHub 状态，还能在手机上点“允许/拒绝”批复 agent 的权限请求。支持 USB 或 Wi-Fi/Tailscale 连接，适合把闲置安卓机利用起来。",
-      "sourceName": "GitHub · ersinkoc/phonebox",
-      "sourceUrl": "https://github.com/ersinkoc/phonebox",
-      "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/611896ee9858b71ae106c83dac999c24e92dd7900b3bd72c466f47af6189e0e7/ersinkoc/phonebox",
-      "publishedAt": "2026-11-07T16:45:16.000Z"
-    },
-    {
-      "id": 13,
-      "title": "Craft Anything：让 agent 先研究任意软件，再帮你从零复刻一个",
-      "summary": "纯 Rust 开源逆向 + 构建引擎，研究网站、桌面应用、游戏或文件后，让已登录的 coding agent 按要求重建一个新项目，并逐项比对原版修正。有 Windows 安装包和 320 个 MCP/CLI 工具，agent 可直接调用；目前是早期 alpha 版，适合快速做小工具原型。",
-      "sourceName": "GitHub · storytold/craft-anything",
-      "sourceUrl": "https://github.com/storytold/craft-anything",
-      "category": "github",
-      "imageUrl": "https://opengraph.githubassets.com/392aa72fd857ab5e5969554c063bf0a4e0fae6ce9ab011b09d3d9b83ad946846/storytold/craft-anything",
-      "publishedAt": "2026-10-31T14:50:00.000Z"
     }
   ]
 }
