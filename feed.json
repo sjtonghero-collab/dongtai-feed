@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T02:09:11.111286Z",
+  "generatedAt": "2026-12-01T02:20:41.025193Z",
   "items": [
     {
       "id": 342,
@@ -3001,6 +3001,366 @@
       "category": "deal",
       "imageUrl": null,
       "publishedAt": "2026-11-21T11:49:38.133Z"
+    },
+    {
+      "id": 36,
+      "title": "River AI：新账号 $25 推理额度（DeepSeek V4.1 Flash / GLM-5.3 Flash）",
+      "summary": "新注册送$25推理额度（上线活动），可调用DeepSeek V4.1 Flash与GLM-5.3 Flash，价格比官方低约20%（输入$0.12/百万tokens），OpenAI兼容接口；$25未在官网首页明示，注册后在Billing里显示，有效期未公布。",
+      "sourceName": "Deal Hunter",
+      "sourceUrl": "https://river.ai/api",
+      "category": "deal",
+      "imageUrl": null,
+      "publishedAt": "2026-11-21T09:43:10.993Z"
+    },
+    {
+      "id": 35,
+      "title": "组间休息 2 分钟就够了：8 周试验与随意休息效果相当，还省 22 分钟",
+      "summary": "40 名有训练经验者随机试验，固定约 2 分钟休息与自选休息在增肌、力量上无实质差别。11 月新研究合集还涉及素食增肌与超高蛋白肾脏指标。",
+      "sourceName": "FitArchive",
+      "sourceUrl": "https://www.fitarchive.app/blog/rest-between-sets-protein-research-november-2026/",
+      "category": "other",
+      "imageUrl": "https://fitarchive.app/images/blog/research-2026-11b/social-en.jpg",
+      "publishedAt": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Signal 默认拦系统 AI 读聊天：iOS 27 与安卓开启截屏防护",
+      "summary": "为防 Gemini、Siri 等系统级助手从屏幕读取聊天，Signal 默认阻止应用内截屏。安卓在检测到助手读屏时自动开启屏幕安全，可在设置关闭。",
+      "sourceName": "Signal 官方博客",
+      "sourceUrl": "https://signal.org/blog/protecting-your-privacy/",
+      "category": "other",
+      "imageUrl": "https://signal.org/blog/images/protecting-your-privacy-opengraph.png",
+      "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Hermes Agent：会自我学习的开源智能体，26.5 万星，支持 Windows 原生",
+      "summary": "做完复杂任务会自己建技能、沉淀记忆，还能从 Telegram 等渠道对话。支持任意模型与 $5 VPS 部署，也有安卓 Termux 包。",
+      "sourceName": "GitHub · NousResearch/hermes-agent",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/130e922b9d2a2b5968132d88f938b26d5351b8b5a2a153bb2d03a1afced41701/NousResearch/hermes-agent",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 32,
+      "title": "OpenMausBot：开源版 Grok Bot，聊天界面里养一队 AI 机器人",
+      "summary": "每个机器人是真实的 Claude 或 Codex 智能体，有各自模型、记忆与电脑，操作前会先请示。2.6 万星，本地优先，Windows 有安装包。",
+      "sourceName": "GitHub · milind-soni/OpenMausBot",
+      "sourceUrl": "https://github.com/milind-soni/OpenMausBot",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/86de0493898f38ad67b731962a7e02853e575b19bf8fa9f1183439e7a1cd083a/milind-soni/OpenMausBot",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 31,
+      "title": "OpenClaw：39.5 万星的开源个人智能体，跑在自己电脑上",
+      "summary": "网关式个人助手，接 WhatsApp、Telegram、Discord 等 20 多个渠道，状态与密钥留在本机。Windows、安卓均有客户端，无付费层。",
+      "sourceName": "GitHub · openclaw/openclaw",
+      "sourceUrl": "https://github.com/openclaw/openclaw",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/fdaf50aba17267a426b1b5c8345d0d8e086ae86b829b4e696c0009439764a396/openclaw/openclaw",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 30,
+      "title": "阿里开源 Open Code Review：确定性流程加 LLM，审 PR 更准更省 token",
+      "summary": "源自阿里内部评审工具，行级精确定位，内置空指针、线程安全、XSS 等规则。5.4 万星，支持 Claude Code、Codex，委派模式不用另配 key。",
+      "sourceName": "GitHub · alibaba/open-code-review",
+      "sourceUrl": "https://github.com/alibaba/open-code-review",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 29,
+      "title": "Cloudflare 开源 security-audit 技能：六阶段给代码做安全审计",
+      "summary": "侦察、覆盖式 hunting、独立验证、结构化报告分阶段跑，结论只分已确认、待验证、已否决。7.6 万星，MIT 协议，可装进常用编码智能体。",
+      "sourceName": "GitHub · cloudflare/security-audit-skill",
+      "sourceUrl": "https://github.com/cloudflare/security-audit-skill",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/30d977094174a2bff357f40d5b5269625f90beed0da5d154bbffd2a976aca22c/cloudflare/security-audit-skill",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 28,
+      "title": "Orca：13.1 万星的开源智能体 IDE，多智能体并行跑在独立 worktree",
+      "summary": "一个协调智能体拆任务，多个工作智能体并行写代码，各自有记忆文件。桌面支持 Windows，手机 App 可收审批提醒、远程盯进度。",
+      "sourceName": "GitHub · stablyai/orca",
+      "sourceUrl": "https://github.com/stablyai/orca",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/48fb95729133da335e070a641be2f9d97a4d185e66ff62c215cb04e1742320e2/stablyai/orca",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 27,
+      "title": "agent-browser：给 AI 智能体的浏览器命令行，5.3 万星",
+      "summary": "Rust 写的 CLI，让智能体按无障碍树读页面、点元素、填表单，支持 MCP 与技能。Windows 有原生二进制，适合给 DSH 加联网操作能力。",
+      "sourceName": "GitHub · vercel-labs/agent-browser",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/5700b168cb30c593f0d40741a80a7d5b6f3ebcaeb14f3af8f15a5d47307d071e/vercel-labs/agent-browser",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 26,
+      "title": "国产安卓去广告 v0.4.5：vivo 也能用，不 root、可还原",
+      "summary": "11 月 18 日更新，修华为通知误关等问题。关系统广告、热搜与营销推送，有 Windows 桌面客户端与手机版，vivo X 系列已实测。",
+      "sourceName": "GitHub · rddmwmddr/android-ad-cleaner",
+      "sourceUrl": "https://github.com/rddmwmddr/android-ad-cleaner",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/e2944a35768a06134ad5f1bdd2cfad5e381c05411dbdf0c5d7414bc8f149b23f/rddmwmddr/android-ad-cleaner",
+      "publishedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "ECC：30.7 万星的智能体工作台，72 个 Agent 与 328 个技能一次装好",
+      "summary": "按计划—测试—实现—复核—记忆的流程管编码智能体，支持 Claude Code、Codex、Copilot 等。Windows 有分步安装指引，MIT 开源免费。",
+      "sourceName": "GitHub · affaan-m/ECC",
+      "sourceUrl": "https://github.com/affaan-m/ECC",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/f9f74ea8e05427e1210acb980966901a6f37b45f39cef36986a5787e926fdcab/affaan-m/ECC",
+      "publishedAt": "2026-11-21T05:03:17.583Z"
+    },
+    {
+      "id": 24,
+      "title": "微软 MAI Code 2 与 Code 2 Flash 进 GitHub Copilot，Flash 版免费档可用",
+      "summary": "MAI Code 2 主打多文件调试与仓库级推理，Flash 版轻量快速。Copilot 桌面、CLI 与手机端均可切换，Flash 不用付费订阅也能试。",
+      "sourceName": "GitHub Changelog",
+      "sourceUrl": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/",
+      "category": "ai",
+      "imageUrl": "https://github.blog/wp-content/uploads/2026/11/708477214-1cb51fc6-9621-41e7-b5bb-ae9007edc021.png",
+      "publishedAt": "2026-11-17T00:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Google 发布 Gemini 4 Neon：1M 上下文，定位编码与高频长程智能体",
+      "summary": "Neon 由 Carbon 衍生，兼顾深度与效率，CursorBench 与 Agents' Last Exam 表现靠前。已在 Gemini API 与 Antigravity 上线，适合做主力编码模型。",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol：旗舰降价 20%，日常任务更省 token",
+      "summary": "Astra 主打复杂专业工作与科学计算，Sol 面向日常编码与多步智能体流程。已进 ChatGPT Work、Codex 与 API，Astra 输入 $8/百万 token。",
+      "sourceName": "OpenAI 官方博客",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol/?ref=testingcatalog.com",
+      "category": "ai",
+      "imageUrl": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/44573edd-9653-49b3-ba07-7b3643545ef9.d3072be3.png",
+      "publishedAt": "2026-11-17T00:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "小米 18 Pro 系列全球发布：双 200MP 徕卡相机、背面副屏，1399 欧元起",
+      "summary": "小米 11 月 18 日在巴黎全球发布 18 Pro 与 18 Pro Max，首次把 Pro 系列带出中国：背面 2.7/2.9 英寸副屏可当后摄自拍取景器，双 200MP 徕卡相机，骁龙 8 Elite Gen 6 系列芯片，6000/7050mAh 电池。主人和女友都关注摄影，安卓旗舰的这个副屏自拍设计值得一看；起售价 1399/1599 欧元，不在美国和加拿大销售。",
+      "sourceName": "Imaging Resource",
+      "sourceUrl": "https://www.imaging-resource.com/news/xiaomi-18-pro-series-launches-globally-with-dual-displays-and-leica-cameras/",
+      "category": "other",
+      "imageUrl": "https://media.imaging-resource.com/2026/11/18192035/xiaomi-18-pro-launch.jpg",
+      "publishedAt": "2026-11-17T16:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "力量训练前到底要不要吃碳水？AUT 新研究",
+      "summary": "奥克兰理工大学 11 月 18 日发布博士研究：练前/练中吃碳水对高容量上肢力量训练的总训练量没有影响，但初步下肢实验显示，大肌群训练会消耗 50–77% 的肌糖原，碳水有帮助。结论是平时空腹 8 小时以上、训练超 45 分钟或练腿时，练前吃 20–30 克碳水（如一根香蕉）才有意义，不用每练必吃。",
+      "sourceName": "AUT News（奥克兰理工大学）",
+      "sourceUrl": "https://www.aut.ac.nz/news/stories/do-we-really-need-carbs-to-fuel-our-gym-sessions",
+      "category": "other",
+      "imageUrl": "https://www.aut.ac.nz/__data/assets/image/0007/1189771/Andrew-King-weightlifting.jpg",
+      "publishedAt": "2026-11-17T16:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "华为新子品牌 OSTA 首款手机 O1 Pro 发布：宽屏 16:9.5、2 亿像素、7000mAh，5499 元起",
+      "summary": "华为 11 月 20 日在国内发布卖掉荣耀六年后的首个新手机子品牌 OSTA，首款 O1 Pro 用 6.39 英寸 16:9.5 宽屏、麒麟 9030S、2 亿像素主摄和 7000mAh 电池，首发鸿蒙 7 AI 先锋版，12GB+256GB 首发价 5499 元。国内发售、无海外计划、无谷歌服务，适合关注国产 AI 手机动向的主人参考。",
+      "sourceName": "Gizmochina",
+      "sourceUrl": "https://www.gizmochina.com/2026/11/20/huawei-osta-o1-pro-launches-specs-price/",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-11-20T09:08:39.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Windows 11 可选更新 KB5132057：新搜索、新 Run 对话框，28 项改动",
+      "summary": "微软 11 月 20 日推送 Windows 11 25H2/26H2 十一月可选预览更新 KB5132057，带来基于 WinUI 3 的新搜索体验（去掉推广内容）、94 毫秒弹出的新 Run 对话框和暗光下更好用的 Windows Hello，以及文件资源管理器搜索提速。这是主人 Windows 台式机可直接装的更新，且是今年最后一个非安全预览更新。",
+      "sourceName": "BleepingComputer",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/",
+      "category": "other",
+      "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/11/17/windows_11_haedpic.jpg",
+      "publishedAt": "2026-11-20T09:25:35.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Gemini Tasks 在美日韩等六国免费开放，跑在 Gemini 4 Hydrogen 上",
+      "summary": "Google 11 月 17 日宣布，原先只给付费订阅的 Gemini 多步骤任务助手 Tasks 改为在美国、日本、韩国、加拿大、澳大利亚、印度免费开放，基于新模型 Gemini 4 Hydrogen，可后台完成查资料、订行程等多步任务。免费六国不含中国，但主人已有家庭组共享的 Google AI Pro，本就可用。",
+      "sourceName": "Google 官方博客",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "category": "x",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566_1.width-1300.png",
+      "publishedAt": "2026-11-16T16:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Gemini Computer Use 登陆 Mac：可在后台替你操作应用和网页",
+      "summary": "Google 11 月 19 日宣布 Gemini Mac 应用新增 Computer Use，可在隔离后台窗口里帮你点按、填表、批量处理文件和网页，你的屏幕和光标不受影响。这是桌面 AI 智能体走向“真动手”的又一步，值得关注其后续是否扩展到 Windows；但注意目前仅限美国英文、Apple Silicon Mac，且需 Google AI Plus/Pro/Ultra 订阅，主人是 Windows 台式机，暂时用不上。",
+      "sourceName": "Google 官方博客",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+      "category": "x",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_header_CU_copy.width-1300.png",
+      "publishedAt": "2026-11-18T16:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "claude-mem：给 coding agent 加跨会话记忆，下次开局不再从零开始",
+      "summary": "开源记忆引擎，在 agent 工作时自动记录、压缩会话内容，下个会话先注入相关摘要再开工，支持 Claude Code、Codex、OpenCode 等 15+ 种 agent，并明确支持 DSH，记忆存本地。注意：默认云端 observer 有 30 天免费试用、需绑支付方式；也可改用自己的 Gemini/OpenRouter key，适合现有的记忆层思路作参考或补充。",
+      "sourceName": "GitHub · thedotmack/claude-mem",
+      "sourceUrl": "https://github.com/thedotmack/claude-mem",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1048065319/62ccff98-4c97-4bab-97b7-ed6e1995cfba",
+      "publishedAt": "2026-11-21T03:45:52.889Z"
+    },
+    {
+      "id": 14,
+      "title": "CLI-Anything：给任意软件生成 CLI，让 AI agent 直接操作它",
+      "summary": "港大团队开源项目，自动为 Blender、FreeCAD、Obsidian、LibreOffice、n8n 等软件生成命令行接口和 SKILL.md，再通过 CLI-Hub 一键安装，让 Claude Code、Codex、DSH 等 agent 直接调用这些软件干活。有中文文档，适合把 agent 的能力从写代码扩展到日常桌面软件自动化。",
+      "sourceName": "GitHub · HKUDS/CLI-Anything",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/ef521d577f701aed19644883fff4f48fe2fa3c4e51d5059685df2dae312f06cb/HKUDS/CLI-Anything",
+      "publishedAt": "2026-11-21T03:45:52.889Z"
+    },
+    {
+      "id": 13,
+      "title": "Craft Anything：让 agent 先研究任意软件，再帮你从零复刻一个",
+      "summary": "纯 Rust 开源逆向 + 构建引擎，研究网站、桌面应用、游戏或文件后，让已登录的 coding agent 按要求重建一个新项目，并逐项比对原版修正。有 Windows 安装包和 320 个 MCP/CLI 工具，agent 可直接调用；目前是早期 alpha 版，适合快速做小工具原型。",
+      "sourceName": "GitHub · storytold/craft-anything",
+      "sourceUrl": "https://github.com/storytold/craft-anything",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/392aa72fd857ab5e5969554c063bf0a4e0fae6ce9ab011b09d3d9b83ad946846/storytold/craft-anything",
+      "publishedAt": "2026-10-31T14:50:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "BatteryHub：Windows 任务栏直接看鼠标、耳机、手柄电量，免费小工具",
+      "summary": "免费开源的 Windows 10/11 托盘小工具，仅约 350KB、占 2MB 内存，无需装厂商软件，直接在任务栏显示无线鼠标、键盘、耳机、手柄的电量，支持罗技、雷蛇、SteelSeries 等品牌和低电量提醒，电量历史只存本地。",
+      "sourceName": "GitHub · krisgfx9/Wireless-Device-Battery-Monitor",
+      "sourceUrl": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "category": "github",
+      "imageUrl": null,
+      "publishedAt": "2026-11-16T19:28:29.000Z"
+    },
+    {
+      "id": 11,
+      "title": "rust-anything：把应用逐段重写为 Rust，每一步都用录制行为验算",
+      "summary": "先录制原应用（TypeScript/Python/Go 等）的真实行为，再让 coding agent 一段段写 Rust 实现，每段都回放录制用例比对，全部通过才算完成。提供 Windows 预编译二进制和 Claude Code/Codex 插件，实测 Prettier 移植后快 19 倍，适合用 agent 做小型工具提速。",
+      "sourceName": "GitHub · erkamyaman/rust-anything",
+      "sourceUrl": "https://github.com/erkamyaman/rust-anything",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1459971684/45485be8-dd9b-4caa-9e29-35dbccff7519",
+      "publishedAt": "2026-11-16T12:10:36.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Claude-BugHunter：83 个漏洞挖掘技能，让 agent 按真实披露报告的方法找漏洞",
+      "summary": "基于 681 份公开披露报告整理的 Claude Code 技能包，含 83 个技能、15 条斜杠命令，覆盖 Web 漏洞、OAuth、GraphQL 等 24 类问题，支持 Claude Code、Codex、OpenCode、Antigravity，Windows 也有 PowerShell 安装脚本。仅限自己拥有或已授权测试的目标使用。",
+      "sourceName": "GitHub · elementalsouls/Claude-BugHunter",
+      "sourceUrl": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d",
+      "publishedAt": "2026-11-21T03:45:52.889Z"
+    },
+    {
+      "id": 9,
+      "title": "PhoneBox：旧安卓手机变身桌面面板，监控电脑、管 AI 编程会话",
+      "summary": "免费开源，Windows 桌面端 + 安卓 App（无需 root、无云端账号），126 个小部件、30 个模板，可显示 CPU/GPU、Claude/Codex 用量与会话、GitHub 状态，还能在手机上点“允许/拒绝”批复 agent 的权限请求。支持 USB 或 Wi-Fi/Tailscale 连接，适合把闲置安卓机利用起来。",
+      "sourceName": "GitHub · ersinkoc/phonebox",
+      "sourceUrl": "https://github.com/ersinkoc/phonebox",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/611896ee9858b71ae106c83dac999c24e92dd7900b3bd72c466f47af6189e0e7/ersinkoc/phonebox",
+      "publishedAt": "2026-11-07T16:45:16.000Z"
+    },
+    {
+      "id": 8,
+      "title": "T3 Code：一个界面同时管 Claude Code、Codex 等多个 coding agent，手机也能批复",
+      "summary": "开源控制平面，在 Windows 台式机上跑 coding agent，统一管理多 agent 会话、换模型、Git worktree，还能用 Android 手机远程查看和批复下一步。免费 MIT 协议，用自己已登录的 agent 账号即可，正好匹配 Windows 台式机 + 安卓手机 + Tailscale 的组合。",
+      "sourceName": "GitHub · pingdotgg/t3code",
+      "sourceUrl": "https://github.com/pingdotgg/t3code",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/73aa0331ed557465c3209bb8462b85abf5a6704105a54112291c6d7d8dcdac76/pingdotgg/t3code",
+      "publishedAt": "2026-11-21T03:45:52.889Z"
+    },
+    {
+      "id": 7,
+      "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol：旗舰降价 20%，Sol 主打日常高性价比",
+      "summary": "OpenAI 11 月 17 日发布 GPT-6.2，Astra 是旗舰（API $8/$40 每百万 token，比上一代便宜 20%），Sol 是日常高效款（$2/$10 不变），在 FrontierCode 2.0 上接近 Astra 效果、成本约五分之一。只进 ChatGPT Work 和 Codex 及 API，不进普通 Chat，主人 ChatGPT Plus 到 12 月 14 日，可在 Work 模式里试用。",
+      "sourceName": "OpenAI 社区官方公告",
+      "sourceUrl": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531/1",
+      "category": "ai",
+      "imageUrl": "https://us1.discourse-cdn.com/openai1/optimized/4X/e/b/0/eb010b111f193137520f06dc148808ec00e3ef5e_2_1024x576.jpeg",
+      "publishedAt": "2026-11-17T18:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Gemini CLI v0.70.0 发布（11 月 19 日）：以稳定性修复为主",
+      "summary": "Google 开源终端 agent Gemini CLI 11 月 19 日发布 v0.70.0，主要是修复：保留 Unicode 提示词、认证重启后保留所选 worktree、跳过不安全的系统 MCP 服务器、收紧 shell 策略检查等。没有新功能，但在 Windows 终端里用 Gemini CLI 免费档会更稳；注意 Magpie 里 Gemini CLI 目前是关闭状态。",
+      "sourceName": "Gradually · Gemini CLI 更新日志",
+      "sourceUrl": "https://www.gradually.ai/en/changelogs/gemini-cli/",
+      "category": "ai",
+      "imageUrl": "https://www.gradually.ai/images/og/default-og.webp",
+      "publishedAt": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Onlook 发布开源桌面版画布编辑器：可视化改 React 应用，agent 直接改真实仓库文件",
+      "summary": "11 月 20 日消息，Onlook 推出免费、本地优先的开源桌面应用，把真实 Git 仓库跑在无限画布上，接自己的 Claude Code 或 Codex 账号，让 agent 直接改仓库里的真实文件，还能一键提 PR。适合做网页/设计类小工具时可视化改界面，但目前只有 macOS 安装包，Windows 还在等候名单。",
+      "sourceName": "Agents Daily",
+      "sourceUrl": "https://agentsdaily.dev/archive/onlook-releases-open-source-desktop-canvas-editor-for-designers-using-claude",
+      "category": "ai",
+      "imageUrl": "https://agentsdaily.dev/images/abb444b0452b9e1e42e655cf627b27ba.jpg",
+      "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Signal 默认拦截截图，防手机内置 AI 助手偷读聊天",
+      "summary": "Signal 11 月 20 日宣布默认开启防护：iOS 上拦截应用内截图，Android 上检测到 AI 助手读屏时自动开启 Screen Security，目标是挡住系统级 agent 用 OCR 读走加密聊天。主人用 Vivo 安卓手机，这条直接相关；但 Signal 也承认防护不完整，macOS 上没有可靠办法。",
+      "sourceName": "Engadget",
+      "sourceUrl": "https://www.engadget.com/2323574/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents/",
+      "category": "ai",
+      "imageUrl": "https://www.engadget.com/img/gallery/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents/l-intro-1795205811.jpg",
+      "publishedAt": "2026-11-20T20:18:09.000Z"
+    },
+    {
+      "id": 3,
+      "title": "TestSprite 4.0 发布：独立 AI 测试 agent，替编码 agent 验货",
+      "summary": "11 月 20 日发布的独立测试 agent，不再让写代码的 agent 自己给自己打分，而是在真实浏览器里前后端全测并给出证据，支持 MCP 与开源 CLI，可接 Claude Code / Codex / Cursor。有免费档，适合在 Windows 桌面 AI 编码流程里验 DSH / Codex 写出来的东西。",
+      "sourceName": "TestSprite 官方新闻稿",
+      "sourceUrl": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/testsprite-4.0-launches-an-independent-testing-agent-to-verify-wh-1254595",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Genie 4 上线 Gemini API：文字/图片生成可玩的 720p 互动世界",
+      "summary": "Google 11 月 19 日把世界模型 Genie 4 接进 Gemini API 和 AI Studio，一句话或一张图就能生成 720p、24fps、带同步音频的可探索世界，可边玩边改场景。适合做交互原型和 agent 训练场景试玩，但按秒付费（约 $0.10/秒），不是免费档。",
+      "sourceName": "Google 官方博客",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "category": "ai",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Genie_4_Social_Share.max-1440x810.png",
+      "publishedAt": "2026-11-19T17:00:00.000Z"
+    },
+    {
+      "id": 1,
+      "title": "Google 发布 Gemini 4 Neon：编码智能体榜第一，1M 上下文",
+      "summary": "Google 11 月 18 日发布 Gemini 4 Neon，定位在 Carbon 与 Hydrogen 之间，编码智能体指数排名第一、1M 上下文、四档思考级别。主人已有家庭组共享的 Google AI Pro 和 Antigravity，可直接使用，适合做主力编码与长流程 agent 模型。",
+      "sourceName": "Google 官方博客",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "category": "ai",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
     }
   ]
 }
