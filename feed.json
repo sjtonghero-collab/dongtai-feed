@@ -1,7 +1,387 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T02:20:41.025193Z",
+  "generatedAt": "2026-12-02T02:15:21.038674Z",
   "items": [
+    {
+      "id": 380,
+      "title": "Advent of Code 2026 开赛：每天一道编程小谜题",
+      "summary": "一年一度的 Advent of Code 已于 12 月 1 日开赛，每天解锁一道编程谜题、持续到圣诞节，免费参加，桌面上直接做，适合边玩边练手。",
+      "sourceName": "Advent of Code",
+      "sourceUrl": "https://adventofcode.com/",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 379,
+      "title": "黄仁勋出席国会听证会：AI 已成美国经济支柱",
+      "summary": "英伟达 CEO 黄仁勋 12 月 3 日将就芯片问题出席美国参议院银行委员会听证会；白宫此前态度反复后，商务部长卢特尼克也同意赴国会作证。",
+      "sourceName": "金十数据",
+      "sourceUrl": "https://flash.jin10.com/detail/20261202093820408800",
+      "category": "other",
+      "imageUrl": "https://cdn.jin10.com/assets/img/commons/logo_v3_s.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 378,
+      "title": "Yab：开源、AI 友好的双内核浏览器",
+      "summary": "开源双内核浏览器，主打 AI 友好，适合舍不得 Arc 的用户在桌面上试用，可直接下载安装。",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/119310",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 377,
+      "title": "Agora：开源的 Android LLM 聊天工具",
+      "summary": "少数派 App+1 推荐的开源 LLM 聊天应用，专为 Android 用户设计，手机上就能直接和各类大模型聊天，可免费试用。",
+      "sourceName": "少数派",
+      "sourceUrl": "https://sspai.com/post/116773",
+      "category": "ai",
+      "imageUrl": "https://rssfile.sspai.com/2026/11/18/a8d2242a84eddf050e8ec568cb0a5475.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 376,
+      "title": "Google Play 积分贬值：兑 1 美元从 100 积分涨到 150 积分",
+      "summary": "Google Play 积分兑换比例下调，兑换 1 美元所需积分从 100 涨到 150，2027 年 1 月 5 日生效；手头有积分的可在生效前先用掉。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155011.html",
+      "category": "other",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155011T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 375,
+      "title": "谷歌搜索改政策：不再强迫用户共享数据用于训练 AI 模型",
+      "summary": "谷歌搜索调整 AI 训练政策，用户后续可以控制搜索历史和 AI 训练，不再像以前那样保存搜索历史就必须授权数据给谷歌训练模型。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155008.html",
+      "category": "other",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155008T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 374,
+      "title": "JetBrains 再次涨价 9.2%，提前续费最多可锁价 3 年",
+      "summary": "JetBrains 宣布全家桶等产品涨价 9.2%，2027 年 2 月 1 日起按新价格扣费；提前开通或续订最多可锁价 3 年，续费时会把剩余时长价值抵扣进 3 年。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155007.html",
+      "category": "ai",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155007T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 373,
+      "title": "谷歌更新反重力条款：合规调用不封整个谷歌账号",
+      "summary": "谷歌更新 Antigravity 附加条款，明确允许其他智能体或工具通过合规方式调用反重力；违规只会暂停反重力服务访问，不会导致整个谷歌账号被封，用户也可申诉恢复。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155006.html",
+      "category": "ai",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155006T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 372,
+      "title": "被喷后谷歌撤回反重力自定义智能体 4 倍配额消耗",
+      "summary": "谷歌反重力 CLI 更新后自定义智能体配额消耗突然变成 4 倍，引发开发者抗议后谷歌已撤回该调整，无需更新客户端，消耗速度恢复为 1 倍。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155005.html",
+      "category": "ai",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155005T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 371,
+      "title": "123 云盘官宣：免费用户不再支持上传和下载文件",
+      "summary": "123 云盘公告称，即日起免费用户仅支持秒传和保存他人分享的文件，不再默认获得每月免费下载流量，自己账号里的文件也取不回来了，下载须开会员或充值流量。",
+      "sourceName": "蓝点网",
+      "sourceUrl": "https://www.landian.news/archives/155004.html",
+      "category": "other",
+      "imageUrl": "https://img.lancdn.co/landian/2026/12/155004T.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 370,
+      "title": "谷歌今天迈出第一步：Gemini 订阅有望接入第三方 Agent 工具",
+      "summary": "谷歌 Logan Kilpatrick 11 月 20 日预告“12 月 2 日迈出第一步”，回应让 Gemini 订阅用于任意第三方 Agent 工具的呼声；OpenClaw 当天直播请他做客。注意此前有用户因把 Gemini 订阅接进第三方编程工具被封号，谷歌称正在修复。",
+      "sourceName": "Enjoy.dev",
+      "sourceUrl": "https://enjoy.dev/blog/gemini-plan-other-apps-december-2/",
+      "category": "ai",
+      "imageUrl": "https://enjoy.dev/brand/icon-512.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 369,
+      "title": "“股神”巴菲特去世，享年 96 岁",
+      "summary": "伯克希尔-哈撒韦 12 月 1 日公告，名誉主席沃伦·巴菲特当日去世，享年 96 岁。执掌公司约 60 年的“奥马哈先知”谢幕，CEO 已于今年 1 月交接给格雷格·阿贝尔。",
+      "sourceName": "新华网",
+      "sourceUrl": "https://www.news.cn/fortune/20261202/cbbb73b22b3b4f549c024e03ecce297f/c.html",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 368,
+      "title": "亚马逊发布首款自研开放权重模型 Ergo",
+      "summary": "亚马逊在 re:Invent 2026 发布首款自研开放权重模型 Ergo，1.1 万亿参数、专为编程与长流程 Agent 任务设计，权重可在 Hugging Face 免费下载商用，Bedrock 上每百万输入 token 1 美元。",
+      "sourceName": "About Amazon",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "ai",
+      "imageUrl": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 367,
+      "title": "俄军大规模空袭基辅，英国大使公邸受损；众院通过比例定数削减 31 席法案",
+      "summary": "12 月 2 日主要消息汇总：俄军对乌克兰发动大规模攻击，基辅住宅与医院受损、英国大使公邸亦受波及；日本众议院 12 月 1 日通过比例代表定数削减 31 席的选举制度改革法案，总定数将从 465 减至 434，法案已送交参议院。",
+      "sourceName": "note.com",
+      "sourceUrl": "https://note.com/clever_otter54/n/nd0227a551fc0",
+      "category": "other",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343566640/rectangle_large_type_2_7876a119d40c0131c7947171c8d3658d.png?fit=bounds&amp;quality=85&amp;width=1280",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 366,
+      "title": "新研究：训练者每天多补碳水，未见增肌与力量额外收益",
+      "summary": "发表于《Nutrients》的一项交叉试验让 20 名有经验的训练男性各进行 8 周对比：每天蛋白粉之外再加 54 克碳水（多约 485 大卡），与只喝蛋白粉相比，瘦体重、肌肉厚度与深蹲最大力量均无显著差异。提示：蛋白吃够、训练量到位的前提下，单纯多吃碳水未必多长肌肉。",
+      "sourceName": "Nutrients（MDPI）",
+      "sourceUrl": "https://mdpi-res.com/d_attachment/nutrients/nutrients-18-01961/article_deploy/nutrients-18-01961-v2.pdf?version=1782089444",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 365,
+      "title": "安卓 12 月功能更新：碰一碰传文件扩至小米、OPPO 等机型，谷歌相册加视频模板",
+      "summary": "谷歌开始推送 12 月安卓功能更新：碰一碰分享（Tap to Share）从 Pixel 扩至小米 17/18 Pro、OPPO Find X10、摩托罗拉等机型，两机轻碰即可传照片视频；Gemini 进驻 Android Auto，可语音读邮件、改日程；谷歌相册新增按节拍自动剪辑的视频模板；Gboard 新增手语转文字。分批推送，数月内陆续到达。",
+      "sourceName": "The Circuitry",
+      "sourceUrl": "https://thecircuitry.to/article/androids-december-drop-adds-tap-to-share-asl-sign-to-text-and-more-mx59ohoc",
+      "category": "other",
+      "imageUrl": "https://thecircuitry.to/api/og?title=Android%27s%20December%20Drop%20adds%20tap%20to%20share%2C%20ASL%20sign-to-text%20and%20more&amp;category=Tech&amp;priority=feature&amp;verified=true&amp;image=https%3A%2F%2Fiykdjrslzayhatqpelyr.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Farticle-images%2F7a7f940b643b4c16-e2f96541398361aa.webp",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 364,
+      "title": "新荟萃分析：练后才补不如天天补，日常补蛋白对握力提升更明显",
+      "summary": "11 月 17 日发表于《Nutrients》的荟萃分析汇总 17 项试验、905 名 60 岁以上肌少症老人：力量训练加营养补充平均多提升握力约 1.97 公斤；其中每天补充组优势约 2.5 公斤，仅练后补充组约 1.03 公斤且统计上不确定。注意：两组从未直接头对头比较过，结论是跨研究比较的规律，练力量本身仍是根本。",
+      "sourceName": "Health After 40 Science",
+      "sourceUrl": "https://blog.healthafter40science.com/articles/2026-12-01-supplement-timing-sarcopenia-grip-2026",
+      "category": "other",
+      "imageUrl": "https://blog.healthafter40science.com/images/2026-12-01-senior-man-dumbbells-home.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 363,
+      "title": "金正恩 44 年来首次国宾访华，中朝首脑北京会谈、确认加强经济合作",
+      "summary": "12 月 1 日下午，习近平在北京人民大会堂同来华国事访问的朝鲜劳动党总书记金正恩举行会谈，双方确认加强高层往来与经贸、基础设施、旅游等合作。这是朝鲜最高领导人 44 年来首次以国宾身份访华。",
+      "sourceName": "哈尔滨日报（新华社）",
+      "sourceUrl": "https://harbin.joyhua.cn/hebrb/20261202/mhtml/index_content_20261202001001.htm",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 362,
+      "title": "国际油价单日大涨近 5%，WTI 收于 86.41 美元",
+      "summary": "12 月 1 日国际油价大涨近 5%：霍尔木兹海峡油轮遇袭引发中东供应担忧，WTI 收于每桶 86.41 美元（涨 4.01 美元），布伦特收于 94.79 美元。若涨势持续，国内成品油价与出行、物流成本可能跟涨。",
+      "sourceName": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/markets/oil-rises-over-4-as-demand-rebounds-middle-east-supply-disrupted-14093336.html",
+      "category": "other",
+      "imageUrl": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824205236_crude.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 361,
+      "title": "美国拟对 14 个经济体加征新关税，中国最高 20%（另加原有关税）",
+      "summary": "美国贸易代表办公室 11 月 25 日宣布，拟依据 301 调查对 14 个经济体加征关税：中国最高 20%（在原有关税之上）、印度最高 25%、欧盟、日本、韩国等最高 15%、越南最高 35%，目前只是提案、公开征求意见至 2027 年 1 月 5 日，尚未生效。涉及汽车、电池、芯片、纺织等行业，或影响出口与进口商品价格。",
+      "sourceName": "BDO",
+      "sourceUrl": "https://www.bdo.com/insights/tax/ustr-proposes-new-section-301-tariffs-on-imports-from-14-economies",
+      "category": "other",
+      "imageUrl": "https://www.bdo.com/getContentAsset/d95a5dc6-18e5-4626-995c-9707db840811/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/OpenGraph-Default-122x630.png?language=en",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 360,
+      "title": "金乡大蒜 12 月 1 日行情：总体平稳，一般混级 1.74–1.84 元/斤",
+      "summary": "12 月 1 日金乡库内大蒜行情基本平稳，新增货源不多，买家刚需采购、挑拣限价，成交量略有增加：蒜米料 1.10–1.45 元/斤，一般混级 1.74–1.84 元/斤，好混级 2.15–2.25 元/斤，中大混级 2.40–2.50 元/斤。",
+      "sourceName": "国际大蒜贸易网",
+      "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7024",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 359,
+      "title": "冒险岛国服 V230「超频驱动」今日上线，终极任务与多项系统改版齐发",
+      "summary": "12 月 2 日冒险岛 V230「超频驱动」正式开启：星星、淬星转为系统货币且同世界角色共享，联盟攻击队改为可自由分配的联盟属性，开放第 5 个冠军栏位，新增内在能力自动重设与怪物公园扫荡；大型剧情活动「终极任务：城邦暗涌」同步登场，高能斗燃极限角色 260 级前可享 1+4 快速成长。",
+      "sourceName": "爱玩游戏网",
+      "sourceUrl": "https://www.iwanboy.com/news/Detail/38854",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 358,
+      "title": "微信 AI 向手机厂商开门：vivo 等系统助手可直接发微信消息、打微信电话",
+      "summary": "腾讯客服确认，微信正与华为、小米、荣耀、OPPO、vivo 等手机厂商合作推出 A2A 助手能力，多家已完成接入：通过手机系统 AI 助手（如 vivo 的蓝心小 V）可直接发起微信音视频通话或向指定好友发消息，基于双方授权的 Agent 对接机制。主人用的正是 vivo 手机，留意系统助手更新后是否出现该能力。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/p/3839575253993985",
+      "category": "ai",
+      "imageUrl": "https://img.36krcdn.com/hsossms/20260605/v2_99bf662ac7d74d25a5ba64b0ebf0b8f0@10269314_oswg1017755oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 357,
+      "title": "微信原生 AI 助手「小微」低调灰测：能发消息、打电话、调小程序办事",
+      "summary": "微信主界面左上角出现一只绿色小眼睛，点进是原生 AI 助手「小微」（测试版）：能用文字或语音操作微信功能，如调设置、发消息、打电话、点外卖，还能调起小程序完成挂号、打车、订酒店、充话费，甚至一句话生成小程序。主模型为腾讯自研 WeLM，部分回答由 DeepSeek 兜底。目前仍在灰测，主人可留意自己的微信是否已出现入口。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/p/3865254344168457",
+      "category": "ai",
+      "imageUrl": "https://img.36krcdn.com/hsossms/20260623/v2_9cb7ab99de7d4907913cc228f0857fd0@46958@ai_oswg1042710oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 356,
+      "title": "免费听写 App Yap：本地语音转文字，支持 25 种语言、安卓可用",
+      "summary": "Yap 是 12 月 1 日上榜的当日 AI 工具，一款免费的本地听写 App，语音在设备端转文字、不上传录音，支持 25 种语言，覆盖 Windows、macOS、安卓、iOS 与 Chrome 扩展，写文案、记笔记时直接对着光标说话就行。",
+      "sourceName": "Daily AI Tools",
+      "sourceUrl": "https://dailyaitools.ai/tools/yap/",
+      "category": "ai",
+      "imageUrl": "https://dailyaitools.ai/social/yap.png",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 355,
+      "title": "安卓免费 App Buddy：把 Claude Code、Codex、Antigravity 装进口袋",
+      "summary": "Buddy 是一款免费安卓 App，让 AI 编程 Agent 直接在手机上跑：支持 Claude Code、Codex、Antigravity、Grok，以及无需账号的 OpenCode 免费模型，通过手机里的轻量 Linux 环境运行，还能用无障碍服务操作手机。11 月 29 日刚更新到 2.6.1 版，安卓 11 以上可装，安装包仅 6.3MB。",
+      "sourceName": "AndroidFreeware",
+      "sourceUrl": "https://www.androidfreeware.net/download-buddy-apk.html",
+      "category": "ai",
+      "imageUrl": "https://www.androidfreeware.net/thumbnails/q1YqySzJSVWyUnIqTUmpVHAM8FZwyS_Py8lPTFHSUcrMTQdKxegDaRMgmZyfVxyjnwRSqZtYkK2bll-km5iXUpSfmaJXkJeuVAsA/download-apk",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 354,
+      "title": "JetBrains 推出免费手机 App，在手机上遥控桌面 IDE 里的编程 Agent",
+      "summary": "JetBrains 12 月 1 日发布免费的 JetBrains Air 手机 App（iOS 与安卓都有），可连接桌面 IDE 里跑着的 Air 编程 Agent，离开电脑后在手机上发起会话、回复 Agent 的提问。需配合 2026.3 版以上的 JetBrains IDE 使用，安卓 8 以上可装。主人常用手机远程遥控 Agent，这个免费 App 值得一试。",
+      "sourceName": "VibeCoding",
+      "sourceUrl": "http://vibecoding.inc/articles/jetbrains-launches-a-mobile-app-to-control-air-coding-agents-from-your-phone",
+      "category": "ai",
+      "imageUrl": "https://vibecoding.inc/opengraph-image",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 353,
+      "title": "Antigravity 下架 Gemini 4 Argon 与 3.8 Flash，并重置了所有人额度",
+      "summary": "11 月 30 日起，Antigravity 模型选择器移除了 Gemini 4 Argon、Gemini 3.8 Flash 与 GPT-OSS，免费与 AI Plus 用户只剩 Gemini 4 Hydrogen；AI Pro 仍有 Neon、Carbon、Hydrogen、Orchestrator 和 Claude Sonnet/Opus 5.5。谷歌随后重置了 Gemini 额度，相当于重新满格。主人是 AI Pro 用户，打开 Antigravity 会发现可选模型变少了，但额度已重置。",
+      "sourceName": "Chrome Geek",
+      "sourceUrl": "https://www.chromegeek.com/antigravity-gemini-4-argon-3-8-flash-removed/",
+      "category": "ai",
+      "imageUrl": "https://www.chromegeek.com/wp-content/uploads/2026/12/cover-antigravity-argon-flash-removed.webp",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 352,
+      "title": "Anthropic 推迟下一代模型训练至少六周，呼吁给 AI 发展“限速”",
+      "summary": "Anthropic CEO Amodei 11 月 30 日宣布，下一代前沿模型的预训练从 11 月推迟到明年 1 月，至少晚六周，用来加固模型安全与对齐，并提议立法设 60–90 天“等待期”、限制新模型用于训练更强模型。短期内新 Claude 不会来，主人现有 Claude 相关计划不受影响。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "category": "ai",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 351,
+      "title": "阶跃星辰发布旗舰模型 Step 5，6000 亿参数、单任务成本降 36%",
+      "summary": "国产厂商阶跃星辰 12 月 1 日发布 Step 5，6000 亿参数 MoE（每 token 激活 270 亿）、100 万 token 上下文，智能指数 40 分，比预览版高 11 分；因每任务输出 token 减少 53%，单任务成本降约 36%。API 每百万输入 1 美元，开放权重即将推出。",
+      "sourceName": "Dataconomy",
+      "sourceUrl": "https://dataconomy.com/2026/12/01/stepfun-launches-step-5-with-36-lower-per-task-costs/",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 350,
+      "title": "GPT-5 与 o3 将于 12 月 11 日停用，调用它们的工具十天内要换模型",
+      "summary": "OpenAI 定于 12 月 11 日关闭 GPT-5、GPT-5 mini/nano/pro、o3、o3-pro 的 API，之后不再接受请求、也不会自动改道；后继是 GPT-6.1/6.2 系列。只用 ChatGPT 聊天的不受影响，用 API 或自动化工具（如 n8n、插件）调过这些模型名的主人要在 11 日前改配置。",
+      "sourceName": "TecAdmin",
+      "sourceUrl": "https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/",
+      "category": "ai",
+      "imageUrl": "https://tecadmin.net/wp-content/uploads/2026/12/openai-gpt-5-o3-shutdown-december-2026.jpg",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 349,
+      "title": "Gemini 2.5 Pro/Flash 昨日起停服，请求自动改道新模型、按新价计费",
+      "summary": "12 月 1 日起，Gemini API 的 gemini-2.5-pro 自动改道 gemini-3.8-flash，gemini-2.5-flash 改道 gemini-3.5-flash-lite，按新模型价格计费；12 月费用反而更便宜，但 3.8 Flash 明年 1 月 1 日起涨价。免费档的 2.5 Flash-Lite 不受影响。主人用的免费 API 若还写着旧模型名，实际跑的已是新模型，建议顺手更新配置。",
+      "sourceName": "Emergent",
+      "sourceUrl": "https://emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+      "category": "ai",
+      "imageUrl": "https://cdn.prod.website-files.com/6a0f028de6df6a6fd88c3f89/6b0f5ee2d5c7a39e505fe794_6b0f5ee0d5c7a39e505fe714_gemini-2-5-pro-flash-retired-rerouted-gemini-3-8.avif",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 348,
+      "title": "Inkworks",
+      "summary": "750 星；growth：未核实（2026-11-25 创建至今累计 750 星，11-25 后无更新）。Agent Skill，让编程助手生成可交互的 3D“工作原理”讲解页，像工程制图一样展示机器内部运转，可暂停、单步、调油门、旋转查看，支持 Claude Code、Codex、Cursor、Gemini 等。 判断：可试——装进 DSH 就能让 Agent 生成 3D 科普讲解页，好玩又直观；偏创意展示用途，非刚需，适合尝鲜。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/Moh4696/inkworks-skill",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/5a6fcb48f517a64ab852e88051f3a3ea700849d4a84e9b8efe39b5fb13aef2bf/Moh4696/inkworks-skill",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 347,
+      "title": "Ref-to-PPTX",
+      "summary": "515 星；growth：未核实（2026-11-28 创建至今累计 515 星）。给智能体用的演示文稿 Skill，按上传的视觉参考和内容材料设计页面，先出 HTML 预览再导出可编辑的 PPTX，支持 Codex 及其他兼容 Agent Skills 的客户端，中文说明、一键安装脚本支持 Windows。 判断：可试——做 PPT 的实用技能，主人以前做运营常做设计和文案，能直接用上；注意它面向 Codex，Codex 目前搁置，装进 DSH 是否兼容需实测。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/forguse/ref-to-pptx-skill",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/526d2c4f58a450318a3932646b3a5eac8f45f2afff0c2a1089cde41aab18e7eb/forguse/ref-to-pptx-skill",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 346,
+      "title": "yoji",
+      "summary": "444 星；growth：未核实（2026-11-27 创建至今累计 444 星）。极简个人 Agent 工作台桌面应用，把任务、日历、收件箱和 AI Agent 聊天放在一处，键盘驱动任务列表，数据存在自己拥有的免费 Convex 部署里，单用户。 判断：可试——个人版 Agent 工作台，Windows 有预览版可下载；需先注册免费 Convex 账号做部署，尚属早期软件，Windows 版有已知限制，先当尝鲜。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/firecrawl/yoji",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/8618e5d6a9cb61644c56a744a0ac6dee32c3f1610e7e7b98cef5756bcec26a2f/firecrawl/yoji",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 345,
+      "title": "tdl-next",
+      "summary": "1,517 星；growth：未核实（2026-11-26 创建至今累计 1,517 星）。Telegram 媒体高速下载/上传/导出工具，Rust 重写经典 tdl，命令行加全屏 TUI 界面，支持断点续传，可 npm 安装。 判断：可试——主人每天刷 Telegram 频道找线索，批量下载频道媒体文件用得上；需在台式机终端里跑命令，对用 DSH 的主人来说门槛不高。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/beautifulrem/tdl-next",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/cbe04cb12b20b4f63e5ea5a2a37e3221e53678b30585f8bd1c6902ce6b5b3538/beautifulrem/tdl-next",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 344,
+      "title": "Captae",
+      "summary": "1,673 星；growth：未核实（2026-11-26 创建至今累计 1,673 星，v0.4.0 于 11-30 发布）。本地媒体下载和管理工具，支持 Windows/macOS/Linux，粘贴链接即可下载 YouTube、B 站、X、抖音/TikTok、Instagram 等视频音频，带浏览器插件和 MCP，文件与登录状态只留在本机。 判断：适合——有 Windows 安装包（x64-setup.exe），直接装上就能用；主人常在 X、B 站找视频素材，下载存档正好用得上，且支持 MCP 可接进 DSH 工作流。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/sol1560/Captae",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/489962b9e432d3621b017bc104a81854db5a58a0e0c31679676541f3b411257a/sol1560/Captae",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
+    {
+      "id": 343,
+      "title": "Sure",
+      "summary": "18,729 星；growth：未核实（周榜在榜，近 7 天持续增长）。开源个人记账理财应用，带现金流、净资产、支出分析看板和 AI 助手，浏览器、macOS 桌面端、手机端都能用，可 Docker 自托管，有公开演示站可先试。 判断：可试——个人财务工具，桌面/手机都能直接打开演示站试用；想长期用的话可在云服务器上 Docker 自托管，免费。注意是社区维护的 fork，原团队已停止托管版。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/we-promise/sure",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/cf70aece8a91a8d34e7efe062ac17e3fa857daf05b857add8191d7c035b8d437/we-promise/sure",
+      "publishedAt": "2026-12-02T02:14:26.558Z"
+    },
     {
       "id": 342,
       "title": "Apple Siri 与 21 家新闻机构签约，回答附出处",
@@ -2289,7 +2669,7 @@
       "sourceName": "Keyabode",
       "sourceUrl": "https://keyabode.eu/news/eyedrpx",
       "category": "other",
-      "imageUrl": null,
+      "imageUrl": "https://ts2.mm.bing.net/th?q=チリにある 昔の 地上絵 への アクセス により フランスの ランナー が告訴される",
       "publishedAt": "2026-11-24T02:04:48.100Z"
     },
     {
