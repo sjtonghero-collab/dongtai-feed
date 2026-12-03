@@ -1,7 +1,287 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T02:15:21.038674Z",
+  "generatedAt": "2026-12-03T02:05:00+08:00",
   "items": [
+    {
+      "id": 408,
+      "title": "ChatGPT 实时听写：边说边转文字，10 分钟上限取消，免费档也有",
+      "summary": "OpenAI 11 月 18 日上线的 Live Dictation 正在全球推送：说话时文字实时出现在输入框，可先改后发，旧的 10 分钟录音上限已取消；覆盖免费在内的全部套餐，iOS、安卓、网页与桌面端都有，灰度推送中，没看到的更新 App 再等等。",
+      "sourceName": "SofarBot",
+      "sourceUrl": "https://www.sofarbot.com/news/ClBu-gDQxIp_",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 407,
+      "title": "Dwarkesh：大厂应先把内部最强模型公开 90 天，再用它造下一代",
+      "summary": "知名写作者 Dwarkesh Patel 12 月 2 日发文，呼应 Anthropic CEO 提出的 AI 发展限速：新模型在用于递归自我改进前，必须先向公众开放至少 90 天；若一个模型不敢公开，就更不该让它去造更强的后代。该文在 Hacker News 拿下 523 分。",
+      "sourceName": "Dwarkesh Patel",
+      "sourceUrl": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "category": "ai",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 406,
+      "title": "联合国报告：中国首次迈入极高人类发展水平，HDI 0.813 全球第 74",
+      "summary": "联合国开发计划署 12 月 1 日发布《2026 年人类发展报告》：中国 2025 年人类发展指数 0.813、全球第 74，首次进入极高人类发展组，也是 1990 年处于低水平国家中首个迈入的；但计入地球压力后指数降至 0.652。",
+      "sourceName": "联合国开发计划署",
+      "sourceUrl": "https://www.undp.org/zh/china/press-releases/lianheguokaifajihuashubaogaozhongguoshoucimairujigaorenleifazhanshuiping",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 405,
+      "title": "消息称家电数码以旧换新国补年底结束，2027 年不再有",
+      "summary": "供应链媒体爆料：家电、数码类消费品以旧换新补贴到 2026 年 12 月 31 日结束，2027 年不再设全国统一的同类补贴，方向改为税收优惠、贷款贴息等。目前只是行业爆料、无官方正式文件，年底前有换手机、家电计划的留意本地额度，先到先得。",
+      "sourceName": "新浪科技",
+      "sourceUrl": "https://finance.sina.com.cn/tech/digi/2026-12-01/doc-inkarhhe3020890.shtml",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 404,
+      "title": "Meta 新 App IRL：帮人发现本地活动、约朋友线下见面，2027 年 4 月上线",
+      "summary": "Meta 新社交 App IRL 已上架 App Store，帮用户发现感兴趣的本地活动、和朋友约计划，主打让人放下手机出门见面；但要等到 2027 年 4 月 27 日才正式发布，iOS 与安卓都有。",
+      "sourceName": "MacRumors",
+      "sourceUrl": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+      "category": "other",
+      "imageUrl": "https://images.macrumors.com/t/Tbp-Sp_D59SaaL0YUxMY94bqzwE=/1772x/article-new/2026/12/meta-irl-app.jpg",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 403,
+      "title": "免费 Windows 云电脑 AppOnFly：浏览器里免注册用 30 分钟",
+      "summary": "蓝点网推荐的免费小工具：网页打开就是一台 Windows 虚拟机，不用注册、不用付费，免费档每节 30 分钟，关掉即清空；适合临时试软件、换个 IP 访问，官网另有按小时付费档。注意官网免费档写的是 30 分钟，以官网为准。",
+      "sourceName": "AppOnFly",
+      "sourceUrl": "https://www.apponfly.com/",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 402,
+      "title": "英伟达联手 SpaceX 把 AI 数据中心送上太空，首批 2027 年发射",
+      "summary": "英伟达 12 月 1 日在 GTC 发布太空计算平台：与 SpaceX 联合设计的 Kyber Galaxy 机架把 72 颗 Rubin GPU 塞进卫星，用太阳能供电、向太空散热；SpaceX 的 Starmind 卫星星座已获 FCC 批准，最多可部署 100 万颗，首批 2027 年上天。",
+      "sourceName": "NHK",
+      "sourceUrl": "https://www.nhk.or.jp/nhkworld/news/20261202de85047/",
+      "category": "other",
+      "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de85047_E0000233009_L.jpg",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 401,
+      "title": "Friday：免费开源 App，把 Claude Code、Codex 等多个 Agent 编成一队干活",
+      "summary": "Product Hunt 今日新品：免费开源、无需账号，支持 Windows/Mac/Linux；给它一个任务，它会拆分给 Claude Code、Codex 等 Agent 执行、检查、接力完成，还能设常驻 AI 队友盯 GitHub issue。主人用多 Agent 时可一试。",
+      "sourceName": "Product Hunt",
+      "sourceUrl": "https://www.producthunt.com/products/friday-work",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 400,
+      "title": "Cursor 正式改名 Grok Build，桌面 App 与终端工具统一品牌",
+      "summary": "SpaceX 11 月 30 日宣布，Cursor 代码编辑器改名为 Grok Build 桌面 App，原 Grok Build 终端工具作配套，Agent 管理窗口重写后更快；12 月 7 日起 Slack/GitHub 等处的 @Cursor 改叫 @Build。编辑器、会话与第三方模型本身不变。",
+      "sourceName": "GrokMag",
+      "sourceUrl": "https://grokmag.com/news/cursor-is-now-grok-build/",
+      "category": "ai",
+      "imageUrl": "https://grokmag.com/wp-content/uploads/2026/10/gm-og-card-1200x630-1.png",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 399,
+      "title": "Gemini 订阅 12 月 2 日迈出第一步：OpenClaw 已支持 Google 登录",
+      "summary": "谷歌 Logan Kilpatrick 此前预告的 12 月 2 日第一步落地：OpenClaw 新版已上线 Sign in with Google（AI Ultra），OpenCode 仍在灰度开关后。注意这还不是“订阅随便接任何工具”，Antigravity 条款只放开了跑未改动的官方 CLI 作子代理，直接拿登录去第三方仍违规。",
+      "sourceName": "CodeToolPicker",
+      "sourceUrl": "https://codetoolpicker.com/gemini-subscription-dec-2/",
+      "category": "ai",
+      "imageUrl": "https://codetoolpicker.com/og.png",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 398,
+      "title": "今日要闻：巴菲特去世、中国免签延至 2028 年、油价连涨、金正恩结束访华",
+      "summary": "12 月 3 日要闻汇总：股神巴菲特 12 月 1 日去世；中国将 49 国免签政策延至 2028 年 12 月 31 日（含法国、加拿大）；霍尔木兹海峡两艘油轮触雷，油价连续第二天上涨；金正恩结束访华、视察天津后离境；11 月全球均温首次比工业化前高出 2°C 以上。",
+      "sourceName": "City News Service",
+      "sourceUrl": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-3-december-2026-png9rxgm",
+      "category": "other",
+      "imageUrl": "https://obj.shine.cn/files/2026/12/03/1da63598-adda-4860-9154-836d1ff2121f_0.jpg",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 397,
+      "title": "日元跌破 160 关口至 7 月来最弱，日本财相口头警告、日银 12 月加息预期升温",
+      "summary": "日元 12 月 2 日跌破 160 日元兑 1 美元，最弱触及 160.90，为 7 月以来最低；日本财相片山皋月称“必要时果断行动的立场不变”。市场预计日本央行 12 月 17–18 日会议加息概率约 95%。主人有两个日区订阅（AI Pro 每月 720 日元）按日元计价，日元走弱意味着人民币成本更低。",
+      "sourceName": "The Japan Times",
+      "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+      "category": "other",
+      "imageUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577042.jpg?v=3.1",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 396,
+      "title": "实测微信 AI 助手「小微」：能总结群聊、整理收藏、调小程序办事",
+      "summary": "36氪实测微信 8.0.75 灰测中的原生 AI 助手「小微」：入口在主界面左上角，可总结群聊、提炼重点、围绕公众号与视频号内容提问、把发来的文件整理成笔记存入收藏，还能调起小程序完成挂号、打车、点外卖；发消息、发红包等操作仍需用户确认。主人用的正是 vivo 手机，可留意微信是否已出现入口。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/p/3865697138283521",
+      "category": "ai",
+      "imageUrl": "https://img.36krcdn.com/hsossms/20260623/v2_f4974ca8748f41c8a9918929323adf0a@000000@ai_oswg333606oswg1536oswg722_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 395,
+      "title": "23 项试验荟萃：蛋白粉加力量训练，卧推多涨 2.6 公斤、深蹲多涨 7.4 公斤",
+      "summary": "2026 年一项汇总 23 项随机对照试验（611 名年轻人）的荟萃分析：力量训练配合蛋白补充，比只训练多涨卧推约 2.63 公斤、深蹲约 7.40 公斤；练前后与睡前补充、12 周以内的短期计划效果最明显。主人日常训练可直接对照自己的补蛋白时机。",
+      "sourceName": "Gram Research",
+      "sourceUrl": "https://research.gram.fit/research/does-protein-powder-really-help-build-muscle-with-weight-training/",
+      "category": "other",
+      "imageUrl": "https://research.gram.fit/images/og-default.png",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 394,
+      "title": "新研究：每天多吃约 20% 蛋白，四周多长 0.7 公斤瘦体重、脂肪没涨",
+      "summary": "2026 年一项发表于《国际运动营养学会杂志》的研究：56 名常训练的年轻人每天蛋白从约 146 克提到 164 克、四周后瘦体重平均多 0.67 公斤，脂肪量与体脂率无显著变化。样本小、时间短，结论偏鼓励性而非定论，但对主人这种已在训练的人有直接参考价值。",
+      "sourceName": "Gram Research",
+      "sourceUrl": "https://research.gram.fit/research/extra-protein-may-build-lean-muscle-without-adding-body-fat/",
+      "category": "other",
+      "imageUrl": "https://research.gram.fit/images/og-default.png",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 393,
+      "title": "95 项研究荟萃分析：每天 1.6g/kg 蛋白已够，再多收益微乎其微",
+      "summary": "体能教练 Menno Henselmans 解读一项汇总 95 项研究的最新荟萃分析：蛋白从 1.6g/kg 提到 2.2g/kg（即常说的每磅 1 克），增肌与力量收益 86% 概率上“实际等效”，10 项控制了热量与进食时机的对照里无一项显著获益。结论：每公斤体重 1.6 克左右已够，盲目加量多花钱、效果有限。主人练了 8 年力量，这条直接关系蛋白粉怎么吃。",
+      "sourceName": "BoxLife Magazine",
+      "sourceUrl": "https://boxlifemagazine.com/new-study-shows-optimal-protein-intake-muscle-growth/",
+      "category": "other",
+      "imageUrl": "https://boxlifemagazine.com/wp-content/uploads/2026/12/image-5-1024x572.png",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 392,
+      "title": "金乡大蒜 11 月 30 日行情：卖家出货主动，蒜价再度下滑",
+      "summary": "11 月 30 日库内蒜走货不快、行情偏弱，卖家出货意愿增强、议价空间放大，买家刚需挑拣压价。金乡一般混级 1.77–1.87 元/斤（较 12 月 1 日的 1.74–1.84 略高三五分），好混级 2.20–2.30 元/斤，中大混级 2.45–2.55 元/斤。家族生意看行情可对照。",
+      "sourceName": "国际大蒜贸易网",
+      "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7023",
+      "category": "other",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 391,
+      "title": "智谱 GLM-5.4 API 正式上线，价格与上代持平、新增视觉能力",
+      "summary": "智谱 12 月 2 日宣布 GLM-5.4 API 上线开放平台：首个 Loop Transformer 架构旗舰模型，1M 上下文，输入 8 元/百万 token、输出 28 元/百万 token，与上代持平；新增原生视觉与泛 Coding 能力，可看图写代码、做 3D 建模与游戏开发。开放平台可在线体验，主人桌面工作流可直接调用试用。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/035/646.htm",
+      "category": "ai",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 390,
+      "title": "OpenAI 常驻助手 Dots 下放给 ChatGPT Plus，每月 20 美元就能用",
+      "summary": "OpenAI 12 月 2 日把 9 月首发的常驻 AI 助手 Dots 扩大到 ChatGPT Plus 用户，不再只限 Pro：Dots 有自己的云端电脑，能在对话间隙持续干活、盯页面变化、接 1 万多个插件（如 Gmail、Google Drive、Slack），新增活动视图可随时查看与叫停。欧洲经济区、英国、瑞士同步开放。主人正是 Plus 用户，逐步推送中，可留意 App 里是否出现 Dots 标签页。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "ai",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 389,
+      "title": "谷歌发布 Gemini 4 Live：语音回应快 3 倍，0.39 秒开口，翻译同步提速",
+      "summary": "谷歌 12 月 2 日发布 Gemini 4 Live 与 Gemini 4 Live Translate：语音首次回应从 1 秒以上缩至 0.39 秒，快 3 倍以上；实时翻译 70 多种语言、启动等待几乎减半。即日起进 Gemini App 与 Antigravity 语音模式，翻译版进谷歌翻译 App 与 Meet。主人是 AI Pro 用户，手机上直接能试。",
+      "sourceName": "9to5Google",
+      "sourceUrl": "https://9to5google.com/2026/12/02/gemini-4-live/",
+      "category": "ai",
+      "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?resize=1200,628",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 388,
+      "title": "memory-curator",
+      "summary": "给 AI 助手用的长期记忆整理 Skill：一条记忆只记“时间+一句话事实”、按以后用得上的场景分类、过期打标留痕、删除必须主人确认，中文说明，总星 92、7 天增长约 92（11-28 创建至今累计）、最近更新 12-02。可试——主人正用 OpenViking 做记忆层，这个整理规矩能直接放进 DSH/记忆工作流；星数不高但对口。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/Rick-newbit/memory-curator",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/2edbd0e36379fc858de779c8a80e3661009069532ddbd5fa5a377f171c688541/Rick-newbit/memory-curator",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 387,
+      "title": "OpenWsa",
+      "summary": "开源的 Windows 11 安卓 15 子系统（v2.3.0），在台式机上跑安卓应用，支持 arm 转译、多 GPU 切换，微软官方 WSA 停更后的社区替代品，总星 138、7 天增长约 138（11-29 创建至今累计）、最近更新 12-03。可试（尝鲜）——Windows 11 台式机可装；需开 Hyper-V、体积大，早期版本。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/Chanyouhi/OpenWsa",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/d14c1248b074409079557538c660fd54b32a0429049626381d215bacde7699ae/Chanyouhi/OpenWsa",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 386,
+      "title": "make-the-film",
+      "summary": "57 行的 Agent Skill，让编程助手从零用代码渲染短片：水墨、像素风、体素、黏土定格等风格，画面与合成配乐同轨，不用视频生成模型、不用 Blender，总星 333、7 天增长约 333（11-29 创建至今累计）、最近更新 12-03。可试（尝鲜）——主人喜欢摄影和视频创作，玩法新鲜；需编程助手+Python/OpenGL 在台式机渲染，出片门槛较高。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/JamesDimachkie/make-the-film",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1476346416/b45ce7e1-e55e-43f9-b3fb-4545c58fbece",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 385,
+      "title": "unprompted",
+      "summary": "给 AI 编程助手用的网页设计美化套件：6 套设计风格、25 条设计规范自动检查+修复、5 工具 MCP 服务，一行 npx 就能装，有在线 Live Studio 可直接试，总星 528、7 天增长约 528（11-29 创建至今累计）、最近更新 12-03。可试——主人常用 DSH 做网页/空间页面，这个能接进 DSH 工作流改善 AI 页面的廉价感；先在 Live Studio 看效果再装。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/mocasus/unprompted",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/c66c3ad094fea90bc26992beaba47bbcf55eb2f978eb75b265c446e63ec91c8a/mocasus/unprompted",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 384,
+      "title": "中文写作去模板技巧",
+      "summary": "中文写作去 AI 味的 Agent Skill 合集：自然叙事、自然对白、删冗具体化三个技能，附改稿示例和可直接用的提示词，中文说明，总星 126、7 天增长约 126（12-02 创建至今累计）、最近更新 12-03。适合——主人以前做运营写文案、常让 AI 写东西，三个技能可直接丢进 DSH 或照提示词用，零门槛。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/zxfsadly/chinese-writing-skills",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/6026057a8c2020a040cb53e2802b668d165de60343fca9323141095300382997/zxfsadly/chinese-writing-skills",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 383,
+      "title": "Clean Your Phone",
+      "summary": "给安卓手机安全精简的 Agent Skill：先访谈问清重要应用、再全量扫描、大白话逐项解释、主人确认后才清理，无需 root、每步可逆，总星 136、7 天增长约 136（11-29 创建至今累计）、最近更新 12-03。可试——主人用的就是 Vivo 安卓，预装和广告应用正好用得上；Skill 格式需装进 DSH（原说明面向 Claude Code，兼容性待实测），操作前先备份。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/Mingo07-dev/Clean_your_phone",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/e654ba0936cf012633d27317cd01770c638d35112ee0908479ff27319e190c5d/Mingo07-dev/Clean_your_phone",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 382,
+      "title": "dsh-android",
+      "summary": "DSH 的原生安卓客户端（Kotlin+Compose，APK 仅 2.8 MB），把台式机 DSH 的会话固定成聊天列表在手机上用，首屏有演示模式不连主机也能先看界面，总星 139、7 天增长约 139（11-30 创建至今累计）、最近更新 12-02。适合——主人桌面主力就是 DSH、手机是 Vivo 安卓，正好把 DSH 带到手机上。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/bekov001/dsh-android",
+      "category": "github",
+      "imageUrl": "https://repository-images.githubusercontent.com/1477781781/510f3eb4-5a38-448d-9fc1-c4fac576fb4a",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
+    {
+      "id": 381,
+      "title": "WSM",
+      "summary": "Windows 上跑 macOS 应用的子系统，像 WSL 一样把 Mac 应用窗口嵌进 Windows 桌面，有安装包 WSM-Setup-0.2.1.exe（64.7 MB，已核实），总星 825、7 天增长约 825（12-02 创建至今累计）、最近更新 12-03。可试（尝鲜）——Windows 台式机直接装 exe 就能试；早期软件、应用兼容性有限，需下载完整 macOS 运行时、占用大。",
+      "sourceName": "GitHub",
+      "sourceUrl": "https://github.com/mxhm11cr/WSM",
+      "category": "github",
+      "imageUrl": "https://opengraph.githubassets.com/06d41359af190d444867bf84d0240e46ba5a4bf80b4d39e842f33c7d269fdbed/mxhm11cr/WSM",
+      "publishedAt": "2026-12-03T02:03:58.397Z"
+    },
     {
       "id": 380,
       "title": "Advent of Code 2026 开赛：每天一道编程小谜题",
@@ -29,7 +309,7 @@
       "sourceName": "少数派",
       "sourceUrl": "https://sspai.com/post/119310",
       "category": "ai",
-      "imageUrl": null,
+      "imageUrl": "https://rssfile.sspai.com/2026/11/25/article/4be42e9b-cbc6-9779-a31a-ab1f94d5ea94.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1",
       "publishedAt": "2026-12-02T02:14:26.558Z"
     },
     {
@@ -1399,7 +1679,7 @@
       "sourceName": "GizmoChina",
       "sourceUrl": "https://www.gizmochina.com/2026/11/27/insta360-ace-pro-3-set-to-launch-on-december-1st-with-variable-aperture-and-interchangeable-lenses/",
       "category": "other",
-      "imageUrl": null,
+      "imageUrl": "https://www.gizmochina.com/wp-content/uploads/2026/11/insta360-ace-pro-3-launch-event-is-scheduled-for-december-1st.png",
       "publishedAt": "2026-11-28T02:08:25.213Z"
     },
     {
@@ -2139,7 +2419,7 @@
       "sourceName": "Science in Hand",
       "sourceUrl": "https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/",
       "category": "other",
-      "imageUrl": null,
+      "imageUrl": "https://scienceinhand.com/wp-content/uploads/2026/11/Glass-of-water-illustrative-fasting-research-photograph.jpg",
       "publishedAt": "2026-11-26T02:08:36.308Z"
     },
     {
@@ -3559,7 +3839,7 @@
       "sourceName": "Gizmochina",
       "sourceUrl": "https://www.gizmochina.com/2026/11/20/huawei-osta-o1-pro-launches-specs-price/",
       "category": "other",
-      "imageUrl": null,
+      "imageUrl": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-1200x675-10.jpg",
       "publishedAt": "2026-11-20T09:08:39.000Z"
     },
     {
