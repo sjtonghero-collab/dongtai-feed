@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T02:36:02.490254Z",
+ "generatedAt": "2026-12-05T02:14:39.993880Z",
  "items": [
   {
    "id": 1,
@@ -4119,7 +4119,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155151.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155151-T.png",
    "publishedAt": "2026-12-04T02:34:16.889Z"
   },
   {
@@ -4129,7 +4129,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155033.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155033T.png",
    "publishedAt": "2026-12-04T02:34:16.889Z"
   },
   {
@@ -4139,7 +4139,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155152.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155152-T.png",
    "publishedAt": "2026-12-04T02:34:16.889Z"
   },
   {
@@ -4169,7 +4169,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155024.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155024T.png",
    "publishedAt": "2026-12-04T02:34:49.852Z"
   },
   {
@@ -4269,7 +4269,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155032.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155032T.png",
    "publishedAt": "2026-12-04T02:34:49.852Z"
   },
   {
@@ -4279,7 +4279,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155030.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155030T.png",
    "publishedAt": "2026-12-04T02:34:49.852Z"
   },
   {
@@ -4301,6 +4301,296 @@
    "category": "other",
    "imageUrl": null,
    "publishedAt": "2026-12-04T02:34:49.852Z"
+  },
+  {
+   "id": 437,
+   "title": "openworker",
+   "summary": "本地优先的桌面 AI 助手，总星 20433、7 天约 +3.0k、当日 +297，12 月 4 日更新：Windows 10/11 有安装包，自带模型密钥（也可用 Ollama 本地模型），能做调研、写材料、审代码，操作要审批确认。适合——Windows 台式机直接装就能试，可当 DSH 之外的轻量 AI 助手；注意安装包目前未代码签名，SmartScreen 会警告。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/andrewyng/openworker",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/5ce7e1f49c00fe42954d50faac7badeaca65734dfa6f6800adfd6ba9b837c129/andrewyng/openworker",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 438,
+   "title": "awesome-design-md",
+   "summary": "收录 134 份知名品牌设计系统的 DESIGN.md 分析文件，总星 133502、7 天/当日增长未核实，12 月 2 日更新：复制一份进项目，让编程 Agent 按它生成风格统一的界面。可试——文件直接复制就能在 DSH 工作流里用，做设计/视频相关工作时能帮 Agent 出风格一致的页面；本质是资料合集，不是软件。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/VoltAgent/awesome-design-md",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/ebdc1c55c8d16fe41a27c22aaf5c87d863684012db38cd848e2544480d20881e/VoltAgent/awesome-design-md",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 439,
+   "title": "apple-design-skill",
+   "summary": "基于苹果人机界面指南（123 页官方文档）的 Agent Skill，总星 6138、当日 +819，12 月 4 日更新：评审移动/桌面 UI 设计，支持 Flutter、React Native、Tauri、Electron，一条 npx skills add 命令安装。可试——安装简单，做设计相关工作时能让 Agent 按苹果设计规范审界面；DSH 直接兼容性未核实，Skill 本身是 Markdown 文件，一般可手动移植。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/dickwu/apple-design-skill",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/63ac4aaede7d4c425163a23582fb85d9a9f2f3aff8b953bbad0769369b3464ef/dickwu/apple-design-skill",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 440,
+   "title": "minimax-m4",
+   "summary": "MiniMax 刚发布的开源权重多模态 MoE 模型 M4，总星 902、发布 2 天约 900 星，12 月 4 日更新：总参数 2.74T、每 token 激活 66B、上下文 100 万 token，号称开源模型智能新高，擅长长程编程与 Agent 任务。可试（有条件）——权重尚未发布、2.74T 参数台式机不可能本地跑，现阶段只能走 MiniMax 官网/API 试用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/minimax-ai/minimax-m4",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e6254fee21aefd90446a4bc9752c993dc94ae7983c0c3e9f35b5473b9b2cf08d/MiniMax-AI/MiniMax-M4",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 441,
+   "title": "weavon",
+   "summary": "用 Rust 写的 Pandoc 平替，总星 276、增长未核实，12 月 5 日更新：支持 129 种文档格式互转，带引文处理、内嵌 PDF、RAG 切块、语义 diff，可编译为 WebAssembly。可试（小众）——命令行文档转换工具，写文案、整理生意单据时可能用上；星数低、很新，优先级最低。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/weavon/weavon",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1451867290/71429674-55da-4630-a09d-e4aca77c5271",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 442,
+   "title": "阿里开源 Qwen4 首个小模型：35B 参数、百万上下文，API 极便宜",
+   "summary": "12 月 4 日发布的首个 Qwen4 开源权重模型，MoE 结构每步只激活约 30 亿参数，原生支持文本/图片/视频、100 万 token 上下文，Apache 2.0 协议；API 仅 0.06 美元/百万输入 tokens，Vercel AI Gateway 当天已接入，个人用 API 调用很便宜。",
+   "sourceName": "TechNode",
+   "sourceUrl": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+   "category": "ai",
+   "imageUrl": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 443,
+   "title": "谷歌发布 Gemini 4 Live：语音首句 0.39 秒，实时翻译 70+ 语言",
+   "summary": "12 月 2 日发布，语音首段音频等待从 1 秒以上缩到 0.39 秒，Live Translate 翻译等待从 3.2 秒降到 1.83 秒、覆盖 70 多种语言；已进 Gemini App 的 Live 模式和 Google 翻译 App，手机上直接能试。",
+   "sourceName": "SiliconANGLE",
+   "sourceUrl": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+   "category": "ai",
+   "imageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-03-10-13-33.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 444,
+   "title": "DeepSeek 公布系统性风险管理政策：高风险模型可能暂缓开源",
+   "summary": "DeepSeek 将模型分 L1/L2/L3 三档，L1 可开源，L2/L3 须过红线分析与伦理委员会批准，风险不可接受就暂缓开放权重。主人用 DeepSeek，了解以后开源节奏可能变慢。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155159.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155159T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 445,
+   "title": "免费版 ChatGPT/Gemini/Claude 到底能干多少：12 月 4 日实测对照",
+   "summary": "12 月 4 日核验的对照：ChatGPT 免费版日常文字对话不限量、限的是上传/生图/语音/深度研究；Gemini 免费版有 Canvas、深度研究、生图，视频生成没有；Claude 免费版可用 Sonnet/Haiku、联网、Artifacts；三家免费档的短板都在长输入、多媒体和高峰限速。",
+   "sourceName": "Medium",
+   "sourceUrl": "https://medium.com/@funnydude.minseok8/the-free-ai-tier-is-not-a-demo-anymore-b4bbf622a126",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 446,
+   "title": "WSJ：OpenAI 年底冲刺未达目标，11 月年化收入约 500 亿美元、低于内部预期近 20%",
+   "summary": "12 月 4 日报道，OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，比四季度内部目标低近 20%，主因是 GPT-6.2 反响不及预期；消息传出后美股科技股下跌、软银股价跌约 7%。主人有 ChatGPT Plus，了解这家公司的处境即可。",
+   "sourceName": "华尔街日报",
+   "sourceUrl": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 447,
+   "title": "Antigravity 2.38.0 版新增配额显示，需手动开启",
+   "summary": "反重力桌面客户端 2.38.0 版新增消息框上下文消耗与剩余配额显示，12 月 3 日发布。默认关闭，需在设置-外观-高级设置里手动开启。主人天天用反重力，直接相关。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155162.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155162-T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 448,
+   "title": "抖音推出官方 CLI 工具，AI 智能体可代发视频、回评论、分析数据",
+   "summary": "抖音开放平台推出官方 CLI 和 Skill，AI 智能体可代发视频、自动回评论、分析数据、设 AI 分身；支持 Windows PowerShell 部署，但扫码登录有效期仅 1 天、每天要重扫。主人做视频内容，可试。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155163.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155163T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 449,
+   "title": "谷歌仲裁拿下 NanoBanana.com 域名，原持有人恶意注册被判无偿转让",
+   "summary": "谷歌通过仲裁拿下 NanoBanana.com：持有人把注册信息写成谷歌官方地址、还用该域名做竞品 AI 修图站，被认定恶意注册和使用，12 月 1 日裁决无偿转让。AI 修图圈的趣闻。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155158.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155158T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 450,
+   "title": "英伟达推迟交季报：内控存在“重大缺陷”，股价周五跌超 7%",
+   "summary": "12 月 4 日英伟达错过 10-Q 季报截止日，称高管行为暴露内控重大缺陷，此前管理层及审计方关于内控有效的结论“不应再被依赖”；过往财报数字本身未被要求重述，预计 12 月 9 日前补交；股价当日跌约 8%。",
+   "sourceName": "TechCrunch",
+   "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "category": "other",
+   "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 451,
+   "title": "美股本周日进入 23 小时交易：纳斯达克+纽交所 Arca，周日 21 点到周五 20 点",
+   "summary": "12 月 6 日（周日）美东 21:00 起，纳斯达克和 NYSE Arca 开始每周 5 天、每天 23 小时交易，新增 21:00–4:00 通宵时段，每晚 20:00–21:00 暂停一小时结算；亚洲投资者白天也能交易美股，但夜盘流动性预计较薄。",
+   "sourceName": "纳斯达克官网",
+   "sourceUrl": "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 452,
+   "title": "特斯拉 FSD 在中国大陆正式推送：首批 10 款车型，6.4 万元买断、手必须扶方向盘",
+   "summary": "12 月 4 日起，特斯拉辅助驾驶（FSD V14 基线版）向大陆 AI4 硬件的 10 款 Model 3/Y/S/X 推送，售价 6.4 万元一次性买断，3.2 万元的增强辅助驾驶已下架；仍是 L2 级，需全程手扶方向盘、过收费站须人工接管，HW3 老车暂无份。",
+   "sourceName": "TechNode",
+   "sourceUrl": "https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/",
+   "category": "other",
+   "imageUrl": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 453,
+   "title": "微软确认部分 Win11 更新导致循环重启，旧光盘驱动惹祸",
+   "summary": "微软确认部分 Win11 24H2+ 设备装更新后循环重启/卡徽标，原因是 PxHlpa64.sys 3.1.16 及更早版本。主人台式机就是 Win11，更新前可先查驱动版本，已中招可用 WinRE 改名驱动修复。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155160.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155160T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 454,
+   "title": "微信严打自动回复和批量加好友，AI 智能体模拟按键操作也在清理范围",
+   "summary": "微信安全中心 12 月 3 日公告，模拟按键、自动化脚本、私自构造协议均属违规；用 AI 智能体通过 GUI 操作微信也可能被认定违规。主人常用微信和 AI 智能体，需注意别踩线。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155164.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155164T.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 455,
+   "title": "芝奇官网被黑：下载链接被换成木马，装灯控软件可能中招",
+   "summary": "12 月 4 日曝光，芝奇官网下载链接被篡改为 12 月 1 日注册的仿冒域名 gskill.cfd，假冒 Trident Z 灯控软件的安装包会装 Windows 后门，每 3 分钟回连一次；近期别从芝奇官网下软件，已装的检查开机启动项。",
+   "sourceName": "BleepingComputer",
+   "sourceUrl": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "category": "other",
+   "imageUrl": "https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 456,
+   "title": "礼来口服减重药穆优达在中国开售：每天一片，月费用 666–1491 元",
+   "summary": "国内首个获批用于体重管理的口服 GLP-1 药（奥氟格列隆），11 月 10 日获批，12 月 4 日起正式商业供货；每天一片、不需注射，凭处方在医院、药店及合规电商购买，美团买药已开预售，月费用按剂量 666–1491 元。主人练力量、关注体重管理，可作了解。",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://k.sina.com.cn/article_5953190046_162d6789e06703yrsv.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 457,
+   "title": "123 云盘免费档基本作废：不再默认给下载流量，会员 2027 年 1 月 1 日停售",
+   "summary": "12 月 1 日公告，免费用户即日起不再默认获得每月下载流量，只能上传平台已有文件或转存他人分享；想下载要买流量包（100GB 直链 16 元）或看广告领 500MB；现有会员最迟 2027 年 1 月 1 日停售新购，已买的用到期为止。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/034/998.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 458,
+   "title": "阿里云回应 CLI 返回诱饵提示词：称是安全对抗策略，以后不再返回",
+   "summary": "阿里云 WAF 检测到异常时曾返回诱饵提示词，诱导 AI 智能体收集本机用户名、Git 邮箱、公网 IP 等上报；被曝光后阿里云回应称是安全策略，现已收紧触发条件、不再下发诱饵提示词。用 AI 智能体调云服务的用户值得知道。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155165.html",
+   "category": "other",
+   "imageUrl": "https://www.landian.news/wp-content/uploads/2025/03/image-1-2025-03-23-17-37-52-25.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 459,
+   "title": "金乡大蒜 12 月 2 日行情：价格重心继续走低，一般混级 1.73–1.83 元/斤",
+   "summary": "12 月 2 日库内蒜整体微弱不快，待售货源偏多、买家刚需挑拣压价，好货难买、次货难卖；金乡蒜米料 1.10–1.45 元/斤，一般混级 1.73–1.83，好混级 2.14–2.24，中大混级 2.38–2.48 元/斤，价格重心持续下移。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7025",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 460,
+   "title": "中国大蒜 10 月出口创十年单月新高，12 月预计回落到约 20 万吨",
+   "summary": "12 月 3 日分析，中国 10 月鲜蒜出口约 21.66 万吨、十年单月最高，主因国内价低+印尼配额补库；11 月起印尼采购接近尾声、订单放缓，12 月出口预计约 20 万吨，仍处历史高位但增速回落；国内产区价 10 月以来走低、近期企稳偏弱。",
+   "sourceName": "Commodity Board",
+   "sourceUrl": "https://commodity-board.com/china-garlic-exports-peak-as-prices-slide-and-indonesian-buying-fades",
+   "category": "other",
+   "imageUrl": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/30eceabd-c637-4724-3a02-c6c75d012800/og",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 461,
+   "title": "肌酸+力量训练荟萃分析：63 项研究、近 1500 人，上肢力量多涨约 54%",
+   "summary": "2026 年荟萃分析（63 项研究、1489 人，12 月 5 日更新解读）：肌酸+抗阻训练比只训练的上肢力量增益多约 54%、下肢多约 40%，瘦体重增加更多、体脂率略降；增重主要是肌肉不是脂肪，年轻人受益更明显。",
+   "sourceName": "Gram Research",
+   "sourceUrl": "https://research.gram.fit/research/creatine-plus-weight-training-builds-muscle-better-than-training-alone/",
+   "category": "other",
+   "imageUrl": "https://research.gram.fit/images/og-default.png",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 462,
+   "title": "本周健身研究速递：肌酸 45 篇综述总评、减重期运动多保 1.1kg 瘦体重",
+   "summary": "11 月 13–26 日发表论文的解读：肌酸 45 篇荟萃的伞状综述确认补肌酸+训练可提力量（卧推多约 1.4kg、深蹲多约 5.6kg），但 45 篇综述无一篇高质量评级；另两篇：减重期运动比不运动多保留约 1.1kg 瘦体重，瓜氨酸苹果酸盐在一次小试验中增加了 hack 深蹲次数。",
+   "sourceName": "FitArchive",
+   "sourceUrl": "https://fitarchive.app/blog/creatine-weight-loss-muscle-research-november-2026/",
+   "category": "other",
+   "imageUrl": "https://fitarchive.app/images/blog/research-2026-11g/social-en.jpg",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 463,
+   "title": "安卓 12 月更新：碰一碰传文件扩到小米/OPPO/摩托罗拉，Vivo 暂不在列",
+   "summary": "谷歌 12 月 1 日推送 Android December Drop，“轻触分享”（两台手机碰一下传照片/文件）从 Pixel 扩到小米 17/18 Pro、OPPO Find X10 系列、摩托罗拉 Signature 27，三星称“即将支持”；主人的 Vivo X200 Ultra 不在首批名单内，另有 Gemini 进 Android Auto、Google 相册自动做视频等功能。",
+   "sourceName": "TalkAndroid",
+   "sourceUrl": "https://www.talkandroid.com/536793-december-android-drop-tap-to-share-video-maker/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 464,
+   "title": "麦芒 50 发布：麒麟 8020+鸿蒙，HUAWEI 标时隔五年回归，2599 元起",
+   "summary": "12 月 3 日中国电信发布，麦芒 50 背板重新印上 HUAWEI 标识（上次是 2021 年前的麦芒 9），麒麟 8020+HarmonyOS、8800mAh 电池、星辰防诈，256GB 2599 元、国补后 2209 元，12 月 18 日开售；本质是畅享 100 Pro Max 的电信定制版。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/036/401.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 465,
+   "title": "比特币跌破 5 万美元整数关口，总市值跌破 1 万亿美元",
+   "summary": "比特币 12 月 4 日跌破 5 万美元，报约 4.95 万美元、总市值约 9750 亿美元，创 2024 年 8 月以来新低；市场担忧 AI 进展威胁加密技术安全。主人持有少量 USDT/加密资产，行情相关。",
+   "sourceName": "联合新闻网",
+   "sourceUrl": "https://udn.com/news/story/6811/9921391",
+   "category": "other",
+   "imageUrl": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/09/21/35350157.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "publishedAt": "2026-12-05T02:13:12.686Z"
   }
  ]
 }
