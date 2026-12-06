@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T02:14:39.993880Z",
+ "generatedAt": "2026-12-06T02:07:27.240956Z",
  "items": [
   {
    "id": 1,
@@ -4591,6 +4591,326 @@
    "category": "other",
    "imageUrl": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/09/21/35350157.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
    "publishedAt": "2026-12-05T02:13:12.686Z"
+  },
+  {
+   "id": 466,
+   "title": "free-claude-code",
+   "summary": "总星 77326，当日 +397（github.day），7天增长未核实，最近更新 2026-12-03。把 Claude Code、Codex、Antigravity、OpenCode 等 12 种编程 Agent 接到 61 家模型供应商，含每月 13 亿+免费 token 的免费渠道，支持自动重试与备用模型切换，有 Windows 安装方式。适合——主人桌面主力是 DSH，README 明确支持 DeepSeek Harness（fcc-dsh），且主人已有 Gemini 免费 API、ChatGPT Plus、Google AI Pro，免费额度正好省用量；免费额度由各供应商控制、可能变动，先接 Gemini 免费 key 试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Alishahryar1/free-claude-code",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/82e120af066bee75279e43bd6be09fa130b0c5b928404269f576f7d6bab94332/Alishahryar1/free-claude-code",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 467,
+   "title": "Figma MCP Server Guide",
+   "summary": "总星 2405，当日 +14（github.day），7天增长未核实，最近更新 2026-12-03。Figma 官方的 MCP 接入指南：把 Figma 设计稿直接交给 AI 编程助手读设计上下文、按稿生成代码、回写画布，附各家 Agent 的插件与 Skill。适合（有条件）——主人常用 DSH 做网页/空间页面，设计稿转代码正对口；但需 Figma 账号、免费 Starter 每月仅 6 次工具调用，DSH 接 MCP 的兼容性也未核实，先看指南、免费额度内小试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/figma/mcp-server-guide",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/b72b0be9c6a009121a153404eeaf8af6cff4bfadd2db7ed8ede8fee72cc1fcee/figma/mcp-server-guide",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 468,
+   "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网加密体系数学弱点，2027 年上半年完成向后量子密码迁移",
+   "summary": "两家公司 12 月 5 日联合声明：测试未发布模型时各自发现部分互联网加密体系存在数学弱点，已第一时间通报美国政府；弱点一直存在、不影响 NIST 后量子标准、不构成对公众的直接威胁。两家将自身系统向后量子密码迁移的时间表从数年后提前至 2027 年上半年，关键系统更早完成。主人用的 ChatGPT、Gemini 等服务都在这次迁移范围内。",
+   "sourceName": "Anthropic 官方",
+   "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "category": "ai",
+   "imageUrl": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 469,
+   "title": "OpenAI 内部备忘录：IPO 前把短期收入定为“北极星”，不再以用户增长为核心指标",
+   "summary": "据彭博看到的备忘录，OpenAI 总裁 Greg Brockman 要求员工把“时间贴现收入”作为最重要指标，项目先看直接收入影响、优先半年内能见效的短项目。背景是 OpenAI 11 月年化收入约 500 亿美元、比四季度内部目标低约 20%，IPO 已推迟到明年。主人是 ChatGPT Plus 用户，这轮转向可能影响免费档与订阅权益的后续变化，值得留意。",
+   "sourceName": "Gizmodo",
+   "sourceUrl": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 470,
+   "title": "12 月三家 AI 订阅横评：ChatGPT、Claude、Gemini 新档位与免费档全对照",
+   "summary": "12 月 4 日核对的三家对照：ChatGPT Pro 拆成 100/200/500 美元三档、Plus 聊天已切到 GPT-6.2 Sol；Claude 新增 200 美元 Ultra 档；谷歌 AI Ultra 拆成 99.99 与 199.99 美元两档、Gemini 4 全家上架。免费档也有变化：ChatGPT 免费版 GPT-6 文字聊天不限量、Gemini 免费版给 Gemini 4 Hydrogen。主人同时用 ChatGPT Plus 与谷歌 AI Pro，这篇可直接对照自己的两档订阅。",
+   "sourceName": "FreshSynapse",
+   "sourceUrl": "https://freshsynapse.com/articles/chatgpt-vs-claude-vs-gemini-december-2026-2026-12-04/",
+   "category": "ai",
+   "imageUrl": "https://freshsynapse.com/images/chatgpt-vs-claude-vs-gemini-december-2026-2026-12-04.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 471,
+   "title": "Anthropic 推迟下一代模型预训练至明年 1 月，CEO 呼吁给自我改进的 AI 设“限速”",
+   "summary": "Anthropic CEO Dario Amodei 11 月 30 日发文：下一代前沿模型预训练从 11 月推迟至少六周到明年 1 月，用来加固权重安全与对齐，100 多名员工转去安全工作，并修复 1.8 万多个内部安全问题；同时新模型训练出来后 14 天内不得用于改进下一代模型。推迟并非由安全事故触发。主人曾深度关注 Claude，这条是 Anthropic 上市后的重要节奏变化。",
+   "sourceName": "Reuters",
+   "sourceUrl": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 472,
+   "title": "DeepSeek 风险管理政策披露两天后被下架：最强模型或不再开源",
+   "summary": "12 月 3 日晚 DeepSeek 官网披露《AI 系统性风险管理政策摘要》，把模型分 L1/L2/L3 三档：达到全球前沿水平又证不够安全裕度的 L3 模型可能不再公开权重；12 月 5 日再查时该文件已被下架、原 PDF 链接失效，原因未知。已发布的 V3.2、V4 等模型不受影响。主人桌面主力流程里 DeepSeek 是备选模型来源，后续新模型开源与否看这份政策的走向。",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://k.sina.com.cn/article_5953190046_162d6789e06703ysg4.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 473,
+   "title": "YouTube 宣布全 AI 生成音乐不再分订阅收入，另推歌手声音仿冒检测工具",
+   "summary": "YouTube 12 月 4 日宣布：完全由 AI 生成的歌曲不再参与 YouTube Premium 与 YouTube Music 的订阅收入分成，推荐也会优先人类艺术家、减少低质 AI 曲目曝光；同时开始推行检测歌手声音被 AI 仿冒的工具，相关歌曲会打上 AI 标签。主人是 YouTube Premium 个人会员，常在 YouTube 上看内容，这条直接关系到他刷到的音乐推荐。",
+   "sourceName": "Dexerto",
+   "sourceUrl": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/",
+   "category": "other",
+   "imageUrl": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/12/02/YouTubeMusic.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 474,
+   "title": "12 月健身研究速递：练到力竭、每小时 15 克碳水、睡眠与减重期保肌肉",
+   "summary": "12 月 1 日发布的 11 月研究汇总（5 项）：65 岁以上虚弱老人每周两次练到力竭，腿举力量从 101 公斤涨到 126 公斤，各负荷都有效、无最优负荷；长骑行中每小时补 15 克碳水可基本抵消功率下滑；有氧在力量之前做可降低 2 型糖尿病患者平均血糖；睡得更长、次日活动更连贯；减重时加运动比纯节食多保留约 1.1 公斤瘦体重。主人练了 8 年力量，可直接对照训练与补剂安排。",
+   "sourceName": "APEX",
+   "sourceUrl": "https://www.apexmet.org/research-update-2026-12.html",
+   "category": "other",
+   "imageUrl": "https://static.wixstatic.com/media/007f26_d43fce58d0224a1caa14d7d7744f7b72~mv2.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 475,
+   "title": "谷歌宣布 2027 年 3 月 15 日起 Chrome 不再信任 P-256 证书，大量网站须在 4 个月内更换",
+   "summary": "谷歌官方博客宣布：从 2027 年 3 月 15 日起，Chrome 不再默认信任使用 ECDSA P-256 密钥的 CA 根证书与中间证书，由其签发的叶证书也会失去信任；约 27.5% 的中间证书受影响，Cloudflare 的 WE1 中间证书也在其中（Cloudflare 会批量更新，用户无需操作）。主人自己搭节点、跑云服务器，自建服务若用了这类证书需在 4 个月内检查更换。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155166.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 476,
+   "title": "微软宣布弃用多项老式 USB 控制器驱动，USB 2.0 外设仍可继续用",
+   "summary": "微软在最新 Windows 弃用功能清单里把 EHCI、OHCI、UHCI 等旧版 USB 主控制器驱动及 FireWire 驱动栈列为弃用：停止积极开发，未来某个时候会从系统删除；但现代电脑已用 xHCI 控制器，USB 1.x/2.0 外设照常能用，不受影响。主人台式机是 Windows 11 Pro，日常外设不用担心，属系统动向提醒。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155161.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 477,
+   "title": "GitHub 开始预览 SHA-256 仓库，新建仓库可选，现有 SHA-1 仓库无法原地转换",
+   "summary": "GitHub 日前宣布开始公开预览 SHA-256 Git 仓库：新建仓库时可在网页或 API 里选 SHA-1 或 SHA-256；建好后不能改算法，现有 SHA-1 仓库也不能原地转换，只能新建再迁移；克隆空 SHA-256 仓库需 Git 2.41 以上，GitHub CLI 与桌面版暂无此选项。主人日常用 GitHub 管自己的仓库与动态 feed.json，新建仓库时可留意这个选项。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155168.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 478,
+   "title": "金乡大蒜 12 月 3 日行情：上午货源不多、交易偏淡，好货难找、次货难卖",
+   "summary": "12 月 3 日金乡市场：上午库蒜新货源不多，供应仍偏充足；卖家多随行售货，买家以刚需为主、看货询价不积极，急售的挑拣压价拿货，市场交易偏淡，好货难找、次货难卖，价格暂时变化不大。结合 12 月 2 日中蒜通行情（一般混级 1.73-1.83 元/斤），产地仍偏弱。家族生意看行情可对照。",
+   "sourceName": "China Rich Farmer",
+   "sourceUrl": "https://www.chinarichfarmer.com/amp/Garlic-Price-at-Jinxian-Market-on-December-3-2026-id08623115.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 479,
+   "title": "冒险岛 v272.4.0 小补丁 12 月 3 日上线：修复组队副本与技能异常",
+   "summary": "冒险岛 12 月 3 日例行小维护后更新至 v272.4.0：修复 Quanah 世界组队副本计时器不回充技能层数、部分职业技能耗蓝异常与掉帧、公会城堡周任务积分可超额获取等一批问题；另有神秘星星碎片盒每日上限未重置的问题推迟到以后修复。Classic 世界不受此次维护影响。",
+   "sourceName": "Steam",
+   "sourceUrl": "https://store.steampowered.com/news/app/216150/view/697657238000500771?snr=1_5_9_",
+   "category": "other",
+   "imageUrl": "https://clan.fastly.steamstatic.com/images/3952675/34fe8768c62879eea952d75dad30178dba4ee46d.png",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 480,
+   "title": "伊朗外相：美方接受要求就恢复谈判，霍尔木兹海峡可重开",
+   "summary": "伊朗外长阿拉格齐 12 月 5 日在多哈论坛表示：若美国展现谈判诚意、接受伊方在 6 月谅解备忘录中提出的 7 项要求（包括解除海上封锁），伊朗愿恢复最终协议谈判、重开霍尔木兹海峡；同时伊朗革命卫队海军称海峡仍处于封锁状态。霍尔木兹海峡是全球重要能源通道，谈判走向直接影响油价与国际局势。",
+   "sourceName": "CGTN",
+   "sourceUrl": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/p.html",
+   "category": "other",
+   "imageUrl": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/img/fda30d8017714fdb84ae058d4fabf547/fda30d8017714fdb84ae058d4fabf547-1280.png",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 481,
+   "title": "黄金重返 3800 美元：爆冷非农改写加息预期，金饰克价涨至 1137 元",
+   "summary": "美国 11 月非农就业减少 6000 人（预期增加 9 万），市场对美联储 12 月加息的预期降温，黄金 12 月 4 日晚 V 型反转：现货金收涨 1.65% 报 3795 美元/盎司，期金涨 1.3% 报 3820.1 美元/盎司，连续第二周上涨；国内周生生、周大福金饰克价报 1137 元，单日涨 14 元。主人关注国际财经与金价，这条可对照。",
+   "sourceName": "新浪财经",
+   "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazway8296284.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 482,
+   "title": "美股 12 月 4 日大跌：纳指跌 2.37%，英伟达跌近 8% 抹掉全周涨幅",
+   "summary": "美股 12 月 4 日收盘全线走低：纳指跌 2.37% 报 24186.78 点，标普跌 1.47%，道指跌 0.77%；英伟达跌 7.8%（确认推迟提交季报文件），博通跌 7.9%、AMD 跌 8%、费城半导体指数跌 6.4%，甲骨文跌 9.4% 创三年多新低；WSJ 称 OpenAI 四季度收入难达内部目标也拖累 AI 产业链。注：英伟达推迟季报本身昨日已发，本条是周五收盘的市场反应。",
+   "sourceName": "Barchart（美联社）",
+   "sourceUrl": "https://www.barchart.com/story/news/9134268/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-street-s-gain-for-the-week",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 483,
+   "title": "下一轮油价调整 12 月 10 日 24 时，预计汽柴油上调约 0.05 元/升",
+   "summary": "新一轮油价调整将在 12 月 10 日 24 时进行：受国际油价上涨影响，目前原油变化率约 1.16%，预计上调 60 元/吨，折合汽柴油约 0.05-0.06 元/升；2026 年以来汽柴油已调 23 次，呈“14 涨 7 跌 2 搁浅”。最终结果以发改委通知为准。家族生意送货用车可留意这轮小幅上调。",
+   "sourceName": "新浪财经",
+   "sourceUrl": "https://finance.sina.cn/2026-12-02/detail-inkauhmc0831453.d.html",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/front20261202ac/482/w900h382/20261202/7119-5012db7c15915e834fb60be13f6e54d8.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 484,
+   "title": "12 月别忘了确认个税专项附加扣除：7 项标准一次说清，12 月 31 日前在个税 APP 确认",
+   "summary": "每年 12 月 1 日至 31 日确认下一年度个税专项附加扣除：子女教育与 3 岁以下婴幼儿照护各每月 2000 元、赡养老人独生子女每月 3000 元、住房贷款利息每月 1000 元、住房租金、继续教育、大病医疗共 7 项；上一年填过的信息系统自动带入，家里情况没变点一下确认就行，孩子升学、老人满 60 岁、房贷还清等变动要自己改，不更新则明年对应月份享受不到扣除、多扣税。",
+   "sourceName": "腾讯新闻",
+   "sourceUrl": "https://news.qq.com/rain/a/20261114A0AQ3U00",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 485,
+   "title": "特朗普称普京不参加 12 月迈阿密 G20 峰会，俄改派外长拉夫罗夫率团",
+   "summary": "美国总统特朗普 12 月 4 日表示，俄罗斯总统普京预计不出席 12 月 14-15 日在迈阿密举行的 G20 峰会，克里姆林宫随后确认由外长拉夫罗夫率团；乌克兰未获邀请。普京上次面对面参加 G20 还是 2019 年大阪峰会，缺席令俄乌停火突破的希望进一步降低；特朗普还将在海湖庄园宴请各国领导人。",
+   "sourceName": "Arab News",
+   "sourceUrl": "https://www.arabnews.com/world/putin-set-to-skip-trump-hosted-g20-summit-in-florida-3015248",
+   "category": "other",
+   "imageUrl": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261129/6b26567b2fcc-Trump_73225--30dd9.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 486,
+   "title": "以色列艾森科特组阁在即：称几天内宣布好消息，内塔尼亚胡或退阵",
+   "summary": "获以色列总统授权组阁的正直党领导人艾森科特 12 月 4 日表示，希望几天内宣布组阁好消息：争取广泛联盟不成，就组建少数派“紧急政府”并接受议会表决，最早 7 日宣誓就职；首轮组阁期限截止 12 月 6 日。看守总理内塔尼亚胡同日罕见让步，同意成立国家调查委员会、冻结司法改革，呼吁组建联合政府。新政府人选将直接影响伊朗战事与霍尔木兹海峡走向。",
+   "sourceName": "新华网",
+   "sourceUrl": "https://www.news.cn/world/20261205/6074f921e4a44600bab82f3a026d30b6/c.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 487,
+   "title": "Mistral Vibe：Le Chat 改名，免费起步的聊天加编程 Agent",
+   "summary": "Mistral 把 Le Chat 改名为 Vibe，聊天助手和编程 Agent 合并成一个产品，可免费开始试用，Pro 版 14.99 美元/月。支持联网搜索、深度研究、写文档，也能在 VS Code 等编辑器里跑编程任务。",
+   "sourceName": "Mistral AI",
+   "sourceUrl": "https://mistral.ai/products/vibe/",
+   "category": "ai",
+   "imageUrl": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 488,
+   "title": "巴西法院罚谷歌：YouTube 上 14 个假 AI 医生频道被关停",
+   "summary": "圣保罗法院裁定谷歌支付 200 万雷亚尔集体赔偿并关闭 14 个 YouTube 频道，这些频道用 AI 生成的假医生向老年人推销所谓糖尿病、痴呆症疗法，有观众因此停了处方药。提醒：网上名医视频先核对执业信息再信。",
+   "sourceName": "LatinAmerican Post",
+   "sourceUrl": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 489,
+   "title": "Molmo 3：Ai2 发布开源 3D 视觉模型，4B/8B 两个尺寸",
+   "summary": "艾伦人工智能研究所发布 Molmo 3，权重、数据和代码全部公开，能估算图中物体距离、判断表面朝向、跨视角定位同一点。Ai2 官网有在线演示可直接试；本地跑需要 16GB 以上显存，不适合主人的台式机。",
+   "sourceName": "Allen Institute for AI",
+   "sourceUrl": "https://allenai.org/blog/molmo3",
+   "category": "ai",
+   "imageUrl": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 490,
+   "title": "Arrumo：免费开源 AI 视频剪辑器，Agent 写脚本剪片、每步都等你点头",
+   "summary": "免费开源桌面视频剪辑工具，支持 Windows/macOS/Linux，让 Claude Code 或 Codex 的 Agent 帮你写脚本、配音、剪辑，每一步都要人工确认才继续。注意：Agent 功能需登录 Claude Code 或 Codex 账号才能用。",
+   "sourceName": "GitHub / Arrumo",
+   "sourceUrl": "https://github.com/aidevs-pt/arrumo-video-editor",
+   "category": "ai",
+   "imageUrl": "https://repository-images.githubusercontent.com/1464418676/b4379316-9f0b-4ab0-85dd-3a1af3a5352a",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 491,
+   "title": "Beacon：开源的跨 Agent 记忆层，让编程 Agent 记住上次的教训",
+   "summary": "开源记忆层（约 3.6k 星，MIT 协议），记录 Claude Code、Cursor、Codex 等 20 多种编程 Agent 的会话，提炼成可复用的经验，下次别的 Agent 能直接调用。本地免费可用；注意云端版默认会把内容用于研究，介意的话选 Local 模式。",
+   "sourceName": "GitHub / Beacon",
+   "sourceUrl": "https://github.com/asymptote-labs/agent-beacon",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/5b3b21c905f7904139031f5c440b351553441dfd2b3d882a5265ca1c5d83b999/Asymptote-Labs/agent-beacon",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 492,
+   "title": "Otari：Mozilla AI 的开源模型网关，一个接口接 40 多家模型",
+   "summary": "Mozilla AI 推出的开源网关，把多个模型供应商统一到一个 API 后面，带预算控制、用量统计和故障切换；托管版 otari.ai 有免费档，30 分钟内能跑起来。个人用户可用来统一管理自己接的模型，团队治理功能可忽略。",
+   "sourceName": "Mozilla.ai",
+   "sourceUrl": "https://www.mozilla.ai/product/otari",
+   "category": "ai",
+   "imageUrl": "https://cdn.prod.website-files.com/64b82ee93428b050ac9c222b/6aea0e908d7b317eddea0565_og-otari.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 493,
+   "title": "GPT-6.2 计费修正：同等任务配额消耗更快，Plus 用户可领一次免费重置",
+   "summary": "OpenAI 承认 GPT-6.2 上线时计费算少了，11 月 26 日修正后，同等任务 Astra 配额消耗快 40%、Sol 快 25%。作为补偿，Go/Plus/Pro/Business 账号各得一次免费额度重置，在设置用量页领取，别忘用。",
+   "sourceName": "Notebookcheck",
+   "sourceUrl": "https://www.notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html",
+   "category": "ai",
+   "imageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/chatgpt-limits-teaser.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 494,
+   "title": "Gemini 4 Argon 12 月 15 日退役，之后自动转用 Carbon",
+   "summary": "谷歌 12 月 1 日已弃用 Gemini 4 Argon，12 月 15 日起 API 请求自动按 Carbon 的价格改由 Carbon 应答。纠正频道原说法：AI Pro 用户现在用的是 Neon 而非 Carbon/Argon，Carbon 主要面向 Ultra；主人用的 Antigravity 里 Argon 也已下线，改选 Neon 即可。",
+   "sourceName": "AI Pro League",
+   "sourceUrl": "https://aiproleague.com/articles/gemini-4-argon-deprecated/",
+   "category": "ai",
+   "imageUrl": "https://aiproleague.com/assets/ai-pro-league-social.png",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 495,
+   "title": "钟南山：声音、样子、表情都被 AI 复刻去卖药，呼吁重视 AI 伪造风险",
+   "summary": "钟南山 12 月 5 日表示，网上出现用他的声音和形象推销所谓黑指甲产品、冠以钟南山原创的视频，全是 AI 伪造，他本人完全不知情。他提醒这类伪造对个人乃至社会都有风险，同时强调 AI 只是辅助工具，代替不了医生。",
+   "sourceName": "凤凰网科技",
+   "sourceUrl": "https://tech.ifeng.com/c/8ybYpWITQyO",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_49/A419405E5FBF716EA318AF72D945AF749E80001A_size95_w960_h539.jpg",
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 496,
+   "title": "世界最快高铁 CR450 完成设计定型，运营时速 400 公里",
+   "summary": "CR450 动车组经过 70 项整车型式试验和 60 万公里运用考核，近日完成设计定型，试验时速 450 公里、运营时速 400 公里，创下单列 453 公里、相对交会 896 公里的纪录，整车减重 10%、运行阻力降低 22%。",
+   "sourceName": "新华网",
+   "sourceUrl": "http://www.xinhuanet.com/20261205/c3aa5df7e3e04fc7ae061bfc51b240d2/c.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 497,
+   "title": "微软 Windows 11 推迟部分驱动安装，把重启合并到每月更新日",
+   "summary": "微软正在向更多 Windows 11 设备推广新策略：需要重启才能装好的普通驱动不再单独安装，而是等到每月补丁星期二和安全更新一起装，减少重启打扰；急需的更新和无需重启的驱动不受影响，急用的可在可选更新里手动提前装。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155171.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-06T02:06:32.521Z"
   }
  ]
 }
