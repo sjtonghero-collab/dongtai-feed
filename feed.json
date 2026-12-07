@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T02:07:27.240956Z",
+ "generatedAt": "2026-12-07T02:11:09.472682Z",
  "items": [
   {
    "id": 1,
@@ -4689,7 +4689,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155166.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155166T.png",
    "publishedAt": "2026-12-06T02:06:32.521Z"
   },
   {
@@ -4699,7 +4699,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155161.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155161T.png",
    "publishedAt": "2026-12-06T02:06:32.521Z"
   },
   {
@@ -4709,7 +4709,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155168.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155168T.png",
    "publishedAt": "2026-12-06T02:06:32.521Z"
   },
   {
@@ -4909,8 +4909,368 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155171.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155171-T.png",
    "publishedAt": "2026-12-06T02:06:32.521Z"
+  },
+  {
+   "id": 498,
+   "title": "Archify",
+   "summary": "总星 104612，当日 +860（github.day），7天增长未核实，最近更新 2026-12-06。Agent Skill：把想法、计划或代码库变成可交互图表或一页纸答案，10 种图类型、架构诊断、故事视频与 PR 漫游，输出独立 HTML；明确支持 DeepSeek Harness（仓库话题含 deepseek-harness 与 dsh-plugin，README 有 DSH 安装指南），免费开源。适合——主人桌面主力是 DSH，这个能直接装进 DSH，把家族生意数字化流程、App 架构画成可交互图，比纯文字方案直观；先按 README 的 llms.txt 一句话装进 DSH 试一张图。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/tt-a1i/archify",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1211139949/3452b694-f45d-465c-9ef4-9632ea5582c9",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 499,
+   "title": "freebie-radar（资源雷达）",
+   "summary": "总星 4857，当日 +602（github.day），7天增长未核实，最近更新 2026-12-06。白嫖与资讯资源聚合雷达：116 个内置源（LINUX DO、NodeSeek、V2EX、Epic、Steam、Reddit、Telegram 频道等）定时采集，AI 二审过滤假福利，抽奖/试用/推广分级隔离，可 Telegram 即时推送；有在线演示站 radar.zichuanlan.top 可直接看。适合——主人每天花大量时间刷 X、微博、小红书找羊毛，这个正好把 100+ 个源的真福利筛出来集中看；先上演示站试，不用部署，觉得准再考虑一条 docker 命令跑在台式机上。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ZiChuanLan/freebie-radar",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/88a95c9804518d9941ec8022e2b56614545faef6c010474f1f46375823e34ce4/ZiChuanLan/freebie-radar",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 500,
+   "title": "CrossDesk",
+   "summary": "总星 12081，当日/7天增长未核实，最近更新 2026-12-07（今日周榜上榜）。轻量跨平台远程桌面：Windows 台式机当被控端，Vivo 安卓装 APK 或浏览器开网页客户端就能看屏、操作、传文件，局域网直连 IP 模式不用云端中转；另有 MCP 接入，README 明确写了可在 DSH 里操作远程电脑（需一个 DSH 插件包），GPL v3 免费开源。适合（可试）——主人手机上用 T3 Code 只能遥控 Agent，这个能直接看到并操作台式机桌面，出门在外查 DSH 任务进度更直观；先装安卓端连一次局域网模式试，MCP 接 DSH 是开发中功能、别急着配。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/kunkundi/crossdesk",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/a9b2aa2bee224be9891c87b5028272e1870f029b01cde58f34b9750b66a22fe5/kunkundi/crossdesk",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 501,
+   "title": "icm-architect",
+   "summary": "总星 7369，当日 +2723（GitHub Trending 日榜第 1 梯队，github.day），7天约 +641（HotRepo），最近更新 2026-10-24。Agent Skill：把任意流程、想法或问题设计成编号文件夹 + Markdown 组成的 ICM 工作区（文件夹结构即 Agent 架构），或把已有目录重构成这种工作区，遵循开放 Agent Skills 格式。适合（有条件）——主人正捋家族生意进货、库存、送货、对账全流程并做数字化，这个方法正好把流程落成 Agent 能照着走的文件夹工作区；但仓库仅 13 次提交、最近更新是 10-24，DSH 不在官方列表里（称任何能读 SKILL.md 的 Agent 都可用），先把 SKILL.md 丢给 DSH 试着给生意流程建一个工作区再看。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/RinDig/icm-architect",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/6cb793b62292a6037a8e95559ea73fc9805e081cb2a2a81e1651475a14eb53a8/RinDig/icm-architect",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 502,
+   "title": "muse-tan",
+   "summary": "总星 492，12-01 单日 +184（Stringers 报道），7天增长未核实，最近更新 2026-12-04。给 Muse 用的 X 帖子读取技能：纯 Python 标准库单文件，不用浏览器、不用登录、不用 API key，就能读公开 X 帖子、完整长 thread、回复与 X 文章，复制进 ~/workspace/custom-connectors/ 与 ~/workspace/custom-skills/ 即装。适合（可试）——主人每天刷 X 找羊毛，s 常被 X 登录墙挡住，这个正好补上；但用的是 X 未公开的 syndication 接口，随时可能失效，只适合单条读帖、不要批量抓，装完先拿一条 X 链接实测。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/nyanshiba/muse-tan",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/ff62b7b105e9cc1b954ccd247758e0965397cacb2a0cc3f9276f8d876ac3aa7d/nyanshiba/muse-tan",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 503,
+   "title": "Antigravity 周活用户破 500 万，谷歌再次全员重置 Gemini 配额",
+   "summary": "12 月 5 日 Antigravity 周活用户达到 500 万，负责人 Varun Mohan 同日宣布为所有用户重置 Gemini 配额。主人用的 AI Pro 订阅在 Antigravity 里也能直接受益，先查自己的剩余额度再开工。",
+   "sourceName": "9to5Google",
+   "sourceUrl": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "category": "ai",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-winter-theme.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 504,
+   "title": "Gemini 4 Neon 上线两周 API 调用量突破 100 万亿 tokens",
+   "summary": "谷歌 CEO 皮查伊称 Gemini 4 Neon 两周内 API tokens 累计突破 100T，比上一代快约 50%，Antigravity 日活同期增长超 60%，AI Ultra 订阅翻倍。模型热度很高，但具体到个人订阅的实际体验仍要看配额。",
+   "sourceName": "Flux AI Radar",
+   "sourceUrl": "https://fluxaivory.com/ai-radar-20261206/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 505,
+   "title": "Mistral Vibe：14.99 美元/月的编程 Agent，有个预算控制的坑",
+   "summary": "Mistral 把 Le Chat 改名 Vibe 后主推编程 Agent，Pro 版 14.99 美元/月号称全天候写代码，但终端 Agent 的 --max-price 预算控制依赖的模型价格可能缺失或过时。免费版可先试，学生价 5.99 美元/月。",
+   "sourceName": "Developers Codex",
+   "sourceUrl": "https://developerscodex.com/mistral-vibe-limits/",
+   "category": "ai",
+   "imageUrl": "https://developerscodex.com/images/posts/mistral-vibe-limits-social.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 506,
+   "title": "Grok 4.8 预热图暗藏数字 9，或暗示 12 月 9 日发布",
+   "summary": "一张非官方 Grok 4.8 预热图右上角藏着淡淡的数字 9，被解读为 12 月 9 日发布。马斯克称极速版 Grok 4.8 将承接大部分 Grok Bot 请求，但官方至今未确认日期、也未公布 API 型号与价格，仍是传闻阶段。",
+   "sourceName": "TestingCatalog",
+   "sourceUrl": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/",
+   "category": "ai",
+   "imageUrl": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-15.webp",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 507,
+   "title": "本周 AI 大事一周汇总：ChatGPT dots 进 Plus、Gemini 4 Live 上线",
+   "summary": "11 月 30 日至 12 月 6 日一周回顾：OpenAI 把常驻 Agent dots 下放到 ChatGPT Plus（全球含英欧），谷歌上线 0.39 秒响应的 Gemini 4 Live 语音模型并把 Gemini Tasks 免费开放到 190 个国家和地区，八家科技公司联手推动后量子加密迁移。",
+   "sourceName": "TrustLoud",
+   "sourceUrl": "https://trustloud.com/ai-news-this-week-nov-30-dec-6-2026/",
+   "category": "ai",
+   "imageUrl": "https://trustloud.com/wp-content/uploads/2026/12/168-ai-news-this-week-nov-30-dec-6-2026-featured.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 508,
+   "title": "DeepSeek 上线一天就撤下 AI 风险管理文件，至今未解释原因",
+   "summary": "DeepSeek 12 月 3 日发布 AI 系统性风险管理政策摘要（分 L1-L3 三级，四类高风险领域），12 月 4 日就从官网撤下，PDF 链接返回拒绝访问。文件曾提到前沿模型可能暂缓开源，撤下原因官方未说明，网上流传的说法均未核实。",
+   "sourceName": "OrigoTech",
+   "sourceUrl": "https://origotech.dev/articles/deepseek-removes-its-three-tier-ai-risk-policy-from-its-site-on-4-december-one-day-after-publishing-it-without-giving-a-reason/",
+   "category": "ai",
+   "imageUrl": "https://origotech.dev/og/en/article-deepseek-removes-its-three-tier-ai-risk-policy-from-its-site-on-4-december-one-day-after-publishing-it-without-giving-a-reason.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 509,
+   "title": "抖音官方 CLI 上线 2 小时就砍掉投稿、搜索等核心功能",
+   "summary": "抖音开放平台 12 月 4 日上线官方命令行工具 douyin-open-cli，可让 AI Agent 直接操作抖音账号，但上线 1 小时 40 分钟后就移除了视频投稿、站内搜索、评论和搜索历史等能力，只剩只读查询。官方定性为实验性客户端，能力随时可能再变，别把工作流押在上面。",
+   "sourceName": "AFeng Blog",
+   "sourceUrl": "https://afengblog.com/en/blog/douyin-open-cli-launch-and-trim",
+   "category": "ai",
+   "imageUrl": "https://afengblog.com/uploads/2026/12/8eba8d4aaea137183d12bf6b.webp",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 510,
+   "title": "Chrome 自动浏览功能扩展到 AI Plus 订阅用户",
+   "summary": "谷歌把 Chrome 的 Gemini 自动浏览功能从 AI Pro/Ultra 扩展到 AI Plus 订阅，可让 Gemini 跨网页执行多步骤任务、代填表单。但此次扩展仅限美国和印度市场，其他地区的 AI Plus 用户还要继续等。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://ourl.co/155284",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155284T.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 511,
+   "title": "英伟达预告 Nemotron 决策模型，本月晚些时候推出",
+   "summary": "英伟达官方账号在 Threads 预告 Nemotron Decision Models（决策模型），在 GTC 华盛顿站首次亮相，计划本月晚些时候推出。热度未核实，具体形态与开源情况要等官方进一步公布。",
+   "sourceName": "Threads @nvidiaai",
+   "sourceUrl": "https://www.threads.com/@nvidiaai/post/Dgna48DCTVj",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 512,
+   "title": "Let's Encrypt 加速抗量子证书，目标 2027 年 2 月初全面可用",
+   "summary": "受美国 NSA 敦促迁移后量子加密的影响，Let's Encrypt 宣布加速基于 ML-DSA 算法的 Merkle Tree 证书（MTC），目标 2027 年 2 月初全面可用。现有证书照常签发续期，网站管理员可先启用 X25519MLKEM768 混合密钥交换过渡。",
+   "sourceName": "Let's Encrypt",
+   "sourceUrl": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+   "category": "other",
+   "imageUrl": "https://letsencrypt.org/images/LetsEncrypt-SocialShare.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 513,
+   "title": "Acrobat Pro 2020 永久版大面积无法激活，Adobe 称正在调查",
+   "summary": "12 月 2 日起大量 Acrobat Pro 2020 永久许可证用户启动时被要求输序列号，输入后仍认证失败、软件无法打开。Adobe 社区管理员 12 月 4 日承认问题正在调查，暂无修复时间。主人若在台式机用买断版 Acrobat，留意别被锁在门外。",
+   "sourceName": "joho-todai",
+   "sourceUrl": "https://joho-todai.com/acrobat-pro-2020-authentication-error-startup-issue/",
+   "category": "other",
+   "imageUrl": "https://joho-todai.com/content/images/size/w1200/format/jpeg/2026/12/a92e3b74bf7fce4eb8c122b38.avif",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 514,
+   "title": "谷歌 12 月安卓大礼包：碰一碰分享扩至小米 OPPO，车载 Gemini 能读邮件了",
+   "summary": "12 月 Android Drop 共 7 项新功能：碰一碰分享（Tap to Share）扩至小米 17/18 Pro、OPPO Find X10 等机型，Google 相册内置视频制作器，车载 Gemini 可语音查邮件、改日程，Gboard 新增手语转文字，另有 3D 表情与家庭管理功能。部分功能分批推送，到国行 Vivo 还要再等等。",
+   "sourceName": "Phandroid",
+   "sourceUrl": "https://phandroid.com/2026/12/01/google-rolls-out-7-big-android-features-including-asl-to-text/",
+   "category": "other",
+   "imageUrl": "https://phandroid.com/wp-content/uploads/2026/09/pixel-11-table.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 515,
+   "title": "安卓 17 十二月更新推送：8 项 Pixel 修复，新增快捷开关锁屏保护",
+   "summary": "谷歌 12 月 2 日起向 Pixel 6a 至 Pixel 11 系列推送 Android 17 十二月更新，含音频、充电、相机黑屏等 8 项修复，并新增“改 Wi-Fi/蓝牙等快捷开关须先解锁”的选项。主要是安全补丁加小修小补，非 Pixel 机型要等厂商跟进。",
+   "sourceName": "iTechify",
+   "sourceUrl": "https://itechify.com/2026/12/03/android-17-december-update-pixel-fixes/",
+   "category": "other",
+   "imageUrl": "https://itechify.com/wp-content/uploads/2026/12/android-17-december-update-pixel-fixes.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 516,
+   "title": "冒险岛 Classic 世界 12 月 9 日上圣诞大更新：公会系统终于来了",
+   "summary": "冒险岛 Classic 世界“Hearth and Hollow”更新 12 月 9 日上线：新增公会系统（25 级以上、50 万金币可建会，最多 200 人），新野外 Boss 金刚（King Clang）在弗洛里纳海滩登场，还有被遗忘的中空新组队任务与圣诞村 Happyville、跨年庆典等节日活动。",
+   "sourceName": "Anime News Network",
+   "sourceUrl": "https://www.animenewsnetwork.com/press-release/2026-12-04/global-maplestory-classic-world-rings-in-the-holidays-with-guilds-a-fearsome-new-field-boss-and-/.244460",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 517,
+   "title": "金乡大蒜 12 月 5 日行情：货多价弱，混级蒜再跌二三分",
+   "summary": "12 月 5 日库内大蒜延续弱势，金乡、杞县、中牟交易偏弱，待售货源偏多、卖家让价出货，买家压价挑拣，价格再跌二三分。金乡一般混级 1.67-1.77 元/斤，好混级 2.08-2.18 元/斤，中大混级 2.30-2.40 元/斤。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7028",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 518,
+   "title": "MH370 搜寻 12 月 6 日重启：Ocean Infinity 再探南印度洋，找不到不收钱",
+   "summary": "失联近 13 年的马航 MH370 搜寻 12 月 6 日重启，家属已收到马航邮件确认。Ocean Infinity 按马来西亚政府延至 2027 年 6 月 30 日的协议继续搜索约 1.5 万平方公里海域，找到残骸才收 7000 万美元，否则不收费。",
+   "sourceName": "The Hindu",
+   "sourceUrl": "https://www.thehindu.com/news/international/search-for-missing-mh370-plane-resumes-families-say/article71783266.ece",
+   "category": "other",
+   "imageUrl": "https://th-i.thgim.com/public/incoming/mw1atr/article71783287.ece/alternates/LANDSCAPE_1200/2019-03-01T000611Z_581629101_RC1C8C250620_RTRMADP_3_MALAYSIA-AIRLINES-MH370.JPG",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 519,
+   "title": "美股正式启动 23 小时交易：纳斯达克与纽交所 Arca 夜间也能买卖",
+   "summary": "12 月 6 日晚 9 点（美东）起，纳斯达克、纽交所 Arca 等五家交易所启动 23/5 交易模式，美股一周五天、每天只休 1 小时，亚洲投资者白天也能交易美股。纽交所本身不延长交易时间，但其挂牌股票可通过 Arca 夜间交易，未来目标是 24/7 全天候。",
+   "sourceName": "Fast Company",
+   "sourceUrl": "https://www.fastcompany.com/91653336/nasdaq-nyse-stock-trading-hours-extended-to-23-hours-a-day-what-to-know",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 520,
+   "title": "比特币跌破 42000 美元：创近三年新低，半小时闪崩约 13%",
+   "summary": "比特币 12 月 4 日晚从约 47500 美元半小时内闪崩至 41700 美元附近，跌破 42000 美元，为 2024 年 1 月以来最低，24 小时跌约 16.5%，全网爆仓约 38 亿美元。导火索是 AI 与量子计算威胁加密安全的担忧、美股科技股下跌与弱就业数据，恐慌指数已到极度恐惧区间。",
+   "sourceName": "CoinDesk",
+   "sourceUrl": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 521,
+   "title": "台积电亚利桑那再加码 1000 亿美元，全球首颗 1.4nm 芯片将在美国造",
+   "summary": "台积电董事长魏哲家 12 月 4 日在亚利桑那 Fab 5 动工仪式上宣布再追加 1000 亿美元投资，美国总投资达 3650 亿美元。特朗普称全球首颗 1.4nm 芯片将在该厂生产，台积电官方目标是 2028 年量产 1.4nm。",
+   "sourceName": "Wccftech",
+   "sourceUrl": "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/amp/",
+   "category": "other",
+   "imageUrl": "https://cdn.wccftech.com/wp-content/uploads/2026/01/cc-wei-will-be-the-fir.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 522,
+   "title": "古尔曼：苹果 2027 年春上 iPhone 18、MacBook Neo 2 等一波平价新品",
+   "summary": "彭博古尔曼爆料，苹果计划 2027 年 2-3 月（iOS 27.4 周期）集中发布标准版 iPhone 18、iPhone 18e、新款 MacBook Neo、MacBook Air 与入门 iPad，iPhone 18 预计用台积电 2nm 的 A20 芯片、9GB 内存，MacBook Neo 2 升至 A19 Pro、12GB 内存。均为爆料，未经官方确认。",
+   "sourceName": "36氪",
+   "sourceUrl": "https://www.36kr.com/p/4081542973985667",
+   "category": "other",
+   "imageUrl": "https://img.36krcdn.com/hsossms/20261123/v2_b97fc66abf614ae68f887f2743cf0574@000000@ai_oswg929573oswg2848oswg1600_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 523,
+   "title": "新试验：每天吃 0.8 还是 2.2 克/公斤蛋白，增肌效果没测出差别",
+   "summary": "一项 12 周随机试验把 108 名 40-77 岁、此前基本不运动的女性分到每天 0.8、1.6、2.2 克/公斤蛋白三组，结果肌肉量差异未达到显著水平（p=0.726）。真正起作用的是开始训练本身；但样本是新手女性，结论不能直接套到长期力量训练者身上。",
+   "sourceName": "The Sharp Brief",
+   "sourceUrl": "https://getsharpbrief.com/articles/protein-0-8-vs-1-6-vs-2-2-p-0-726-108-randomized-83-completed.html",
+   "category": "other",
+   "imageUrl": "https://getsharpbrief.com/assets/heroes/protein-0-8-vs-1-6-vs-2-2-p-0-726-108-randomized-83-completed.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 524,
+   "title": "8 周试验：练前后按计划吃蛋白和碳水，健美者围度与力量涨幅更大",
+   "summary": "一项针对 60 名健美者的 8 周试验发现，训练前后按结构化计划补充蛋白和碳水的实验组，臂围、股四头肌围度与卧推、深蹲、硬拉涨幅均明显高于自由饮食的对照组。样本小、单中心研究，仅供参考，练前后那顿饭吃扎实仍是稳妥做法。",
+   "sourceName": "Scivora",
+   "sourceUrl": "https://www.scivora.io/articles/effect-of-protein-and-carbohydrate-meal-timing-on-muscle-hypertrophy-and-resista-2026",
+   "category": "other",
+   "imageUrl": "https://www.scivora.io/assets/img/og-banner.svg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 525,
+   "title": "数字人民币升级 2.0：实名钱包余额开始计息，累计交易 19.5 万亿元",
+   "summary": "央行《中国金融稳定报告（2026）》显示，截至 2025 年末试点地区数字人民币累计交易 19.5 万亿元、35.7 亿笔，开立个人钱包 2.3 亿个。今年数字人民币从现金型 1.0 升级为存款货币型 2.0，银行类运营机构的实名钱包余额开始计息，跨境结算平台建设也在提速。",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://k.sina.com.cn/article_5953466437_162dab0450670bj6e3.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 526,
+   "title": "第十六届中国航展 12 月 7 日珠海开幕，嫦娥五号六号月壤同框展出",
+   "summary": "第十六届中国航展 12 月 7 日至 13 日在广东珠海举行，一批航空航天与国防科技自主创新成果集中亮相，嫦娥五号、嫦娥六号分别从月球正面和背面采回的月壤将同框展出。同日还有约 596 亿元市值限售股解禁等财经看点。",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://k.sina.com.cn/article_1641561812_61d83ed400101g3xx.html",
+   "category": "other",
+   "imageUrl": "http://n.sinaimg.cn/sinakd20108/398/w1280h718/20261207/137d-4f717ed3f0b154a28ae5e6c2d1710fe8.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 527,
+   "title": "共同社 12 月 7 日要闻：美方称日本防卫费计划规模不足",
+   "summary": "共同社 12 月 7 日 digest：美方高级官员 11 月闭门会上对日本未来五年防卫费计划规模表示不满；日本西部遭遇 12 月罕见强降雨；中国新型两栖攻击舰四川舰即将入列；群马县两人被熊袭击轻伤。",
+   "sourceName": "Kyodo News",
+   "sourceUrl": "https://english.kyodonews.net/articles/-/93671",
+   "category": "other",
+   "imageUrl": "https://english-kyodo.ismcdn.jp/mwimgs/a/0/1200x/img_a0a9e8374ed5c4d9ce3c2d59145465de1207441.jpg",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 528,
+   "title": "Antigravity 条款更新：从其他工具调用 Antigravity 不再算违规",
+   "summary": "谷歌更新 Antigravity 服务条款，明确写清通过其他 harness 调用 Antigravity 不属于违规使用，且违规只影响 Antigravity 本身的访问权限。主人用 Magpie 等第三方工具接 Antigravity 的合规风险降低了。",
+   "sourceName": "Which Model HQ",
+   "sourceUrl": "https://whichmodelhq.com/news/antigravity-quota-reset",
+   "category": "ai",
+   "imageUrl": "https://whichmodelhq.com/og/default.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 529,
+   "title": "GPT-6.2 Sol 已进 ChatGPT 对话页，Plus 用户可用",
+   "summary": "11 月 23 日起，ChatGPT 对话页开始灰度推送 GPT-6.2 Sol，Plus、Pro、Business 用户都能用上，日常对话、识图和复杂指令跟进都有提升。主人是 Plus 用户，打开 ChatGPT 看看模型列表里有没有 Sol。",
+   "sourceName": "Ezznology AI",
+   "sourceUrl": "https://ai.ezznology.com/en/blog/chatgpt-gpt-6-2-sol-chat-tab-live-dictation-space-plus",
+   "category": "ai",
+   "imageUrl": "https://ai.ezznology.com/assets/uploads/blog/chatgpt-gpt-6-2-sol-chat-tab-live-dictation-space-plus.webp",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 530,
+   "title": "MiniMax 发布旗舰模型 M4，MiniMax Code 与 API 已能用",
+   "summary": "MiniMax 12 月 3 日发布旗舰模型 M4，总参数 2.74 万亿、上下文 100 万 token，MiniMax Code、官方 API 和 OpenRouter 已接上。权重还没放出，想本地跑的还得等；订阅用户 12 月 4 日还获赠两张 15 天有效的重置卡。",
+   "sourceName": "MiniMax 官方博客",
+   "sourceUrl": "https://www.minimax.io/blog/m4",
+   "category": "ai",
+   "imageUrl": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 531,
+   "title": "123 云盘回应会员改版：基础套餐包月从 18 元降至 15 元",
+   "summary": "123 云盘 12 月 1 日取消免费用户每月默认下载流量后，12 月 5 日回应改版：基础套餐连续包月 15 元（含 10TB 空间、每月 500GB 自用下载），比原来 VIP 的 18 元便宜；做任务、看广告仍可免费领流量。用 123 云盘存东西的免费用户留意，旧文件下载要先攒流量。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/037/552.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 532,
+   "title": "OriginOS 7 已向 vivo X200 系列分批推送，X200 用户可检查更新",
+   "summary": "基于 Android 17 的 OriginOS 7 已开始向 vivo X200、X200 FE 分批推送，安装包约 4.8GB，新增流畅动效、Origin 工作台（最多 5 个应用同屏）、AI 通话摘要等。主人是 X200 Ultra，可在设置-系统更新里看看轮到没有。",
+   "sourceName": "YTECHB",
+   "sourceUrl": "https://www.ytechb.com/android-17-based-originos-7-0-update-now-available-for-vivo-x200-and-x200-fe/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 533,
+   "title": "Antigravity CLI 可填 Gemini API key 续命，额度用完走 API 计费",
+   "summary": "Antigravity 桌面 App 和 IDE 不支持自带 API key，但 CLI（agy）可以用 AI Studio 的 Gemini API key，额度走 API 单独计费、不占用订阅配额。订阅额度用完又不想等刷新时，这是条官方认可的续命路子；注意是 CLI 专属，App 里没有这个入口。",
+   "sourceName": "SU8 Codes",
+   "sourceUrl": "https://www.su8.codes/blog/antigravity-custom-api-key-byok",
+   "category": "ai",
+   "imageUrl": "https://www.su8.codes/api/public/blog-covers/yyyy=2026/mm=11/cov_56481a5be6112ebfc4cecdc889cf15bd.png",
+   "publishedAt": "2026-12-07T02:09:48.925Z"
   }
  ]
 }
