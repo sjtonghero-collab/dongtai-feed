@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T02:11:09.472682Z",
+ "generatedAt": "2026-12-08T02:33:05.673403Z",
  "items": [
   {
    "id": 1,
@@ -5271,6 +5271,246 @@
    "category": "ai",
    "imageUrl": "https://www.su8.codes/api/public/blog-covers/yyyy=2026/mm=11/cov_56481a5be6112ebfc4cecdc889cf15bd.png",
    "publishedAt": "2026-12-07T02:09:48.925Z"
+  },
+  {
+   "id": 534,
+   "title": "OpenCLI",
+   "summary": "总星 32230（GitHub API 实查），7天约 +3.2k（HotRepo），最近推送 2026-12-07。把网站变成确定性命令的浏览器自动化 CLI：复用自己已登录的 Chrome 会话做导航、点击、填表、提取和截图，100+ 站点有内置适配器，命令默认输出 JSON 便于交给 Agent；附 Claude Code/Cursor 技能包。适合（可试）——主人桌面主力是 DSH，这个 CLI 能直接在 DSH 里调命令，复用自己 Chrome 登录态做网页操作、抓数据；技能包是给 Claude Code/Cursor 的，DSH 用先走 CLI 直调，装完拿 opencli hackernews top 测一次。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/jackwener/OpenCLI",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/87ad4ded6fda84d377e1ce8357e66317871ed63d83a3159f2241477a1becdd54/jackwener/OpenCLI",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 535,
+   "title": "Flectar Mail",
+   "summary": "总星 3062（GitHub API 实查），7天增长未核实，最近推送 2026-12-08，创建于 2026-09-03，AGPL-3.0。Rust 原生邮件、日历、联系人客户端：Windows/macOS/Linux/Android/iOS 全平台，Slint 界面加自研 Blitz 渲染、不用 WebView，待机约 20MB 内存、秒开，支持 Gmail、IMAP/JMAP/SMTP 与 CalDAV。适合（有条件）——主人用 Gmail 与 QQ 邮箱、Windows 台式机加 Vivo 安卓正好全覆盖，一个客户端管邮件、日历、联系人；但还是 0.1.0-alpha 早期版本、HTML 渲染不完善，先在台式机装着试，别急着把主力邮箱迁过去。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/flectar/mail",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1355349898/e72232c7-a99d-4448-83e8-4025345a1544",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 536,
+   "title": "B站空降助手收到合规通知关停，仓库与服务端已清空",
+   "summary": "BilibiliSponsorBlock（B站空降助手）12 月 4 日发布公告：收到合规通知后正式停止维护，GitHub 仓库、配套服务端、各大浏览器扩展商店同步下架，967 天运营终结。这个靠社区标注自动跳过视频内恰饭、三连、片尾的插件已无法继续用；已有网友在搭替代后端，但覆盖量和稳定性都远不如从前。主人平时刷 B 站多的话留意：已装的扩展服务端停了就跳不动了。",
+   "sourceName": "17173",
+   "sourceUrl": "https://news.17173.com/content/12062026/113420064.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 537,
+   "title": "NSA 考虑限制 AI 找密码学弱点：先交审查、从业者要过安全审查",
+   "summary": "路透社 12 月 7 日报道：美国国家安全局正考虑对 AI 密码学研究设限——敏感岗位从业者须持政府安全许可、普通用户找密码学弱点也要受限、重大发现先交 NSA 过目。谷歌、OpenAI、Anthropic 已应要求暂停相关研究；OpenAI 与 Anthropic 上周六联合声明已限制模型找新密码学弱点，Claude 实测中直接拦截 P-256 相关请求。AI 还没发布就先被管起来了，这事直接关系到以后模型的能力边界。",
+   "sourceName": "Technology.org",
+   "sourceUrl": "https://www.technology.org/2026/12/07/nsa-security-clearances-ai-cryptography-research-first-look-findings/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 538,
+   "title": "Windows XP 经典壁纸《Bliss》摄影师去世，享年 84 岁",
+   "summary": "拍下 Windows XP 默认壁纸《Bliss》（那片绿草原蓝天）的摄影师查尔斯·奥雷尔 11 月 17 日因癌症去世，享年 84 岁。照片摄于 1996 年 1 月加州索诺马县，原名《Bucolic Green Hills》，微软买下版权后改名 Bliss，成了史上被看过最多次的照片之一，作者估计有 10 亿台电脑显示过它。开机就是这片草原的一代人，可以记一笔。",
+   "sourceName": "维基百科",
+   "sourceUrl": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%88%BE%E6%96%AF%C2%B7%E6%AD%90%E9%87%8C%E7%88%BE",
+   "category": "other",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Charles_O%27Rear.jpg?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 539,
+   "title": "有人取消 ChatGPT Plus 时获赠 1 个月：网页端取消流程可能弹出挽留权益",
+   "summary": "蓝点网主理人分享：准备在网页端取消 ChatGPT Plus 时，OpenAI 弹出免费续 1 个月权益，下次账单免扣。主人 11 月已关自动续订、Plus 用到 12 月 14 日，账号里有没有类似挽留权益可以留意一下；这是渠道方的个人经历，不是官方承诺，别为薅这一个月又重新订阅。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://t.me/landiansub/17799",
+   "category": "x",
+   "imageUrl": "https://cdn5.telesco.pe/file/oarei8D-NxK91Y_C1hp3PMDm98Fv29lVHlJBAr6LyN0kn_UP9TYnhF6l7bcSUTwHxWI0xyIpEot0ZuAtKW_j-JP8s44iz9Tuis9xEKoSNTOpIy7G1aq0HSni2JPsQCvnoH0PjzYc91M09sXTQUO6SdFY7a3ZyhzCcLidSr4lBm7D1SvSX4AiSLBnQnfiVo2fEBiSI-blFurQIbb_Bujg8QcF1y8WYVf85ut3-PKuKRUcMKtg869SUjvoSdJ3B8EE9lhb5Wt-yVmOuivtTse3xsG1v0AqtgDq-WCSY4qom0qzyceSBeKZQ0vwn6HkzEpJGhaaB7IHxeJnjwSf06Chng.jpg",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 540,
+   "title": "IDC：内存短缺持续到 2028 年下半年，手机电脑还要继续涨价",
+   "summary": "IDC 最新预测：AI 抢占内存产能，短缺至少持续到 2028 年下半年才会缓解；2026 年智能手机均价涨 28.7% 至 586 美元、2027 年再涨 16.5%，PC 均价今年四季度同比涨 34.8%、明年再涨 15.7%，出货量则大幅下滑。IDC 的建议是需要换设备就尽早买，价格只会单向涨。主人台式机和 Vivo 手机都在用，近期有换机、加内存打算的话这条值得看一眼。",
+   "sourceName": "长桥证券",
+   "sourceUrl": "https://longbridge.com/zh-CN/news/307646861",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 541,
+   "title": "Cohere 发布 Transcribe 2：开源权重语音识别，14 种语言、支持中文",
+   "summary": "Cohere 12 月 7 日发布 Transcribe 2 与 Transcribe 2 Nano：开源权重（Apache 2.0）的语音转文字模型，2B 与 450M 两个尺寸，支持中文在内的 14 种语言，带词级时间戳、自动识别语种，英文词错率 4.39%，是目前开源模型里最准的一档。Hugging Face 上有在线演示可直接传音频试，权重也能下载；主人做会议记录、转录录音时可以拿它当免费备选。",
+   "sourceName": "Cohere 官方博客",
+   "sourceUrl": "https://cohere.com/blog/transcribe-2",
+   "category": "ai",
+   "imageUrl": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 542,
+   "title": "OpenAI 与 SpaceX 和解：GPT-6 全家重回 Grok Build（原 Cursor）",
+   "summary": "OpenAI 12 月 2 日宣布与 SpaceX 达成新协议：GPT-6 全家（包括最强的 Astra 与 Sol 6.2）继续留在 Grok Build（原 Cursor）里用，8 月那次因 SpaceX 收购 Cursor 而断供的风波正式收场。Grok Build 仍主打多模型任选，Grok、Claude、Gemini 也都在。主人虽然主力是 DSH，但编码工具圈这出“分手又复合”值得知道，模型多一个去处总是好的。",
+   "sourceName": "Gizmodo",
+   "sourceUrl": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 543,
+   "title": "OpenAI 首席科学家罕见预警：必须给 AI 设一个“停止点”",
+   "summary": "OpenAI 首席科学家 Jakub Pachocki 接受 MIT 技术评论专访：今年数学领域的突破未来几个月可能在深度学习本身重演，递归自我改进闭环正在逼近，最快 2027 年迎来基础算法突破“雪崩”；他提议各实验室商定可量化的能力上限、到达就先停一停，但单方面减速等于把主导权让给不减速的人，陷入囚徒困境。Anthropic 随后也公开了 Claude 的预训练损失曲线回应。关心 AI 走向的主人值得读这篇。",
+   "sourceName": "MIT Technology Review",
+   "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+   "category": "ai",
+   "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 544,
+   "title": "野外工作者也在 vibe coding：没电没网的珊瑚礁保护员用 Agent 写软件",
+   "summary": "一线手记：参加珊瑚礁保护会议的作者发现，没怎么写过代码的野外工作者正在用 AI Agent 给自己写软件——珊瑚健康标注系统、筹款网站、把 GitHub 上的疾病分类模型接到当天 GoPro 潜水视频上。作者的判断是：用户和工程师的关系正在变，普通人只会越来越多地直接找 Agent 要“够用就好”的软件。主人想给家族生意做数字化，这篇正好说明不懂代码的人也能先动手。",
+   "sourceName": "fig.blue",
+   "sourceUrl": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 545,
+   "title": "英伟达股东起诉董事会：复职黄仁勋违反信义义务",
+   "summary": "路透社/半岛电视台：英伟达股东上周五向特拉华州衡平法院起诉董事会，指控其在黄仁勋婚外情风波后仅 11 天就迫于特朗普压力复职他，违反信义义务；诉状称董事会明知黄仁勋对他们撒谎一年、且外部调查还没结束就恢复其职务，索赔可能包括去年批准的 2900 亿美元股票回购。黄仁勋上周在国会作证时承认与前 Megaspeed 高管 Alice Huang 有亲密关系。AI 圈最大公司的治理风波后续值得跟。",
+   "sourceName": "半岛电视台",
+   "sourceUrl": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang",
+   "category": "other",
+   "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11ac03740e-1796320259.jpg?resize=1920%2C1440",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 546,
+   "title": "GitHub Copilot Fusion 扩到更多平台：终端跑分超 Opus 5.5，成本低 88%",
+   "summary": "GitHub 11 月 17 日更新：Copilot Fusion（按任务自动选模型、跨模型编排的编码模式）扩展到 github.com、Visual Studio 与 GitHub Mobile 安卓/iOS 测试版，新增 Claude Sonnet 5.5、GPT-6.1 Terra 等模型；Terminal-Bench 4.1 上 Fusion Max 解决率 71.2%，比 Opus 5.5 高 5.4 个点、成本低 88%。12 月 4 日 Artificial Analysis 编码 Agent 指数也把它排到第一梯队。主人不用 Copilot，但这是编码 Agent 选型的重要参照。",
+   "sourceName": "GitHub Changelog",
+   "sourceUrl": "https://blog.github.com/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+   "category": "ai",
+   "imageUrl": "https://blog.github.com/wp-content/uploads/2026/11/Changelog_Improvement_Headers_GitHubCopilotFusionUpdates.jpg",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 547,
+   "title": "“软件现在全免费了？”：有人用 AI 一键克隆了 Adobe 全家桶",
+   "summary": "Hacker News 今日高分长文：作者实测了 AI 干净重写的开源 Adobe 克隆（Lightroom 替代 LightCraft 已相当能用，InDesign 替代还差得远），感慨软件最后的护城河不是价格、格式或销售团队，而是几十年攒下的信任和用户肌肉记忆——而各家巨头正在用暗黑模式亲手把信任送掉。主人做设计、视频出身，又天天用 AI 工具，这篇关于“软件还值不值得卖钱”的讨论值得一读。",
+   "sourceName": "matduggan.com",
+   "sourceUrl": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 548,
+   "title": "新研究：练后不同蛋白来源，乳清、豌豆、全蛋排前，单次 18–25 克就够",
+   "summary": "2026 年 10 月发表于《国际运动营养学会杂志》的系统综述与网状荟萃分析：比较练后单次补充不同蛋白对肌肉蛋白合成的影响，原生乳清、豌豆蛋白、全蛋蛋白、菌蛋白排前，剂量反应显示 18–25 克达峰；但只有乳清的效果达到统计显著，证据确定性低到中等。对主人的启示：练后一勺乳清 20–25 克就够，蛋白种类不必纠结，关键还是练到位加全天总量吃够。",
+   "sourceName": "PMC",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13660545/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 549,
+   "title": "OpenPencil：开源免费的 Figma 平替，Windows 也能装",
+   "summary": "开源自托管设计工具，兼容 .fig 文件，与 Figma 双向复制粘贴，Claude Code、Codex 可通过 MCP 直接在画布上设计，Windows/macOS/Linux 都有桌面版，免费。主人做过设计和视频，家族生意数字化也要做图做方案，台式机上可直接下载试用。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/openpencil-2",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 550,
+   "title": "HippO：手机上遥控 Antigravity、Claude Code 等编程 Agent",
+   "summary": "自托管、端到端加密的手机伴侣，可远程给本地 Agent 发提示词、看实时额度、审代码改动、批权限，支持 Antigravity、Claude Code、Codex 和 OpenCode，免费。主人平时用 T3 Code 遥控 Agent，这是同类新选择，尤其适合 Antigravity 用户，出门也能盯着台式机的任务。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/hippo-3",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 551,
+   "title": "Verduni：点词就翻译的 PDF/电子书阅读器，还能学语言",
+   "summary": "语言学习应用：PDF、EPUB 电子书、拍纸质书都能点词翻译，内置 1000 多篇分级阅读（英、德、西、法、意、日六种语言），还有每日单词练习。主人英语吃力、常要跟英文客服打交道，手机上装来练英语、读英文资料都顺手，免费。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/verduni",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 552,
+   "title": "阿里发布视频生成模型 HappyWan：一次直出 45 秒视频",
+   "summary": "阿里 12 月 8 日凌晨发布新一代 AI 视频生成模型 HappyWan，单次原生生成最长 45 秒、最多可接 70 个参考素材，已上线 happywan.cn、千问 App、LibTV 和 Runway，API 最低每秒 0.3 元。主人做过视频，千问 App 里就能直接试。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/038/316.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 553,
+   "title": "英伟达、微软、OpenAI 组联盟：让不同 AI 智能体互通数据",
+   "summary": "三家 12 月 7 日宣布筹建联盟，推动不同 AI 智能体之间共享数据和上下文，Notion 也加入，聊天记录和记忆可留在原平台，不加入的厂商也能通过 API 提升兼容性。主人同时用多个 Agent 和记忆层，互通之后换工具不用从头教起。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/038/330.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 554,
+   "title": "多家车企智驾要收费了：特斯拉、蔚来已收，小鹏明年跟进",
+   "summary": "特斯拉 FSD 国内买断 6.4 万元、蔚来 NOP+ 订阅 380 元/月，小鹏宣布 2027 年二季度起订阅收费，比亚迪高阶智驾包 1.2 万元买断。免费智驾时代正在收尾，家里买车、换车前先看这篇心里有数。",
+   "sourceName": "凤凰网",
+   "sourceUrl": "https://tech.ifeng.com/c/8yfTRaqRdzF",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_50/719A8965E20435156A223A93D24FA90EFB53E4C8_size96_w813_h457.jpg",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 555,
+   "title": "中东部大范围雨雪持续，江南华南湿冷降温",
+   "summary": "据中国天气网，12 月 8 日中东部雨雪范围较大、强度减弱，明后天继续减少；寒潮影响江南、华南，湿冷天气增多。主人在青岛，出门和送货留意添衣，谨防感冒。",
+   "sourceName": "财联社",
+   "sourceUrl": "https://www.cls.cn/detail/2555626",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 556,
+   "title": "霍尔木兹海峡三艘油轮触雷爆炸起火",
+   "summary": "伊朗革命卫队 12 月 7 日称，三艘油轮在霍尔木兹海峡海域触雷，发生剧烈爆炸并起火；路透称暂无法独立核实。霍尔木兹海峡是全球石油咽喉，局势升级可能牵动油价，值得盯一下。",
+   "sourceName": "新华网",
+   "sourceUrl": "https://www.xinhuanet.com/20261208/85f9c8d0041d4ddabdabfe6202e18049/c.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 557,
+   "title": "年底前查一次：运营商积分/金币快过期了，先换话费",
+   "summary": "移动积分、联通积分、电信金币年底会集中清理一批到期的，兑换优先级是先抵话费、换流量包，再换刚需券，实物垫底。主人是中国移动，打开中国移动 App「我的-积分」查一下即将过期的分，别白白清零。",
+   "sourceName": "什么值得买",
+   "sourceUrl": "https://post.smzdm.com/p/az87gxmn/",
+   "category": "other",
+   "imageUrl": "https://a.zdmimg.com/202611/22/6b0221ba4c2d98534.png_e1080.jpg",
+   "publishedAt": "2026-12-08T02:32:25.129Z"
   }
  ]
 }
