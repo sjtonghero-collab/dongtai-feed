@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T02:33:05.673403Z",
+ "generatedAt": "2026-12-09T02:06:00.682807Z",
  "items": [
   {
    "id": 1,
@@ -5511,6 +5511,346 @@
    "category": "other",
    "imageUrl": "https://a.zdmimg.com/202611/22/6b0221ba4c2d98534.png_e1080.jpg",
    "publishedAt": "2026-12-08T02:32:25.129Z"
+  },
+  {
+   "id": 558,
+   "title": "Game-Anything：AI 把任何知识变成可玩的小游戏",
+   "summary": "总星 3595（GitHub API 实查），创建于 2026-12-06，3 天涨 3595 星，最近推送 2026-12-08，MIT。港大团队出品：把想学的东西变成 AI 生成的互动游戏，寓教于乐，官网 agx.cool 可直接在线玩现成游戏，自己做游戏需部署。适合（可试）——不用装本地模型，手机/台式机点开网页就能玩；主人想给家族生意做数字化、也爱折腾新工具，拿它把产品知识、操作流程做成小游戏给家里人玩是个新思路。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/HKUDS/Game-Anything",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/29cb2aed759450ddaaf566cb76d024a9aab6d08e585708508d2dc6f918a18a3f/HKUDS/Game-Anything",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 559,
+   "title": "fastsh：让 Windows 上的 AI 编程 Agent 快起来的单文件命令器",
+   "summary": "总星 875（GitHub API 实查），创建于 2026-12-06，3 天涨 875 星，最近推送 2026-12-08，MIT。Windows 10/11 原生命令运行器 + 智能网页抓取 + MCP Server，打包成一个 Rust .exe：Agent 不用每次开新 PowerShell 进程，内置 rg/fd/jq 等 50+ 命令，解决 Windows 下 Agent 每步命令慢 150ms、管道挂起等 25-60 秒的问题。适合——主人桌面主力是 DSH、台式机正是 Windows，Agent 在 Windows 上跑命令慢是现成痛点，单个 exe 即下即用，先拿它跑 DSH 的日常命令对比测一次速度。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/QwinkleTee/fastsh",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/d826e83ecd1378f4141913933f9b45095da75ec92a66e655e4df9b23652efb1d/QwinkleTee/fastsh",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 560,
+   "title": "Dictator for Windows：免费开源的 Windows AI 助手，手机 Telegram 就能遥控电脑",
+   "summary": "总星 819（GitHub API 实查），创建于 2026-12-03，6 天涨 819 星，最近推送 2026-12-07，Apache-2.0。免费开源 Windows AI Agent：操作桌面应用、Chrome 和文件，查 Outlook 日历、定时任务和后台盯梢，可选本地 Hermes 模型或云模型，记忆层用 Hindsight + PostgreSQL，还能用自己的 Telegram Bot 从手机给电脑派活。适合（可试，有条件）——Windows 原生、免费、手机遥控和定时任务正好对上主人用 T3 Code 遥控 Agent 的习惯；但本地 Hermes 模式要下模型或走 Docker，主人台式机不装本地模型，优先选云模型模式试，别跟 DSH 重复造轮子，先看它 Telegram 派活好不好用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1482049523/b8e3a93d-b6e1-46c2-afdf-c64c32d8dbb0",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 561,
+   "title": "vphone-windows：在 Windows 窗口里跑一台完整 iPhone",
+   "summary": "总星 1297（GitHub API 实查），创建于 2026-12-06，3 天涨 1297 星，最近推送 2026-12-08。在 x86-64 Windows 上用 QEMU 跑完整 iOS 27 虚拟 iPhone，窗口化运行、宿主 GPU 渲染，连折叠屏iPhone Duo 都能模拟。适合（可试，尝鲜）——主人台式机是 Windows、爱折腾消费数码，装个窗口就能体验 iOS；但还是 0.5.5 早期概念验证，手机镜像要自己动手做，不是开箱即用，当玩具试，别当主力工具。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/atomsprout/vphone-windows",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/5ed144a04d30b2976e71eeb759e720cf557316099a7e838765902aac218fd13f/atomsprout/vphone-windows",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 562,
+   "title": "wasmdroid：浏览器标签页里跑 Android 17",
+   "summary": "总星 652（GitHub API 实查），创建于 2026-12-06，3 天涨 652 星，最近推送 2026-12-08，MIT。把 LineageOS 24（Android 17）整个跑进浏览器标签页：Linux 内核编译成 WebAssembly，打开 wasmdroid.dev 就能玩，冷启动约 1 分钟、首次要下载约 620MB 快照。适合（可试）——不用装任何东西，手机/台式机浏览器点开就能玩安卓，主人是 Vivo 安卓用户，拿它试新系统、截个图都行，就是首次加载流量大、建议 Wi-Fi 下开。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Aditya1404Sal/wasmdroid",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/8ce787b2b1ca90297f8266d0f9976eebbf4ecbac5df64b500f884ac1f1fddfe4/Aditya1404Sal/wasmdroid",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 563,
+   "title": "Walzer：几行 JavaScript 写一首歌的浏览器作曲工具",
+   "summary": "总星 457（GitHub API 实查），创建于 2026-12-07，2 天涨 457 星，最近推送 2026-12-08，MIT。号称音频界的 three.js：几行 JS 写歌，采样乐器加录音棚效果，浏览器里有在线编辑器、改一句立刻能听到，也能嵌进自己的应用当渲染库。适合（可试）——纯网页工具免费即开即用，主人做过视频、家里生意数字化也可能要配乐配音效，拿它随手做段小音乐当素材挺顺手；但项目还很早期，语法可能还会变，别指望当主力作曲工具。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/DominikScholz/walzer",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1487695960/2f7ba9e6-2f70-45ec-846b-9c1fd8089358",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 564,
+   "title": "谷歌发布 Nano Banana 3：图片能拆图层、单点改物，Gemini 里直接试",
+   "summary": "谷歌 12 月 8 日发布最新图像模型 Nano Banana 3，可点选图片里单个物体单独改、把平面图拆成背景/物体/文字多图层、透明背景、按 hex 精确取色、多轮编辑不跑偏。主人有 Google AI Pro，在 Gemini App、Google Search、Antigravity 里都能直接用，做设计、做图、给家族生意做方案都顺手。",
+   "sourceName": "Google 官方博客",
+   "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "category": "ai",
+   "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 565,
+   "title": "Meta 发布 Muse Ember 1.1：更强更便宜，免费试用到 12 月 15 日",
+   "summary": "Meta 12 月 8 日发布最小模型 Muse Ember 1.1，主打 Agent 重复任务、写代码、读长文档，每任务成本约 0.077 美元、约为前代一半，12 月 15 日前免费试用，之后输入 0.07 美元/百万 tokens。主人偏好免费模型资源，这个免费窗口值得在 DSH 里拿它跑几个小任务对比一下；注意第三方实测提示其幻觉率比 1.0 有所上升。",
+   "sourceName": "Meta AI Research",
+   "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 566,
+   "title": "ChatGPT Dots 有了自己的邮箱：发邮件就能给 AI 助手派活",
+   "summary": "OpenAI 12 月 8 日宣布 ChatGPT 的常驻助手 Dots 有了专属 @dotmail.com 邮箱，不用接通自己的收件箱也能发邮件派任务、转发合同让它核对、转发发票让它做报销。Pro 和 Business 先用，Plus 用户随后开放。主人是 ChatGPT Plus 用户，等 Plus 开放后可以直接用这个方式给助手派活。",
+   "sourceName": "MacRumors",
+   "sourceUrl": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+   "category": "ai",
+   "imageUrl": "https://images.macrumors.com/t/BQPGTrWCgoT9kCOy7XvUMwsJXNM=/2000x/article-new/2026/12/chatgpt-dot-email.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 567,
+   "title": "Claude 用户正在投奔谷歌：Gemini 4 Neon 抢走 14% 调用份额，Antigravity 额度却越烧越快",
+   "summary": "T3 Code 数据显示，Gemini 4 Neon 发布后两周，谷歌模型调用份额从 1% 涨到 15%，Anthropic 从 75% 跌至 61%，Replit 等公司已把默认模型换成 Neon；但 Antigravity 周活破 500 万后，不少用户反映额度 12 月 1 日后烧得更快、实际可用额度缩水约 40%。主人正用 Antigravity + 自有 Pro，这篇正好讲清了他正在经历的额度异常背景。",
+   "sourceName": "投资界",
+   "sourceUrl": "https://news.pedaily.cn/202612/572959.shtml",
+   "category": "ai",
+   "imageUrl": "https://pic2.pedaily.cn/26/202602/20260213@1122542.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 568,
+   "title": "蚂蚁 Ling 3.2 Flash 开源：560B 多模态模型，MIT 协议随便用",
+   "summary": "蚂蚁 inclusionAI 12 月 7 日开源 Ling-3.2-flash：560B 总参数、每 token 激活 25B，文本/图片/视频都能吃，100 万 token 上下文，MIT 协议。DeepSWE 72.1%，长文档处理比上代强一倍。主人不往台式机装本地模型、这模型也要 8 卡才能跑，但它是免费开源资源，关注免费模型的人值得知道有这么个新选择。",
+   "sourceName": "Hugging Face",
+   "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+   "category": "ai",
+   "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.2-flash.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 569,
+   "title": "DeepSeek、MiniMax、月之暗面都在抢机器人“大脑”人才",
+   "summary": "DeepSeek 官网已放出具身智能岗位（多模态理解、Agent 数据策略等），MiniMax、月之暗面也在同步招人或接触人才；转折点是 GPT-6 Astra 实机抓取成功率 95%，通用模型当机器人“大脑”突然变得可行。主人用 DSH、关注 DeepSeek 动向，梁文锋“终点可能都是具身”的判断值得一看。",
+   "sourceName": "前途科技",
+   "sourceUrl": "https://accesspath.com/embodied-ai/deepseek-minimax-mxa6ym9eb0jf",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 570,
+   "title": "金乡大蒜今日价（12 月 9 日更新）：混级 4.5–4.85 元/斤，蒜米料 4.58–4.65 元/斤",
+   "summary": "金乡南店子今日库蒜价：蒜米料 4.58–4.65 元/斤，一般混级 4.65–4.70 元/斤，大混级 4.75–4.85 元/斤，6.0cm 蒜 4.90–5.10 元/斤。主人家在金乡做大蒜生意，每天盯这个价最直接，拿来对账、判断出货节奏都用得上。",
+   "sourceName": "MySheen 大蒜价格",
+   "sourceUrl": "https://www.mysheen.com/a3912",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 571,
+   "title": "新研究：蛋白补剂真能多长力气，卧推多 2.6 公斤、深蹲多 7.4 公斤",
+   "summary": "2026 年 10 月发表于《运动营养学杂志》的荟萃分析：汇总 23 项随机试验、611 名年轻人，练后补蛋白比只训练多涨卧推 2.63 公斤、深蹲 7.40 公斤，练前后和睡前补效果最明显。主人练了约 8 年力量，这篇直接关系到他的补剂和训练安排：总量吃够的前提下，练后一勺加睡前一勺最划算。",
+   "sourceName": "PasteLift",
+   "sourceUrl": "https://get.pastelift.com/research/protein-supplementation-strength-gains-young-adults-meta-analysis-2026",
+   "category": "other",
+   "imageUrl": "https://get.pastelift.com/images/research-protein-supplementation-strength-gains-young-adults-2026.webp",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 572,
+   "title": "英国宣布：16 岁以下禁用社媒账号，2027 年 5 月 26 日起生效",
+   "summary": "英国政府 12 月 8 日确认，2027 年 5 月 26 日起，16 岁以下不得持有 YouTube、X、Instagram、TikTok 等约 200 个平台的社媒账号，平台须做高强度年龄核验，违规最高罚 1800 万英镑或全球营收 10%。继澳大利亚之后又一个大国跟进，影响普通人上网方式的大事。",
+   "sourceName": "The Business Standard",
+   "sourceUrl": "https://www.tbsnews.net/worldbiz/europe/uk-ban-children-under-16-social-media-26-may-1626536",
+   "category": "other",
+   "imageUrl": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/07/12/children_social_media_bss.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 573,
+   "title": "德国二战后首位极右翼州长当选：选择党西格蒙德拿下萨克森-安哈尔特",
+   "summary": "德国选择党候选人乌尔里希·西格蒙德 12 月 8 日第二轮投票以 44 票当选萨克森-安哈尔特州州长，成为二战后首位极右翼政党州长；该党只有 39 席，意味着至少 5 名他党议员跑票，打破了主流政党长期拒与选择党合作的“防火墙”。欧洲政治风向的大事。",
+   "sourceName": "新华网英文版",
+   "sourceUrl": "https://english.news.cn/20261208/eb02bfb42fa54805aefa13d52eeb7562/c.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 574,
+   "title": "Chrome 160 将是最后一个支持 Win10 1809 及更早版本的浏览器",
+   "summary": "谷歌确认 Chrome 160 之后不再给 Win10 1809 及更早版本推送更新；同时新版 Chrome 加入了检测电脑能否升级 Win11 的机制（查 CPU、内存、TPM 2.0 等），只做统计、不强制升级。主流 Win10 22H2 用户暂不受影响。主人台式机是 Win11 Pro，不受影响，但家里或店里如有老电脑值得留意。",
+   "sourceName": "快科技",
+   "sourceUrl": "https://news.mydrivers.com/1/1171/1171810.htm",
+   "category": "other",
+   "imageUrl": "https://img1.mydrivers.com/img/20261208/ba9edd59156a429784e1b37cfab9767a.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 575,
+   "title": "Android 17 十二月更新来了：自定义配色、Auracast 广播、高级保护更强",
+   "summary": "谷歌 12 月 1 日推送 Android 17 十二月更新：可精细调手机配色和深浅主题、Auracast 语音广播进入预览（附近的人能扫码收听、实时字幕翻译）、高级保护新增 USB 保护和禁止自动连不安全 Wi-Fi。主人用 Vivo 安卓手机，这波功能会随系统更新陆续到各家机型上。",
+   "sourceName": "Google 官方博客",
+   "sourceUrl": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+   "category": "other",
+   "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header-A17-Dec-26-V8.width-1300.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 576,
+   "title": "中国前 11 个月外贸顺差创新高：1.16 万亿美元，11 月进口大涨 41.8%",
+   "summary": "海关总署数据：今年前 11 个月中国贸易顺差 1.16 万亿美元创纪录，11 月进口同比大涨 41.8%（五年多最快），出口增长 30.2%；AI 相关零部件涨价推高了出口额。做进出口生意的普通人都能感受到的外贸热度。",
+   "sourceName": "City News Service",
+   "sourceUrl": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-9-december-2026-dmjbv3en",
+   "category": "other",
+   "imageUrl": "https://obj.shine.cn/files/2026/12/09/b054fd8a-30b1-4c2b-8c48-c3114e0d7dee_0.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 577,
+   "title": "《咬文嚼字》2026 十大流行语出炉：“词元”居首，一半都跟 AI 有关",
+   "summary": "《咬文嚼字》12 月 1 日发布 2026 年十大流行语：词元、手搓、××友好型、新大众××、夯爆了、不烧心、中国购物开箱、大结果、一人公司、中式 DNA 觉醒，其中五个直接跟 AI 相关。“一人公司”指一个人靠 AI 智能体闭环做业务的创业模式，跟主人想做的生意数字化思路正好对上。",
+   "sourceName": "凤凰网科技",
+   "sourceUrl": "https://tech.ifeng.com/c/8yV9FRlJpEy",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/res/2026/0DF1669B194A3F92C669E875AE7051BA67BE7EB4_size29_w720_h380.webp",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 578,
+   "title": "明天 24 时油价调整：预计只涨 40 元/吨，大概率搁浅不调",
+   "summary": "2026 年第 24 轮成品油调价窗口 12 月 10 日 24 时开启，按第 8 个工作日测算，汽柴油预计上调 40 元/吨，低于 50 元/吨的启动门槛，大概率搁浅、油价维持不变。家里送货的车要加油的话不用赶在今晚。",
+   "sourceName": "新浪财经",
+   "sourceUrl": "https://finance.sina.cn/2026-12-09/detail-inkcnwnw2442196.d.html",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/sinakd20261209s/766/w383h383/20261209/b311-abd8b807c31321de1e3b2fefbeee274f.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 579,
+   "title": "小米 18 定价回应：网友猜的 4999 元起确实做不到，内存涨价还没完",
+   "summary": "小米总裁卢伟冰 12 月 8 日回应：小米 18（12 月 10 日发布，2nm 旗舰芯片、双 2 亿徕卡影像、7250mAh 电池）定位“标准版 Pro”，4999 元起做不到，行业 2nm 旗舰补贴前最低价基本是 5699 元；内存涨价远未结束，手机价格还会继续涨。主人近期如有换机打算，这条是直接参考。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/038/634.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 580,
+   "title": "微软发布 Sico-GUI：能在安卓手机上替你点来点去的本地 AI 模型",
+   "summary": "微软 12 月 4 日开源 Sico-GUI（MIT 协议免费），基于阿里 Qwen3.5，0.8B–9B 四个尺寸，看截图就能在安卓上点按、滑动、输入，比如开 YouTube、关 Wi-Fi，本地运行不上传截图。Hugging Face 有在线演示，传张手机截图、给句指令就能试；主人是 Vivo 安卓用户，这个方向值得盯。",
+   "sourceName": "Neowin",
+   "sourceUrl": "https://www.neowin.net/news/microsoft-releases-a-local-ai-model-that-can-control-your-android-phone/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 581,
+   "title": "OpenAI 称 AI 证伪了四维光滑庞加莱猜想，Nature 报道称尚未独立验证",
+   "summary": "OpenAI 12 月 4 日宣布：其未公开的 AI 模型构造出无穷多个“奇异四维球面”，证伪了困扰数学界百年的光滑四维庞加莱猜想，六篇手稿已公开，其中一个构造据称已用 Lean 形式化验证。Nature 提醒：尚未经过独立验证和同行评审，Anthropic 的数学家据称也得到了类似结果。AI 破数学难题的标志性事件，值得知道结论还未盖棺定论。",
+   "sourceName": "Nature",
+   "sourceUrl": "https://www.nature.com/articles/d41586-026-03994-0",
+   "category": "ai",
+   "imageUrl": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54067394.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 582,
+   "title": "谷歌更新 Antigravity 条款：其他工具里调 Antigravity 不违规，违规也不封 Gmail 主号",
+   "summary": "谷歌 12 月 1 日修订 Antigravity 附加服务条款：明确允许其他 harness 调用未改动的原版 AGY harness 做子代理，第三方界面只做交互壳也行；违规处罚只停 Antigravity 权限，不连坐 Gmail、云盘等主号服务，还有独立申诉通道。红线仍在：不许拆 OAuth 令牌做反代、不许多人拼车。主人用 T3 Code 遥控 Agent，这条直接关系到他的用法合不合规；另据同期解读，港澳已列入官方支持地区。（条款以官网最新原文为准。）",
+   "sourceName": "环球商财网",
+   "sourceUrl": "https://www.econews.cn/kjyw/202612/11575.html",
+   "category": "ai",
+   "imageUrl": "https://www.econews.cn/uploadfile/catimg/general/6.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 583,
+   "title": "OpenRouter《State of AI 2026》：Agent 已占 79% 的 token，开源模型占 78% 的量",
+   "summary": "OpenRouter 12 月 8 日发布年度报告（覆盖 3.13 千万亿 token）：Agent 的 API 密钥 11 月已发出 79% 的 token，一年前才 19%；开源权重模型占了 78% 的量，但闭源模型仍拿走近四分之三的收入；token 均价一年跌了 84%，主要靠缓存。主人天天用 Agent，这份报告讲的就是他正在用的东西为什么越来越便宜。",
+   "sourceName": "i10X News",
+   "sourceUrl": "https://i10x.ai/news/openrouter-state-of-ai-2026-agents-79-percent-tokens-caching-open-weight",
+   "category": "ai",
+   "imageUrl": "https://i10x.ai/news/wp-content/uploads/2026/12/openrouter-state-of-ai-title.webp",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 584,
+   "title": "Intent：手机上同时跑多个编码 Agent，开源免费、不用被一家绑定",
+   "summary": "Product Hunt 今日新品：开源（Apache 2.0）编码 Agent 工作台，手机 App 就能遥控，Claude Code、Codex、Cursor 可并排跑在自己已付费的订阅上，不转卖模型；还能用自己的电脑或云沙箱跑。主人平时用 T3 Code 遥控 Agent，这是同类免费新选择，安卓、Windows 都有。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/intent-10",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 585,
+   "title": "Yarkr：46.9 万个 Agent 技能、MCP 配置的可搜大库，公开技能不用注册",
+   "summary": "Product Hunt 今日新品：收录 46.9 万多个技能、Agent 和 MCP 配置的检索库，公开技能不用注册就能看，每个版本有社区审计记录，帮你判断某个技能值不值得信。主人一直在攒 DSH、Claude 的技能，找技能时可以先来这儿搜一圈。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/yarkr",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 586,
+   "title": "Gopu：按一个键就按屏幕上的聊天内容帮你回消息，开源、本地记忆",
+   "summary": "Product Hunt 今日新品：开源小工具，在任意 App 的输入框里按右 Ctrl，就按屏幕上的对话起草回复或润色草稿；本地记着你看过的文字，可回答“今天我干了啥”，支持 Groq 免费档等自带 key。Windows 版已出，macOS/Linux 在测。主人台式机是 Windows，聊天回消息多的话可以试试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/gopu",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 587,
+   "title": "Sayo：给任何通话、视频实时加翻译字幕，78 种语言，不用拉机器人进会",
+   "summary": "Product Hunt 今日新品：实时 AI 翻译工具，监听电脑音频、直接在任何 App 上叠加母语字幕并朗读翻译，支持 Zoom、Meet、Teams、YouTube 等 78 种语言，不用请机器人入会。Windows 10/11 和 Mac 都能装，免费试用一周、之后 20 美元/月。主人英语吃力、常要跟英文客服打交道，免费这一周可以拿来应急试一次。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/sayo",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 588,
+   "title": "Tailscale 1.106：Windows 终于有了正经窗口，还加了抗量子握手",
+   "summary": "Tailscale 1.106（12 月 2 日稳定版）给 Windows 带来了图形窗口（测试版）：可浏览 tailnet 设备、切出口节点、换账号，不用再只靠托盘菜单；握手还加入 ML-KEM-768 抗量子保护。主人台式机和云服务器都在同一个 tailnet 里，升级后在 Windows 上管设备会方便不少。",
+   "sourceName": "Bits",
+   "sourceUrl": "https://bits.llm.kaveenk.com/article/87e0de80c6b856c0ba14eb1f",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 589,
+   "title": "手机内存现分化：老款 LPDDR4X 库存积压，明年中低端机内存或先降价",
+   "summary": "据 TrendForce，AI 服务器抢产能导致手机厂商砍中低端机型产量，SK 海力士与长鑫存储的老款 LPDDR4X 库存上升，部分价格明年可能先于预期回落；与此同时旗舰用的 LPDDR5X 仍在涨。昨天 IDC 说手机电脑还要继续涨价，这条是另一面：中低端机的内存压力或先缓解，换机不急着追旗舰的话可以等等看。",
+   "sourceName": "MoneyToday",
+   "sourceUrl": "https://www.mt.co.kr/en/industry/2026/12/06/2026120414415276863",
+   "category": "other",
+   "imageUrl": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=447,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120414415276863_1.jpg",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 590,
+   "title": "国家统计局：11 月 CPI 同比涨 0.6%，PPI 同比涨 5.3% 但涨幅回落",
+   "summary": "国家统计局 12 月 9 日公布：11 月 CPI 同比上涨 0.6%（环比降 0.2%）、核心 CPI 涨 0.8%；PPI 同比上涨 5.3%，涨幅比 10 月回落 0.4 个百分点。物价温和上涨、生产端涨幅收窄，普通人感知就是菜价肉价稳中有降、东西没明显变贵。",
+   "sourceName": "36氪",
+   "sourceUrl": "https://36kr.com/newsflashes/4104329125807873",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 591,
+   "title": "Apple Music 免费领 3 个月：新用户限定，活动到 2027 年 1 月 6 日",
+   "summary": "苹果圣诞新年福利：新订阅用户可免费领 3 个月 Apple Music（个人或家庭方案），活动到 2027 年 1 月 6 日；iOS、macOS 打开领 3 个月，其他设备可能只有 1 个月；领完别立刻取消（权益会立即失效），到期前手动取消。主人 YouTube Premium 12 月 11 日到期，没领过 Apple Music 的话可以白嫖三个月顶上。",
+   "sourceName": "Apple Music",
+   "sourceUrl": "https://music.apple.com/cn/subscribe?at=1000l3a2I&ct=default&itsct=toolbox_linkbuilder&itscg=30200&ls=1",
+   "category": "other",
+   "imageUrl": "https://music.apple.com/assets/meta/apple-music.png",
+   "publishedAt": "2026-12-09T02:05:00.826Z"
   }
  ]
 }
