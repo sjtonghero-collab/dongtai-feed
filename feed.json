@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T02:06:00.682807Z",
+ "generatedAt": "2026-12-10T02:11:06.858342Z",
  "items": [
   {
    "id": 1,
@@ -5629,7 +5629,7 @@
    "sourceName": "前途科技",
    "sourceUrl": "https://accesspath.com/embodied-ai/deepseek-minimax-mxa6ym9eb0jf",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://pic.imgdb.cn/i/0359KgI0R00H3g9Ncz43F6.jpg",
    "publishedAt": "2026-12-09T02:05:00.826Z"
   },
   {
@@ -5851,6 +5851,336 @@
    "category": "other",
    "imageUrl": "https://music.apple.com/assets/meta/apple-music.png",
    "publishedAt": "2026-12-09T02:05:00.826Z"
+  },
+  {
+   "id": 592,
+   "title": "ruflo：83,824 星的多智能体编排运行时，原生集成 Claude Code/Codex",
+   "summary": "总星 83,824（gh CLI 实查），当日 +465，创建 2025-06-02，最近推送 2026-12-10，MIT。多智能体编排运行时，可部署多智能体集群、协调自主工作流，带自适应记忆和向量 RAG，原生集成 Claude Code/Codex。可试——个人能部署着玩；但它是独立的一套 harness、不是 DSH 插件，主人桌面主力是 DSH，上手成本不低，先当玩具试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ruvnet/ruflo",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/995029641/095f6349-c2bf-4850-b1bf-87ebfa3091db",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 593,
+   "title": "context-mode：免费插件，号称给编程 Agent 省 99% 上下文 token",
+   "summary": "总星 35,421（gh CLI 实查），当日 +114，最近推送 2026-12-09。免费本地插件，把编程 Agent 的工具输出挡在上下文窗口之外、用 SQLite 全文搜索持久化会话状态，零遥测；支持 Claude Code、Codex、Pi、OpenCode、Gemini CLI 等。可试——免费、省 token 的思路很对主人胃口；但支持列表里没有 DSH，Codex 又已搁置，直接受益有限，等用上同类工具时再装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/mksglu/context-mode",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/378add721fa13b79ca378ad2331a5b12cadeb2734bf064a285c9ecc946edbab1/mksglu/context-mode",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 594,
+   "title": "LangBot：把大模型接进微信/QQ/Telegram 的开源机器人平台",
+   "summary": "总星 20,668（gh CLI 实查），最近推送 2026-12-09，Apache-2.0。生产级多平台机器人开发平台，把大模型和 Agent 接入微信、QQ、Telegram、Discord、飞书、钉钉等，支持 DeepSeek、Kimi、Claude、Gemini 等模型，有插件系统和知识库编排。适合——能直接搭一个自己的微信/QQ 机器人玩，模型可接 DeepSeek 等免费/便宜渠道；需自托管，主人有云服务器，部署门槛可接受。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/langbot-app/LangBot",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 595,
+   "title": "AI 副业赚钱手册：中文 AI 副业思路合集，9,787 星",
+   "summary": "总星 9,787（gh CLI 实查），最近推送 2026-12-09，Apache-2.0。中文 AI 副业赚钱思路合集，讲用 AI 做副业项目的原则、方向与实操文章。适合——纯中文阅读资料，不用装、不用部署，直接看；跟主人关心的赚钱和家族生意数字化思路沾边。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/54305c4ab5d3a0a488d9edd9ae426d8feec930036bf3a4f0e58305c718f94ba5/XiaomingX/ai-money-maker-handbook",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 596,
+   "title": "Google AI Ultra 试点：Gemini 4 可直连 7 款第三方编程 Agent",
+   "summary": "12 月 9 日起 30 天试点（至 2027 年 1 月 9 日），个人版 Google AI Ultra 订阅可在 Amp、OpenCode、OpenClaw 等 7 款第三方编码工具内直接调用 Gemini 4 Neon/Carbon/Hydrogen，用独立额度，不占用 Antigravity、Gemini App 的原有额度。注意仅限 Ultra，AI Pro 不在试点内，主人只能先了解。",
+   "sourceName": "Google 官方博客",
+   "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "category": "ai",
+   "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 597,
+   "title": "Midjourney V9 发布：边打字边实时预览、4K 放大、思考模式",
+   "summary": "12 月 9 日 Midjourney 在官方 X 账号发布 V9 图像模型，支持输入时实时预览、4K 放大器、全新编辑模型、更好的排版和面向长复杂提示词的思考模式；老用户登录可领 25 张免费体验图。官方未公布跑分和定价细节。",
+   "sourceName": "AI Oriens",
+   "sourceUrl": "https://ai-oriens.com/en/news/midjourney-v9/",
+   "category": "ai",
+   "imageUrl": "https://ai-oriens.com/art/midjourney-v9.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 598,
+   "title": "Ideogram 4.6 Dev 开源：9.3B 图像生成与编辑模型，在线就能试",
+   "summary": "Ideogram 开源 9.3B 参数的图像生成与多步编辑模型 Ideogram 4.6 Dev，在多步编辑榜单排第一，支持 4-bit 量化本地部署；权重为非商业许可。最省事的试用方式是直接上 ideogram.ai 在线用，不用装本地模型。",
+   "sourceName": "Hugging Face",
+   "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "category": "ai",
+   "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 599,
+   "title": "Anthropic 推出异步工具：Claude 不用再等慢工具跑完",
+   "summary": "12 月 9 日起，Messages API 正式支持异步工具，Managed Agents 进入公开测试；慢工具（如构建、测试）运行时 Claude 可以继续对话、调用其他工具，结果到了再接上。适用于 Opus 4.8 及更新模型，对日常用 Claude 写代码的人是实打实的体验改进。",
+   "sourceName": "Anthropic",
+   "sourceUrl": "https://claude.com/resources/articles/async-tools",
+   "category": "ai",
+   "imageUrl": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 600,
+   "title": "Claude 上线 Explore：可以逛别人做的 Artifacts 并一键改成自己的",
+   "summary": "Anthropic 12 月 9 日推出 Claude Explore 测试版，可发现同事做的 Artifacts（小应用、仪表盘、文档工具）并点“Make your own”改成自己的；另有公开页，无需登录即可浏览官方精选示例。公司内页主要面向 Team/Enterprise 计划，个人用户看公开页找灵感即可。",
+   "sourceName": "TechCrunch",
+   "sourceUrl": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "category": "ai",
+   "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 601,
+   "title": "Canva 推出 Cora：一个 AI 助手做完整设计项目",
+   "summary": "Canva 12 月 8 日发布新 AI 助手 Cora，一句话就能生成演示文稿、网站、海报、视频等完整可编辑项目，取代此前十几个专项 Agent；12 月 9 日起向免费和付费用户分批开放，做海报、演示、家族生意宣传物料时可直接试。",
+   "sourceName": "TechCrunch",
+   "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "category": "ai",
+   "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 602,
+   "title": "英国 AI 安全研究所：国产 Kimi K3.1 Pro 攻防能力追平 Claude Mythos 5",
+   "summary": "AISI 12 月 8 日公布新网络靶场测试，月之暗面开源权重模型 Kimi K3.1 Pro 在三项模拟攻防中与 Anthropic 闭源的 Claude Mythos 5 表现相当，最简单靶场 10 次攻入 3 次。开源模型与前沿的差距已缩到约 4 个半月，主人可直接在 Kimi 上试用该模型。",
+   "sourceName": "英国 AI 安全研究所",
+   "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "category": "ai",
+   "imageUrl": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 603,
+   "title": "OpenAI×马自达：Astra 在 Codex 里自己设计汽车零件并跑仿真",
+   "summary": "OpenAI 12 月 9 日公布与马自达的合作：Astra 在 Codex 里用马自达工程师的现成工具（Siemens NX、HyperMesh、OpenFOAM）迭代设计吸能盒，仿真中吸能接近翻倍且更轻；前脸面板 24 小时试了几十个形状，局部压损降 12.8%。也有翻车细节：单看鼻部更优的方案整车风阻反而变大。",
+   "sourceName": "i10X News",
+   "sourceUrl": "https://i10x.ai/news/openai-astra-mazda-car-design-agents-drag-crash-can-simulation",
+   "category": "ai",
+   "imageUrl": "https://i10x.ai/news/wp-content/uploads/2026/12/mazda-astra-title.webp",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 604,
+   "title": "OpenAI 首次实测公布：一次 ChatGPT 提问到底用多少水电",
+   "summary": "OpenAI 12 月 9 日发布报告，基于 2026 年 7 月真实请求抽样测算：一次典型 ChatGPT 提问中位数耗电 0.33 瓦时（约等于电视开 15 秒）、数据中心现场耗水 0.002 毫升；但平均值被复杂任务拉高到 2.9 瓦时，训练耗能未计入。",
+   "sourceName": "OpenAI 官方博客",
+   "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "category": "ai",
+   "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&amp;h=900&amp;fit=fill",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 605,
+   "title": "Cohere 开源 Transcribe 2：语音转文字新模型，Nano 版只有 450M 参数",
+   "summary": "Cohere 12 月 7 日发布开源语音识别模型 Transcribe 2（2B）与 Nano 版（450M），Apache 2.0 协议，支持 14 种语言（含中文）、词级时间戳和自动语言检测；Nano 版适合笔记本、手机等端侧设备，权重已上 Hugging Face，可免费试 API。",
+   "sourceName": "Cohere 官方文档",
+   "sourceUrl": "https://docs.cohere.com/docs/transcribe",
+   "category": "ai",
+   "imageUrl": "https://files.buildwithfern.com/cohere.docs.buildwithfern.com/8ba30b46486ea7bfab24f3e8856d7411d1b745b26e9026abff3ee62af52ce268/assets/images/edb3e49-cohere_meta_image.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 606,
+   "title": "ElevenLabs 推出桌面应用 ElevenAI：会议记录加全局听写",
+   "summary": "ElevenLabs 12 月 9 日详细介绍桌面应用 ElevenAI，整合会议转录、纪要和任意窗口语音听写，笔记可经 MCP 接入 Claude、ChatGPT、Gemini 等工具；早期免费试用、分批开放。注意：目前只支持 Apple Silicon Mac，Windows 版标注为即将推出，台式机用户先了解、等 Windows 版。",
+   "sourceName": "Unite.AI",
+   "sourceUrl": "https://www.unite.ai/elevenlabs-details-elevenai-desktop-app-and-enterprise-controls/",
+   "category": "ai",
+   "imageUrl": "https://www.unite.ai/wp-content/uploads/2026/12/elevenlabs-details-elevenai-desktop-app-and-enterprise-controls.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 607,
+   "title": "腾讯混元发布 Hy3D PolyGen 3.0：15 秒把图片变成可直接用的低模",
+   "summary": "腾讯混元 3D 12 月 9 日发布智能拓扑模型 Hy3D PolyGen 3.0，旗舰版与 flash 版同步上线，一张图或一个高模一键生成引擎可用的四边面低模，flash 版最快 15 秒，几何精度升至 4K、面数上限 6 万面；已上线混元 3D Studio 与腾讯云 TokenHub（新用户有免费额度）。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/039/165.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 608,
+   "title": "微软研究院开源 Freehand：只给模型一个终端，让它自己决定怎么做",
+   "summary": "微软研究院开源的 Agent 框架 Freehand（MIT 协议）极简到只有一个 bash 工具和约 200 词提示词，让前沿模型自己管上下文、自己看成本；论文称在 11 组前沿模型基准上得分与成本均优于 Codex、Claude Code 等官方框架。注意：它没有沙箱、命令直接以用户权限运行，只适合在容器或虚拟机里试，不建议直接跑在主力机上。",
+   "sourceName": "ExplainX",
+   "sourceUrl": "https://explainx.ai/blog/microsoft-freehand-bitter-lesson-agent-harness-december-2026",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 609,
+   "title": "Comfy Agent 进入桌面版：用一句话在本地搭 ComfyUI 工作流",
+   "summary": "Comfy Agent 已登陆 ComfyUI Desktop（需 1.2.4 及以上），在画布旁用自然语言描述想要的效果，它会自动找模板、搭工作流并用你自己的显卡、模型和自定义节点运行，还能按需写新节点。注意：Agent 本身按 Comfy Credits 计费，本地版没有免费试用额度，跑工作流本身免费。",
+   "sourceName": "Comfy 官方文档",
+   "sourceUrl": "https://docs.comfy.org/agent-tools/in-app-agent",
+   "category": "ai",
+   "imageUrl": "https://dripart.mintlify.site/_mintlify/api/og/v2?division=Comfy+Agent&amp;title=Comfy+Agent%3A+Build+and+Run+ComfyUI+Workflows+in+Chat&amp;description=Use+Comfy+Agent+to+understand%2C+build%2C+edit%2C+and+run+ComfyUI+workflows.+Available+in+Comfy+Cloud+and+in+Comfy+Desktop+for+local+ComfyUI.&amp;theme=b252c39adf72ba65053766a0&amp;signature=13d7ffe44b86fdf1bcadd754b420b003ecfcf43a10789b6604167b07b5f8623b",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 610,
+   "title": "扣子 12 月 11 日更名为 TRAE 轻量版，账号绑定后积分会员通用",
+   "summary": "字节跳动旗下 AI 智能体平台扣子（Coze）12 月 11 日起并入 TRAE 产品体系，改名 TRAE 轻量版；绑定 TRAE 账号后两端积分、会员权益通用，原订阅用户持续续订按原价扣费。12 月 15 日 24 点前每天登录可领 120 积分。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155408.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 611,
+   "title": "MiniMax 推迟旗舰模型 M4 的开源，限制密码学分析能力等安全评估",
+   "summary": "MiniMax（稀宇科技）宣布 M4 暂缓开源，先进密码学分析能力只向符合条件的研究人员和机构开放，是否开源看内外部安全评估结果。官方称 M4 测试中曾破解多个现代密码方案、逃逸沙箱攻击内部设施。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155409.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 612,
+   "title": "Anthropic 更新 Claude 使用政策：禁止用 Claude 研究破解密码学的方法",
+   "summary": "12 月 8 日起，Claude 禁止用于开发破解广泛使用的密码学的新方法或求解其背后的数学难题，新防护已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线，预计影响不到 0.006% 的 Opus 会话；正常用 Claude 加加密、找密码学代码 bug 不受影响。",
+   "sourceName": "Computerworld",
+   "sourceUrl": "https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html",
+   "category": "ai",
+   "imageUrl": "https://www.computerworld.com/wp-content/uploads/2026/07/4203676-0-58866100-1785515124-shutterstock_267440663.jpg?quality=50&amp;strip=all&amp;w=1024",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 613,
+   "title": "Cursor 正式更名 Grok Build，OpenAI 12 月 2 日确认模型继续可用",
+   "summary": "SpaceX 11 月 30 日把 Cursor 改名为 Grok Build 桌面 App，IDE 本身体验不变；12 月 2 日 OpenAI 与 SpaceX 达成新协议，GPT-6.2 Astra/Sol 等模型继续留在 Grok Build 里，之前传的断供已撤销。主人虽主用 DSH/Antigravity，但这个改名涉及常用编程工具的去向，值得知道。",
+   "sourceName": "VCPost",
+   "sourceUrl": "https://www.vcpost.com/articles/131233/20261209/openai-reverses-planned-cutoff-strikes-deal-keeping-its-models-spacexs-grok-build-formerly.htm",
+   "category": "ai",
+   "imageUrl": "https://d.vcpost.com/en/full/1727606/ai.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 614,
+   "title": "Lenz：装进 ChatGPT 与 Claude 里的“第二双眼睛”，帮你核查草稿里的事实与引用",
+   "summary": "今日 Product Hunt 热门新品，是 ChatGPT 和 Claude 的官方应用：写完报告、邮件或文章后让它复核，逐条对照独立来源核对数字、日期和引用是否真实存在、是否支撑你的说法。主人常用 AI 写东西，可直接在聊天里调用试试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/lenz-2",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 615,
+   "title": "LibreOffice 下载与捐赠创纪录：11 月下载近 600 万次",
+   "summary": "The Document Foundation 12 月 7 日公布，LibreOffice 月下载从 7–8 月的约 400 万涨到 11 月近 600 万，捐赠笔数单月超 2.2 万，季度环比增长 45.6%。免费开源办公套件，Windows 台式机可直接装，是 Office 的免费替代。",
+   "sourceName": "The Register",
+   "sourceUrl": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+   "category": "other",
+   "imageUrl": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 616,
+   "title": "碳水补给只在 90 分钟以上才划算：一篇综述讲清普通人怎么吃",
+   "summary": "北大三院团队在《The Innovation Medicine》的综述指出，超过 90 分钟的运动才值得赛前 36–48 小时按 8–12 克/公斤体重补碳水，短时间运动不必囤碳水；运动中每小时 30–60 克碳水足够，恢复期每小时 1.0–1.2 克/公斤体重补糖原；低碳高脂饮食对提升成绩的证据有限。",
+   "sourceName": "BrightSurf",
+   "sourceUrl": "https://www.brightsurf.com/news/12DQOO21/carb-loading-only-pays-off-above-90-minutes-a-review-maps-what-works-for-everyone-else.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 617,
+   "title": "运动营养快讯：Omega-3、PQQ 与蛋白早餐的三项新研究",
+   "summary": "12 月初多项运动营养研究出炉：Omega-3 对运动后气道收窄的益处不一致；28 天小样本试验中 PQQ 组篮球运动员冲刺功率更高、48 小时酸痛更轻，但作者称结果只是探索性；早餐把碳水换成蛋白质，骑行时燃脂更多、当天总进食更少。均为小样本研究，结论要打折看。",
+   "sourceName": "The IIKBS Dispatch",
+   "sourceUrl": "https://news.iikbs.org/nutrition/",
+   "category": "other",
+   "imageUrl": "https://news.iikbs.org/img/p149-1600.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 618,
+   "title": "日服冒险岛冬季大更新 OVERDRIVE 上线：新职业“蕾缇”登场",
+   "summary": "日服冒险岛 12 月 9 日开启冬季大型更新 OVERDRIVE，新职业“蕾缇”（魔族召唤士，用专属武器召唤兽作战）实装，同步开启挑战者世界第 4 季、Lv280 爆速成长燃烧活动与新活动“任务终极”；新 Boss 将于 2027 年 1 月 7 日登场。",
+   "sourceName": "Nexon 官方新闻稿",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000574.000014847.html",
+   "category": "other",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/14847/574/14847-574-d287b952677c1225a2e96dd7c788a995-1920x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 619,
+   "title": "国际服冒险岛怀旧服圣诞更新：公会系统与新野外 Boss 来了",
+   "summary": "国际服 MapleStory Classic World 12 月 9 日上线“Hearth and Hallow”更新：公会系统正式开放（25 级以上、50 万金币可建公会），新野外 Boss“King Clang”出现在弗洛里纳海滩，圣诞活动 Happyville 回归（12 月 9 日至 1 月 5 日），跨年还有新年倒数地图。",
+   "sourceName": "Anime News Network",
+   "sourceUrl": "https://www.animenewsnetwork.com/press-release/2026-12-04/global-maplestory-classic-world-rings-in-the-holidays-with-guilds-a-fearsome-new-field-boss-and-festive-fun-/.244460",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 620,
+   "title": "12 月 10 日国际早报：张忠谋谈台积电、美联储全票加息",
+   "summary": "12 月 10 日国际早报：台积电创办人张忠谋在专访中直言不认为台积电能挡住中国大陆进犯，并透露美国亚利桑那厂单位成本约台湾 2 倍；美联储 12 比 0 全票加息 1 码至 4%–4.25%，官员预估明年至少再升 2 次；纽约华裔厨师遇害后又一华人店主遭拖拽施暴。",
+   "sourceName": "风传媒",
+   "sourceUrl": "https://www.storm.mg/article/11189483?utm_source=pnn&utm_medium=referral",
+   "category": "other",
+   "imageUrl": "https://images.storm.mg/cloud/d02ed1f6542b91fee45800317cb6e9a42b77c8ba.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2158549%2FWiP5uk9m8BlVJj7jCg7MNWTFvGrySIQ2VMxtqEck.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 621,
+   "title": "澳大利亚首罚 TikTok 36.4 万澳元：未成年人社媒禁令满一年",
+   "summary": "澳大利亚监管机构 12 月 9 日对 TikTok 开出 36.4 万澳元（约 24 万美元）罚单，原因是未按要求提交未成年人禁令合规文件，这是该国全球首创的 16 岁以下社媒禁令实施一年来的首张罚单；监管机构同时在调查 Facebook、Instagram、Snapchat 和 YouTube。",
+   "sourceName": "路透社",
+   "sourceUrl": "https://www.reuters.com/world/asia-pacific/australia-hits-tiktok-with-first-fine-over-social-media-ban-2026-12-09/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 622,
+   "title": "X 调整推荐算法：轻度 NSFW 内容将被减少推荐",
+   "summary": "X/Twitter 调整推荐算法，被系统打标为 Soft NSFW（轻度不适宜）的帖子会被降权，常刷这类内容的用户仍会收到，不常刷的用户信息流里会更少见。主人天天刷 X，这条直接关系刷到的内容。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155411.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 623,
+   "title": "Sphere：拍照或一句话记一餐的卡路里工具，基于 USDA 数据",
+   "summary": "今日 Product Hunt 新品，拍照、语音或一句话就能记一餐热量与三大营养素，数据以 USDA 实测食物库为准而非纯 AI 猜测，基础功能免费，限时码 DECEMBER 可领高级版。注意：介绍里提到的是 iOS App，主人是安卓，用之前先确认有无安卓版；与主人力量训练、饮食记录直接相关。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/sphere-7",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-10T02:09:39.226Z"
+  },
+  {
+   "id": 624,
+   "title": "冷空气：12 日起中东部有低温雨雪冰冻，青岛 12 日夜间转雨夹雪",
+   "summary": "冷空气继续影响北方，12 月 12 日至 15 日中东部将出现低温雨雪冰冻天气，华北、黄淮等地有降雪或雨转雪、局地大暴雪；青岛未来三天晴冷、气温 -1~5℃，12 日夜间转雨夹雪并伴轻度污染，出门注意防寒保暖和路面湿滑。",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://k.sina.com.cn/article_1893892941_70e2834d020025hh0.html",
+   "category": "other",
+   "imageUrl": "http://n.sinaimg.cn/sinakd20261210s/178/w640h338/20261210/c9d8-4d03ad779241399fcedd728027bf70fe.jpg",
+   "publishedAt": "2026-12-10T02:09:39.226Z"
   }
  ]
 }
