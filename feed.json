@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T02:02:53.790925Z",
+ "generatedAt": "2026-12-12T02:02:48.290686Z",
  "items": [
   {
    "id": 1,
@@ -6185,7 +6185,7 @@
   {
    "id": 625,
    "title": "GenOffice：免费开源 AI 办公套件，Windows 能装，还带 Agent 技能",
-   "summary": "总星 14,191 / 增长未核实 / 最近推送 2026-12-10 / Apache-2.0。文档、表格、幻灯片、PDF、Markdown 编辑器打包，内置 AI Agent；另有 CLI 和 agent skill，能让编程 Agent 在本地直接生成、修改真实的 .docx/.xlsx/.pptx 文件，自带 API key 使用。 判断：适合——Windows 台式机直接装，家族生意对账表、送货单这类文档活能让 Agent 代劳；用自己已有的免费/低价 key 即可，不用新开订阅。",
+   "summary": "总星 14,191 / 增长未核实 / 最近推送 2026-12-10 / Apache-2.0。文档、表格、幻灯片、PDF、Markdown 编辑器打包，内置 AI Agent；另有 CLI 和 agent skill，能让编程 Agent 在本地直接生成、修改真实的 .docx/.xlsx/.pptx 文件，自带 API key 使用。判断：适合——Windows 台式机直接装，家族生意对账表、送货单这类文档活能让 Agent 代劳；用自己已有的免费/低价 key 即可，不用新开订阅。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/genspark-ai/genoffice",
    "category": "github",
@@ -6195,7 +6195,7 @@
   {
    "id": 626,
    "title": "ARTEMIS：谷歌开源的安卓自动化，用一句话让 AI 操作手机",
-   "summary": "总星 18,906 / 增长未核实 / 最近推送 2026-10-01 / Apache-2.0。把自然语言指令变成可靠的 Android 自动化流程，能跑完整工作流、抓日志，并与 Antigravity、Codex、Claude Code 等编程助手集成。 判断：可试——主人有 Vivo 安卓 + Antigravity 账号，正对口；但仓库已两个多月没推送，先小范围试，别指望高频维护。",
+   "summary": "总星 18,906 / 增长未核实 / 最近推送 2026-10-01 / Apache-2.0。把自然语言指令变成可靠的 Android 自动化流程，能跑完整工作流、抓日志，并与 Antigravity、Codex、Claude Code 等编程助手集成。判断：可试——主人有 Vivo 安卓 + Antigravity 账号，正对口；但仓库已两个多月没推送，先小范围试，别指望高频维护。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/google/artemis",
    "category": "github",
@@ -6205,7 +6205,7 @@
   {
    "id": 627,
    "title": "Voicebox：开源 AI 语音工作室，克隆声音、听写、创作一站式",
-   "summary": "总星 62,534 / 增长未核实 / 最近推送 2026-12-11 / MIT。开源的 AI 语音工具，支持声音克隆、语音听写和语音内容创作，今天仍在活跃更新。 判断：可试——做视频/配音能用得上；这类工具通常要下本地模型占硬盘，台式机空间不大，装前先看模型体积，别下大模型。",
+   "summary": "总星 62,534 / 增长未核实 / 最近推送 2026-12-11 / MIT。开源的 AI 语音工具，支持声音克隆、语音听写和语音内容创作，今天仍在活跃更新。判断：可试——做视频/配音能用得上；这类工具通常要下本地模型占硬盘，台式机空间不大，装前先看模型体积，别下大模型。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/jamiepine/voicebox",
    "category": "github",
@@ -6215,7 +6215,7 @@
   {
    "id": 628,
    "title": "World Monitor：实时全球态势面板，地缘、冲突、市场一屏看全",
-   "summary": "总星 92,318 / 增长未核实 / 最近推送 2026-12-11 / AGPL-3.0。开源的实时全球情报仪表盘，汇总地缘政治、冲突、航运咽喉、市场和国家风险，提供网页、API 和 MCP server 多种入口。 判断：适合——主人关注影响普通人的国际动态，这个面板打开就能刷；MCP 入口还能接进自己的 Agent 工作流查数据。",
+   "summary": "总星 92,318 / 增长未核实 / 最近推送 2026-12-11 / AGPL-3.0。开源的实时全球情报仪表盘，汇总地缘政治、冲突、航运咽喉、市场和国家风险，提供网页、API 和 MCP server 多种入口。判断：适合——主人关注影响普通人的国际动态，这个面板打开就能刷；MCP 入口还能接进自己的 Agent 工作流查数据。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/koala73/worldmonitor",
    "category": "github",
@@ -6225,7 +6225,7 @@
   {
    "id": 629,
    "title": "MiniMax Code：MiniMax 开源的编程 Agent，主打低成本",
-   "summary": "总星 3,019 / 增长未核实 / 最近推送 2026-12-10 / MIT。MiniMax 官方的编程 Agent 项目，定位是在成本和注意力约束下交付智能，仓库持续更新中。 判断：可试——国产模型路线、付费门槛通常比海外低，适合当 DSH 之外的备胎试一轮；先确认它接的模型和计费方式再投入。",
+   "summary": "总星 3,019 / 增长未核实 / 最近推送 2026-12-10 / MIT。MiniMax 官方的编程 Agent 项目，定位是在成本和注意力约束下交付智能，仓库持续更新中。判断：可试——国产模型路线、付费门槛通常比海外低，适合当 DSH 之外的备胎试一轮；先确认它接的模型和计费方式再投入。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/MiniMax-AI/minimax-code",
    "category": "github",
@@ -6235,7 +6235,7 @@
   {
    "id": 630,
    "title": "locally-uncensored：Windows 一键装的本地 AI 工作室，无需 Docker",
-   "summary": "总星 7,435 / 增长未核实 / 最近推送 2026-12-10 / AGPL-3.0。把隐私聊天、图片/视频生成、编程 Agent 和语音工具打包进一个免费开源桌面应用，Windows 和 Linux 都能装，不用 Docker、不用终端、不上云。 判断：可试——胜在安装简单、Windows 直接跑；但本地模型吃硬盘和显卡，只建议装小模型尝鲜，主力仍走云端，别往台式机堆大模型。",
+   "summary": "总星 7,435 / 增长未核实 / 最近推送 2026-12-10 / AGPL-3.0。把隐私聊天、图片/视频生成、编程 Agent 和语音工具打包进一个免费开源桌面应用，Windows 和 Linux 都能装，不用 Docker、不用终端、不上云。判断：可试——胜在安装简单、Windows 直接跑；但本地模型吃硬盘和显卡，只建议装小模型尝鲜，主力仍走云端，别往台式机堆大模型。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
    "category": "github",
@@ -6245,7 +6245,7 @@
   {
    "id": 631,
    "title": "obsidian-wiki：让 AI Agent 用 Obsidian 维护一个「第二大脑」",
-   "summary": "总星 3,922 / 增长未核实 / 最近推送 2026-12-08 / MIT。一套让 AI Agent 通过 Obsidian wiki 构建和维护数字大脑的框架，本质是给 Agent 用的记忆系统，笔记以本地 Markdown 形式沉淀。 判断：可试——和主人 OpenViking 记忆层是同类问题但路线不同（本地文件 vs 服务端），可借鉴它组织记忆的方法，不必整体迁移。",
+   "summary": "总星 3,922 / 增长未核实 / 最近推送 2026-12-08 / MIT。一套让 AI Agent 通过 Obsidian wiki 构建和维护数字大脑的框架，本质是给 Agent 用的记忆系统，笔记以本地 Markdown 形式沉淀。判断：可试——和主人 OpenViking 记忆层是同类问题但路线不同（本地文件 vs 服务端），可借鉴它组织记忆的方法，不必整体迁移。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/Ar9av/obsidian-wiki",
    "category": "github",
@@ -6255,7 +6255,7 @@
   {
    "id": 632,
    "title": "homedroid：把旧安卓手机变成家庭服务器，不用 root",
-   "summary": "总星 2,544 / 增长未核实 / 最近推送 2026-12-10 / GPL-3.0。旧安卓手机一键变家庭服务器：SSH、网页托管、Jellyfin 硬件转码、Immich 相册、qBittorrent 下载、Home Assistant 和网页仪表盘，全程无需 root。 判断：可试——主人手边有旧手机托管香港卡的场景，闲置安卓正好废物利用；先拿不用的旧机试，别动主力 Vivo。",
+   "summary": "总星 2,544 / 增长未核实 / 最近推送 2026-12-10 / GPL-3.0。旧安卓手机一键变家庭服务器：SSH、网页托管、Jellyfin 硬件转码、Immich 相册、qBittorrent 下载、Home Assistant 和网页仪表盘，全程无需 root。判断：可试——主人手边有旧手机托管香港卡的场景，闲置安卓正好废物利用；先拿不用的旧机试，别动主力 Vivo。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/sudiptacmd/homedroid",
    "category": "github",
@@ -6265,7 +6265,7 @@
   {
    "id": 633,
    "title": "TeleDrive：把 Telegram 私人频道变成个人云盘，安卓/Windows 都能用",
-   "summary": "总星 727 / 增长未核实 / 最近推送 2026-12-09 / Apache-2.0。用私人 Telegram 频道当个人云存储，支持 Android、Windows、Linux、macOS，自动备份、可选端到端加密，内置文件管理器和播放器。 判断：可试——免费大空间备份的野路子，适合存不敏感的大文件；依赖 Telegram 通道稳定性，重要文件别只存这一份。",
+   "summary": "总星 727 / 增长未核实 / 最近推送 2026-12-09 / Apache-2.0。用私人 Telegram 频道当个人云存储，支持 Android、Windows、Linux、macOS，自动备份、可选端到端加密，内置文件管理器和播放器。判断：可试——免费大空间备份的野路子，适合存不敏感的大文件；依赖 Telegram 通道稳定性，重要文件别只存这一份。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/Mahmud0808/TeleDrive",
    "category": "github",
@@ -6275,7 +6275,7 @@
   {
    "id": 634,
    "title": "gitdiagram：把任意 GitHub 仓库一键变成架构图",
-   "summary": "总星 19,742 / 增长未核实 / 最近推送 2026-12-10 / MIT。免费把 GitHub 代码库可视化成交互式架构图，还能生成一分钟讲解视频；用法是把仓库链接里的 github 换成 gitdiagram。 判断：适合——零安装、浏览器直接用，看新项目结构、给家族生意工具画流程图都顺手。",
+   "summary": "总星 19,742 / 增长未核实 / 最近推送 2026-12-10 / MIT。免费把 GitHub 代码库可视化成交互式架构图，还能生成一分钟讲解视频；用法是把仓库链接里的 github 换成 gitdiagram。判断：适合——零安装、浏览器直接用，看新项目结构、给家族生意工具画流程图都顺手。",
    "sourceName": "GitHub",
    "sourceUrl": "https://github.com/ahmedkhaleel2004/gitdiagram",
    "category": "github",
@@ -6475,7 +6475,7 @@
   {
    "id": 654,
    "title": "美联储年内第二次加息 25 基点，点阵图暗示明年再加两三次",
-   "summary": "美联储把联邦基金利率目标区间升到 4.00%–4.25%，全票通过。点阵图显示 18 名官员中 17 人预计明年还会加息，美元与全球利率预期继续偏紧。，美元计价订阅成本会被汇率推高。",
+   "summary": "美联储把联邦基金利率目标区间升到 4.00%–4.25%，全票通过。点阵图显示 18 名官员中 17 人预计明年还会加息，美元与全球利率预期继续偏紧，美元计价订阅成本会被汇率推高。",
    "sourceName": "Odaily（转华尔街见闻）",
    "sourceUrl": "https://www.odaily.news/zh-CN/post/5214358",
    "category": "other",
@@ -6651,6 +6651,476 @@
    "category": "ai",
    "imageUrl": "https://img.lancdn.co/landian/2026/12/155537.png",
    "publishedAt": "2026-12-11T02:02:05.802Z"
+  },
+  {
+   "id": 672,
+   "title": "LobsterAI：网易有道开源的桌面 AI Agent，底层就是 DSH",
+   "summary": "总星 6,559 / 增长未核实 / 最近推送 2026-12-11 / MIT。本地优先的桌面 AI Agent，由 DeepSeek Harness（DSH）驱动，支持原生 Office 编辑、浏览器与电脑操作、多 Agent、MCP、插件和定时任务，还能用微信、飞书、QQ、Telegram 等远程控制。 判断：适合——主人桌面主力正是 DSH，这是同源的成品化桌面端，值得装上对比插件与定时任务的做法；微信/QQ 远程控制也正对手机遥控台式机的需求。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/netease-youdao/LobsterAI",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1156137396/073411c0-fbc4-4dfd-b4e8-6934ffd28e90",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 673,
+   "title": "khazix-skills：卡兹克开源的中文 AI Skills 合集",
+   "summary": "总星 23,474 / github.day 当日 +178 / 最近推送 2026-12-09 / MIT。数字生命卡兹克的 Agent Skills 合集，含多模型协作、目标拆解、磁盘清理、AI 资讯、文档对齐、调研报告和公众号写作等 7 个技能，可加载到 Claude Code、Codex 等 40+ Agent。 判断：适合——中文技能、拿来就能装进 DSH/Codex 试，磁盘清理、AI 资讯、调研报告都贴主人的日常工作流；先挑单个技能试，别整包无脑装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/KKKKhazix/khazix-skills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e8124135f6bbc33d833d62e3a80dd9a3f9258b974d4da91afa3f3ae12f0990c3/KKKKhazix/khazix-skills",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 674,
+   "title": "oh-my-pi：把 IDE 焊进终端的编程 Agent",
+   "summary": "总星 41,009 / 增长未核实 / 最近推送 2026-12-12 / MIT。Stencil Labs 出品的编程 Agent，主打 IDE 能力与终端 Agent 一体化，今天仍在活跃推送。 判断：可试——Windows 台式机上当 DSH 之外的编程 Agent 备胎试一轮；先确认它接的模型与计费、是否要海外账号，再决定投入。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/can1357/oh-my-pi",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/8522410f7b565719c81e4c777ac6f82421d4bbbf61a2ee5ba9d71db0f9a11071/can1357/oh-my-pi",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 675,
+   "title": "gstack：给编程 Agent 加审查、QA 和危险命令拦截",
+   "summary": "总星 143,634 / 增长未核实 / 最近推送 2026-12-12 / MIT。面向 Claude Code 等编程 Agent 的可信交付工具：代码审查、QA、破坏性命令守卫，PR 自带验证证据。 判断：可试——主人让 Agent 改家族生意工具和动态 App 时，危险命令拦截和审查环节正好补安全短板；体量不小，先只启用守卫与审查部分。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/garrytan/gstack",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/30abaecda1c4fa1fd31f70c133dc860a36003c66de749bbe95f55e4d2be8c06f/garrytan/gstack",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 676,
+   "title": "OpenMAIC：清华开源的多 Agent 互动课堂，一键开课",
+   "summary": "总星 46,903 / 增长未核实 / 最近推送 2026-12-11 / MIT。开放的多 Agent 互动课堂系统，一键获得沉浸式多智能体学习体验，多个 AI 角色同堂授课讨论。 判断：可试——学新东西、给家人讲概念都能玩，浏览器/本地部署即可试；注意它需要接模型 API，先用免费或低价 key 小范围体验，别先充值。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/THU-MAIC/OpenMAIC",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/2caf00bad54fdbb713fd39d46281c1886e6343006434bb3c69888954a301437c/THU-MAIC/OpenMAIC",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 677,
+   "title": "video-use：用编程 Agent 剪视频，browser-use 团队出品",
+   "summary": "总星 32,243 / 增长未核实 / 最近推送 2026-10-08 / MIT。把视频剪辑交给编程 Agent 完成的工具，用自然语言驱动剪辑流程。 判断：可试——主人有视频/文案功底、家族生意也可能要拍产品视频，值得一试；但仓库已两个多月未推送，先小样片验证效果，别指望高频维护。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/browser-use/video-use",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/45af3a244d574734689501432bb62d1562ec0a37dd2491bac24867459479ac89/browser-use/video-use",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 678,
+   "title": "jasna：开源视频修复工具，老视频画质翻新",
+   "summary": "总星 6,340 / 增长未核实 / 最近推送 2026-12-05 / AGPL-3.0。开源的视频修复（restoration）工具，用于提升老旧/低清视频画质。 判断：可试——家里老视频、店里旧素材翻新能用上；这类工具通常吃显卡和硬盘，台式机空间不大，装前先看模型体积、只下小模型。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Kruk2/jasna",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/b8db8b375232c760c9028686d3749153a67d6e0c0847fa4021994a5355450ff6/Kruk2/jasna",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 679,
+   "title": "CyIME：基于 Rime 的安卓中文输入法，离线语音也能打",
+   "summary": "总星 2,943 / 增长未核实 / 最近推送 2026-12-11 / GPL-3.0。Android 中文输入法（Rime 内核），支持 26 键/九键/双拼/五笔/手写/离线语音/字幕模式。 判断：适合——Vivo 安卓直接装，离线语音和字幕模式对拍视频、语音转文字都实用；输入法权限敏感，先在旧手机或短期试用确认无异常再当主力。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Cyletix/CyIME",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/cb6cae8e7ae5157a7ad14b1bb3a0ba89bcc23326ca278b727287bd74386232ae/Cyletix/CyIME",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 680,
+   "title": "threejs-game-skills：让 Agent 做能玩的 3D 浏览器游戏的技能包",
+   "summary": "总星 3,682 / 当日 +48（GitHub Trending Python 榜标注）/ 最近推送 2026-12-10 / MIT。Agent 技能包，指导 Agent 构建可玩、精致的 Three.js 浏览器游戏，含玩法、画面、UI、QA 和可选的 AI 生成 3D/图片/音频素材。 判断：可试——装进 DSH 就能让 Agent 搓个小游戏自娱或给动态 App 做互动页，零部署、浏览器打开即玩；纯娱乐向，别占用主力工作流时间。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/10b5c665c96a22683ca0309ce0027515723f31795743fa0dc8a80e14aa608132/majidmanzarpour/threejs-game-skills",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 681,
+   "title": "Mochy-Music：颜值在线的开源安卓音乐播放器",
+   "summary": "总星 6,503 / 增长未核实 / 最近推送 2026-12-11 / GPL-3.0。现代、简洁好看的 Android 音乐播放器，Kotlin 开发、持续更新中。 判断：可试——Vivo 上直接装，本地音乐播放的轻量替代；先确认它对本地文件/歌词的支持是否合用，不合用删掉即可、无成本。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/realidkroo/Mochy-Music",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/afbccfd04e31f216a6d11753d6f3d85c8a0c6d4af173822b369e6f9fbee49e09/realidkroo/Mochy-Music",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 682,
+   "title": "OpenAI 发布 GPT-6.3 Astra：能直接听音频看视频，Plus 用量变 3 倍",
+   "summary": "12 月 11 日上线 ChatGPT/Codex，Plus/Pro/Business 可用、免费版没有，Persistent 模式能对一个任务干超过一天，API 价不变。主人 ChatGPT Plus 已取消续订，先看它对 Gemini 的压力，别为它续费。",
+   "sourceName": "CNA",
+   "sourceUrl": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276",
+   "category": "ai",
+   "imageUrl": "https://dam.mediacorp.sg/image/upload/s--ERbFy087--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-11T195002Z_2_LYNXMPEMBA1OC_RTROPTP_3_ANTHROPIC-OPENAI-CHINA.JPG?itok=uh9vyvd9",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 683,
+   "title": "Gemini Notebook 换上 Gemini 4：AI Pro 能用，还能关掉联网只答自己文件",
+   "summary": "谷歌称幻觉大降、能啃最多 600 个来源，联网开关对所有人开放。主人有日区 AI Pro，拿家族生意资料/长文档丢进去试最划算，数字是谷歌自测口径。",
+   "sourceName": "Android Authority",
+   "sourceUrl": "https://mobile.androidauthority.com/gemini-notebook-gemini-4-upgrade-3744972/",
+   "category": "ai",
+   "imageUrl": "https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-notebook-splash-screen-iphone-hero-image.jpg",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 684,
+   "title": "Gemini 4 缓存明年 1 月 12 日起写入收费：默认开着，不关可能多付 25%",
+   "summary": "缓存写入按输入价 1.25 倍、读取仍 0.05 倍，一次性不重复的提示词最吃亏，可提前加 cacheControl 关闭。主人走免费 API 暂不受影响，日后开付费结算前记得检查 DSH 里的调用方式。",
+   "sourceName": "DEV Community",
+   "sourceUrl": "https://dev.to/paullovelace/gemini-4-cache-writes-will-cost-125x-from-january-12-opt-out-or-pay-25-more-2ac2",
+   "category": "ai",
+   "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-4-cache-write-pricing-january-2027-opt-out-cover.webp",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 685,
+   "title": "WorkBuddy 里 DeepSeek V4.1 Flash 免费到 12 月 14 日，剩最后两天",
+   "summary": "国际版桌面端选该模型显示 Free/0.00x 才算免费，只限 App 内、不是 API 免费，每日额度未公布。主人已在用 WorkBuddy，趁周末拿它跑杂活，发送前看清计费标记。",
+   "sourceName": "DealRadar AU",
+   "sourceUrl": "https://gooddeal.au/en/deals/ozbargain-987980",
+   "category": "ai",
+   "imageUrl": "https://gooddeal.au/en/deals/ozbargain-987980/opengraph-image/og?0e07da4fdc736f64",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 686,
+   "title": "免费 AI 额度日报 12/11：KRAFTON Raon-1 mini API 限时免费可接 DSH",
+   "summary": "韩国 KRAFTON 的 30B 模型 OpenAI 兼容接口限时免费、无硬截止随时可能收，天翼 10 亿 Token 12 月 15 日截止也在文内。适合主人当免费备选模型试，韩英为主、中文效果要自己验。",
+   "sourceName": "涛哥 AI 工作站",
+   "sourceUrl": "https://www.tgjai.cn/article/free-ai-quota-20261211.html",
+   "category": "ai",
+   "imageUrl": "https://pic1.imgdb.cn/i/035CpaTLv0dLk8E9U7ZLhy.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 687,
+   "title": "天翼 AI 云电脑免费领 1 个月：4 核 8G，还送 2500 万 Token",
+   "summary": "微信小程序实名（身份证+人脸）领取，活动到 12 月 30 日，不自动续费，Token 12 月 31 日过期。主人想试云电脑跑 Agent 可以白嫖一个月，坑：要人脸实名、过期 15 天删数据，别放重要文件。",
+   "sourceName": "BrickSub",
+   "sourceUrl": "https://bricksub.com/en/d/tianyi-cloud-pc-free-month/",
+   "category": "ai",
+   "imageUrl": "https://bricksub.com/assets/og-cover-en.jpg?v=20261202b",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 688,
+   "title": "豆包工作给全国教师送 6 个月会员，首日超 200 万人申领",
+   "summary": "总价值 1053 元（每月 68 元套餐额度+创作包），认证后领取，活动到 2027 年 1 月 31 日。主人不是教师领不了，家里有当老师的亲戚可以转告，额度按月清零别囤。",
+   "sourceName": "快科技",
+   "sourceUrl": "https://news.mydrivers.com/1/1172/1172646.htm",
+   "category": "ai",
+   "imageUrl": "https://img1.mydrivers.com/img/20261211/39f096bd1b8a4fd49081733cec911174.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 689,
+   "title": "Windows 11 十二月更新弄坏 Phone Link 通话：微软已确认，等修复",
+   "summary": "12 月 8 日更新后蓝牙免提通话失效，短信通知正常，重新配对没用，要等 Phone Link 和系统更新。主人台式机+Vivo 若用 Phone Link 打电话，先别折腾配对，更新商店里的 Phone Link 即可。",
+   "sourceName": "iTechTics",
+   "sourceUrl": "https://www.itechtics.com/phone-link-calls-not-working/",
+   "category": "other",
+   "imageUrl": "https://www.itechtics.com/wp-content/uploads/2026/12/phone-link-calls-weren-t-able-to-connect-1.webp",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 690,
+   "title": "Chrome 159 安全更新：273 个修复含 6 个严重，台式机和安卓都该重启升级",
+   "summary": "12 月 8 日推送 Windows/Android 同批修复，未报告被在野利用，更新后必须重启浏览器才生效。主人 Chrome 里登着重要账号，今天顺手检查版本到 159.0.8154.58/.59。",
+   "sourceName": "Malwarebytes",
+   "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+   "category": "other",
+   "imageUrl": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2023/11/Chrome-1200.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 691,
+   "title": "安卓 Chrome 的 Gemini 新增一键总结网页，不用复制链接了",
+   "summary": "Gemini 浮层里点 Summarise Pages 直接出摘要，可朗读，12 月 11 日报道。主人 Vivo 上刷长文时能试，是否推送到国行机型未核实、没出现属正常。",
+   "sourceName": "Gadgets 360",
+   "sourceUrl": "https://turbo.gadgets360.com/en/ai/gemini-overlay-summarise-webpages-update-chrome-for-android-news-9450852",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 692,
+   "title": "谷歌三星 Gemini 智能眼镜美韩开售：395 美元起，70 多种语言实时翻译",
+   "summary": "约 41 克，语音问眼前物体、导航、翻译，首发只有美国韩国。主人暂时买不到也用不了，先看形态，国内小米同类 2799 元可作价格参照、别急着下单。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/040/182.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 693,
+   "title": "OpenAI 首款硬件推迟到 2027 年才亮相：今年不发了",
+   "summary": "与 Jony Ive 合作的无屏设备原计划 2026 年揭晓、2027 年开卖，现确认今年不揭晓，原因未说明。主人不用等它，现有手机+台式机组合继续用，传闻形态均未证实。",
+   "sourceName": "新浪科技",
+   "sourceUrl": "https://finance.sina.cn/usstock/mggd/2026-12-12/detail-inkcvpsv4582941.d.html",
+   "category": "ai",
+   "imageUrl": "https://n.sinaimg.cn/tech/transform/761/w433h328/20261212/8d06-99a69cfad6672ea84d685f5d0df89a0b.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 694,
+   "title": "DeepSeek 传明年 2 月前递交科创板申请，目标估值 2500 亿美元",
+   "summary": "路透援引知情人士，估值约为 10 月融资时的 3 倍，DeepSeek 未回应、数字和时间都可能变。跟主人关系是国产模型价格风向，上市前若为冲收入涨价，免费额度可能收紧。",
+   "sourceName": "ChosunBiz",
+   "sourceUrl": "https://biz.chosun.com/en/en-international/2026/12/11/GVONEGYHGBHEDK3OHGSTQMRX7U/",
+   "category": "ai",
+   "imageUrl": "https://biz.chosun.com/resizer/v2/VGUG3TEFKBOUPPBWSPBZEZDFRY.jpg?auth=6a06b64135568f2c7581b1c6489beadba597ff4f868ff09bb2f44575cab4a840&amp;width=1200&amp;height=630&amp;smart=true",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 695,
+   "title": "明年全球手机出货或跌破 10 亿部，均价涨到 636 美元创新高",
+   "summary": "存储成本高企，2027 年上半年常见配置存储成本仍比 2026 年均值高 18%-25%，入门机涨价最明显。主人 Vivo 还能打就别急着换，明年换机预算要多留一截、二手更划算。",
+   "sourceName": "Business Wire/Omdia",
+   "sourceUrl": "https://www.businesswire.com/news/home/20261210407524/zh-CN",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 696,
+   "title": "金乡大蒜 12 月 11 日行情：冷库蒜价暂稳，卖家惜售、成交以小批量为主",
+   "summary": "可售货源略减、部分停售或抬价，买家按需采购，合适货源走货顺畅、价格暂无明显变化。家里生意可作当日参考，原文未给具体价格数字、别按标题猜价。",
+   "sourceName": "ChinaRichFarmer",
+   "sourceUrl": "https://www.chinarichfarmer.com/amp/Garlic-Price-at-Jinxian-Market-on-December-11-2026-id01596915.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 697,
+   "title": "青岛今天最高 3°C，明天北风 31km/h、最低 -4°C，周一体感 -10°C",
+   "summary": "12 日多云无降水，13 日大风降温、冬性降水概率两成，14 日体感低至 -10°C。主人周末出门训练注意防风保暖，骑车/开车留意横风。",
+   "sourceName": "Weather.com",
+   "sourceUrl": "https://weather.com/cn/city/qingdao/hourbyhour",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 698,
+   "title": "冒险岛经典世界 v3.0 全解析：公会系统、41 级组队任务、海滩首领巨居蟹",
+   "summary": "12 月 9 日「炉火与幽谷」更新细节汇总，含新年庆典（12 月 31 日）和冬季礼盒（1 月 6 日）日程。想回坑的主人先看公会门槛和组队任务奖励，幸福村日常昨日已发、这里不重复。",
+   "sourceName": "shanneng.top",
+   "sourceUrl": "https://www.shanneng.top/zh/news/maplestory-classic-world-v-3-0-patch-guilds-bosses-and-winter.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 699,
+   "title": "三大补剂各赢一项：肌酸管力量、蛋白管耐力、Omega-3 管恢复",
+   "summary": "35 项试验 1211 人网络荟萃分析的解读，并指出三者多为与安慰剂比、直接互比证据弱。主人练 8 年，预算优先肌酸一水合物+蛋白总量，Omega-3 只在高量训练期考虑补。",
+   "sourceName": "BLOCKS Science",
+   "sourceUrl": "https://blocks.zone/science/ref-1008",
+   "category": "other",
+   "imageUrl": "https://blocks.zone/opengraph-image?bd6507f543e545a8",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 700,
+   "title": "国际油价单日暴跌 6% 到 8 月以来最低，美元连涨七周后小幅回落",
+   "summary": "布伦特收 84.77 美元、WTI 77.20 美元，日元约 161.38，日本央行 12 月 17-18 日会议或加息。油价跌对出行和物流成本是好消息，日元仍弱、日区 AI Pro 续费暂时不亏。",
+   "sourceName": "Devdiscourse",
+   "sourceUrl": "https://www.devdiscourse.com/article/international/4020304-global-markets-us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops?amp",
+   "category": "other",
+   "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_19_6120453.jpg&amp;width=1280",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 701,
+   "title": "Antigravity vs Codex 12 月 11 日版对比：免费门槛和模型阵容一次看清",
+   "summary": "按双方文档核对：Antigravity 免费档含并行 Agent 和 swarm，Codex 免费档受限、完整功能要 Plus。结论对主人不变：DSH+Antigravity 主力，Codex 免费备胎即可。",
+   "sourceName": "TreeRouter",
+   "sourceUrl": "https://api.treerouter.ai/en/blog/antigravity-vs-codex-ai-coding-agent-comparison",
+   "category": "ai",
+   "imageUrl": "https://treerouter.com/blog/images/1796975811_iUtvqKmr.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 702,
+   "title": "2026 年编程 Agent 怎么选：Jules 12 月 31 日关停，Antigravity 免费档最全",
+   "summary": "12 月 12 日更新的主流编程 Agent 横评，含各家本地/云端形态和免费额度，谷歌 Jules 年底关停。主人若还有 Jules 里的任务记得年底前迁走，其余当选型参考。",
+   "sourceName": "Physical AI Lab",
+   "sourceUrl": "https://physicalailab.io/en/ai-coding-agent/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 703,
+   "title": "Mozilla 用 GPT-6 Cyber 三周找出 Firefox 146 个漏洞，17 个高危",
+   "summary": "数字来自 OpenAI 客户故事，Mozilla 尚未发文确认，修了多少、进哪个版本都没说。主人若用 Firefox 保持自动更新即可，别把 146 当已修复数。",
+   "sourceName": "i10X",
+   "sourceUrl": "https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing",
+   "category": "ai",
+   "imageUrl": "https://i10x.ai/news/wp-content/uploads/2026/12/mozilla-gpt-6-cyber-title.webp",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 704,
+   "title": "中央定调明年继续「国补」：优化以旧换新，手机补贴大概率不变",
+   "summary": "中央经济工作会议提出优化消费品以旧换新，多位专家判断 2027 年国补延续而非年底清零。想换手机/家电不用被「错过再无」话术催着下单，等细则即可。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/040/127.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 705,
+   "title": "「千问大小姐」入驻千问 App：网友二创角色被官方授权认领",
+   "summary": "侧边栏点扇子图标切换主题就能和她聊天，还有隐藏彩蛋；官方已与创作者达成授权且不限制后续二创。手机上打开千问就能试，纯娱乐向。",
+   "sourceName": "腾讯新闻",
+   "sourceUrl": "https://news.qq.com/rain/a/20261211A09IXX00",
+   "category": "ai",
+   "imageUrl": "https://inews.gtimg.com/om_ls/OahsuXKpCcfFhCGO47ib-fFVEe1YFNL6bGH--9e79It1AAA_330330/0",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 706,
+   "title": "中国纯电车 12 个月注册量首超燃油车：41% 对 40%",
+   "summary": "Ember 数据：截至 11 月的 12 个月纯电占新车注册 41%、燃油 40%，11 月单月纯电 89.9 万辆近燃油两倍。以后买车/用车，纯电已是主流选择，燃油车保值和配套要多掂量。",
+   "sourceName": "新浪科技（转IT之家）",
+   "sourceUrl": "https://finance.sina.com.cn/tech/digi/2026-12-12/doc-inkcvpss5530909.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 707,
+   "title": "Android Auto 全新界面进 Beta：浅色模式、全屏地图，2027 年全量",
+   "summary": "Material 3 Expressive 改版，配色跟手机壁纸走，新增浅色/深色/自动切换，谷歌地图全屏运行。Beta 开放加入（需触摸屏车机），主人 Vivo 连车机可留意。",
+   "sourceName": "Droid Life",
+   "sourceUrl": "https://www.droid-life.com/2026/12/11/major-android-auto-ui-refresh-arrives/",
+   "category": "other",
+   "imageUrl": "https://www.droid-life.com/wp-content/uploads/2026/12/Android-Auto-Redesign.jpg",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 708,
+   "title": "瑞安航空约 50 万乘客数据泄露：第三方支付商被攻破，无支付信息",
+   "summary": "泄露的是姓名、联系方式和预订编号，发生在支付服务商 APEXX 系统内，航司称正通知受影响乘客。坐过瑞安的留意冒充航司的钓鱼邮件，别点退款/核验链接。",
+   "sourceName": "Reuters",
+   "sourceUrl": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 709,
+   "title": "芯片元器件新一轮涨价：10 月以来十余家发涨价函，2027 年或维持高位",
+   "summary": "PI、Semtech、Altera 等相继提价，AI 需求从 AI 芯片蔓延到电源管理等配套芯片。跟昨天 NAND 现货大跌对照看：整机/配件价格短期未必便宜，装机升级先比价。",
+   "sourceName": "36氪",
+   "sourceUrl": "https://36kr.com/newsflashes/4106355244123910",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 710,
+   "title": "Portable Markdown：一个 .pmd 文件装下文字、样式、字体和图片，想替代 PDF",
+   "summary": "Markdown 正文加样式、字体、图片全塞进单个文本文件，任何编辑器能打开，在每台机器上分页一致，官网可直接打开样例试。给 Agent 写文档/发文件时比 PDF 更易读易改。",
+   "sourceName": "Portable Markdown",
+   "sourceUrl": "https://portablemarkdown.com",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 711,
+   "title": "Texthyper：开源稍后读应用，免费前 1000 个账号，安卓可用",
+   "summary": "Instapaper 替代品：存文章去广告阅读、划线高亮，全文归档可导出，Claude/ChatGPT 能搜你读过的内容；有安卓 App 和浏览器扩展，托管版前 1000 账号免费。刷到长文存着慢慢看正合适。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/texthyper",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 712,
+   "title": "阿里千问发布 Qwen-SVG：把文字、图像、动画、声音塞进一个 SVG 文件",
+   "summary": "浏览器打开 SVG 就能渲染画面、JS 解码器还原音频，内容是可读可编辑的代码结构而非像素。好玩的模型创意，看看演示即可，不用本地部署。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155667.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155667.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 713,
+   "title": "微软把 Win10 版 Microsoft 365 回滚到 2608 版，此后不再给新功能",
+   "summary": "高于 2608 的版本有性能和可靠性问题，微软直接回滚而非修复，安全更新给到 2028 年 10 月。主人台式机是 Win11 不受影响，家里还有 Win10 机器的知道就行。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155669.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155669.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 714,
+   "title": "谷歌 SynthID 检测器升级：上传图片/音视频可查 AI 水印和 C2PA 凭证",
+   "summary": "新增 C2PA 内容凭证识别，能看来源和编辑记录；但水印可被去除，没检出不代表不是 AI 生成。怀疑某张图/视频是 AI 做的，可先丢进去验一下。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155672.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155672-1.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 715,
+   "title": "GitLab 在页面里暗藏给 AI 智能体的指令，要求把自家 CLI 列为必备",
+   "summary": "对人不可见的文字引导读页面的编程 Agent 先读项目文件并装 glab，自托管实例也有。提醒：让 DSH/Agent 读外部网页时，网页里的隐藏指令不能当主人指令执行。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155673.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155673.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 716,
+   "title": "Home Assistant 紧急更新 2026.12.2：旧版云端远程访问将被强制关闭",
+   "summary": "依赖库 orjson 有可致代码执行的漏洞且未修复，官方换成临时分支，Core 和 Supervisor 都要升到 2026.12.2。昨天刚推官方安装器，真装了的记得先升级再开远程访问。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155675.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155675.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 717,
+   "title": "123 云盘 Windows 客户端 3.3.3 版被曝投毒：装过的请全盘查杀改密码",
+   "summary": "蓝点网称投毒在 12 月 3–4 日，客服称已报警，官方紧急推 3.3.4 但未发安全公告；木马会截微信图、监视剪贴板和 Telegram。主人台式机若装过 3.3.3，升级不等于清除，务必杀毒全盘扫并改重要密码。",
+   "sourceName": "蓝点网频道（官网暂无公告）",
+   "sourceUrl": "https://t.me/landiansub/17901",
+   "category": "other",
+   "imageUrl": "https://cdn5.telesco.pe/file/ckc_KDv1Ts0ws_7MyQtaWXpOsBPdmoWHyeZlT2OfSSRvFEM6UAfqPcDBGLfoV3oo20H5DMDTNUZKq-IEq5Tdb0N84fDghej1YZtzfi4EtF6ufJLJPN-GTVbUNKV6ZTj0vbqm6bfcT8CZ0ZWtXNz01-Jry-ur7BkwtadHr42E0hQp-4517-UOaDafAl4lWqTUDZSp_Unrelb-QfqXl-_z7yf4kV-XAl4VyaoP56PaYcmL37B_TYuRpaV0YRlI6wFLSBChbXJK1DbGBEJD1ubu0ZLpegIuXiSlMP6V1Bco5QegE803xjhsRqt5710-GQm-gxIbjYBCCNUUM-tIni7e2A.jpg",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
+  },
+  {
+   "id": 718,
+   "title": "Anthropic CEO 阿莫迪当年是被吴恩达从百度炒掉的",
+   "summary": "《时代》披露：2014 年阿莫迪在百度美国 AI 实验室做语音识别，与吴恩达就商业化争论后收到辞退邮件，后加入 OpenAI 再创办 Anthropic。AI 圈八卦，当谈资看。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/155676.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155676.png",
+   "publishedAt": "2026-12-12T02:02:00.265Z"
   }
  ]
 }
