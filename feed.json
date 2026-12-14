@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T02:06:16.589597Z",
+ "generatedAt": "2026-12-14T02:05:51.181257Z",
  "items": [
   {
    "id": 1,
@@ -7249,7 +7249,7 @@
    "sourceName": "阿里云开发者社区",
    "sourceUrl": "https://developer.aliyun.com/article/1797947",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.alicdn.com/tfs/TB1LCE1aQ5E3KVjSZFCXXbuzXXa-200-200.png",
    "publishedAt": "2026-12-13T02:05:18.504Z"
   },
   {
@@ -7469,8 +7469,458 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/155678.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155678.png",
    "publishedAt": "2026-12-13T02:05:18.504Z"
+  },
+  {
+   "id": 754,
+   "title": "pbakaus/impeccable：给编码 Agent 的设计技能，明确支持 DeepSeek Harness",
+   "summary": "24 个命令（polish/critique/audit 等）加 63 条规则的 AI 味检测器，npx impeccable install 一键装、无需账号，README 点名支持 DeepSeek Harness 和 Antigravity。总星 126,171，近 7 天约 +3,256。判断：适合——主人桌面主力 DSH 能直接装，做动态 App/网页界面时去 AI 味。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/pbakaus/impeccable",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/117f43b96f398ccefc08444b5da2fad3d62ce1bb1c46c9225eedd308323d9f10/pbakaus/impeccable",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 755,
+   "title": "Panniantong/Agent-Reach：让 Agent 免费读 X/小红书/B站/YouTube 的 CLI",
+   "summary": "一条 CLI 给 Agent 搜索阅读 X、Reddit、YouTube、B站、小红书、V2EX 等，零 API 费，中文 README，默认渠道装好即用、登录类渠道建议用小号。总星 120,084，近 7 天约 +2,464。判断：适合——正对主人每天扫 X/微博/小红书找资讯羊毛的场景，可给 DSH 当搜索手脚，注意登录渠道用小号防封。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Panniantong/Agent-Reach",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/949d1acc8d6b095e12a60fff6a4338539e2286f6140b507ab2e68d2b7fc370c7/Panniantong/Agent-Reach",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 756,
+   "title": "Nutlope/hallmark：拒绝 AI 味的网页设计技能，50 套主题",
+   "summary": "给 Claude Code/Codex/Cursor 的设计技能，50 套材质主题加浏览器内 sloplint 检查，npx skills add nutlope/hallmark -g 安装。总星 70,039，近 7 天约 +2,945（12-10 口径）。判断：可试——和 impeccable 同类二选一即可，偏新建页面；DSH 未在官方支持名单，先在 Antigravity/Codex 里试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Nutlope/hallmark",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/5833595de3e03a25db076bb20ddb1e1f75a9d394b6a18e3d2c4437c1e115b568/Nutlope/hallmark",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 757,
+   "title": "heydamir/unslop：把 AI 味界面改成有设计感的技能，支持 Antigravity",
+   "summary": "先审计紫色渐变、发光卡片、emoji 标签等 AI 味，再按间距/颜色/字体/布局逐遍改，支持 Claude Code、Codex 和 Google Antigravity。总星 29,890，本周约 +2,261。判断：可试——主人有 Antigravity 三号，现有页面翻新用它比新建类更顺手。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/heydamir/unslop",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/9daca5603f95bd1787de1447022f1fa86fb157a3a6c7cdcdb94929466ad56d87/heydamir/unslop",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 758,
+   "title": "OrchestratorInc/agent-orchestrator：桌面+安卓手机遥控一队编码 Agent",
+   "summary": "本地桌面工作区（Windows 可装），每个任务一个 Agent/分支/worktree，支持 Claude Code、Codex、Agy 等 35+ Agent，安卓 App 可收审批推送、回消息。总星 15,818，12-12 至 12-13 约 +29。判断：可试——和主人用 T3 手机遥控的习惯同类，可作 T3 备选对比；注意它会收集有限遥测，可在设置里关。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/OrchestratorInc/agent-orchestrator",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/f5c3ef8c8990c71894ddd51313c6e0c72ef4a2a2d7b441da88f74c6400c931a9/OrchestratorInc/agent-orchestrator",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 759,
+   "title": "pcqpcq/open-source-android-apps：开源安卓 App 大全，按分类整理",
+   "summary": "持续更新的开源安卓应用清单，工具类 174 个、效率 68 个、多媒体 84 个，含 Obtainium、NewPipe、Joplin 等热门 App 及星数。总星 10,657，增长未核实，仓库 2026-12-14 仍有更新。判断：适合——Vivo 手机找免费无广告工具时当目录翻，比应用商店搜更靠谱。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/pcqpcq/open-source-android-apps",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/f1ed8a4dd88329728e16f1e665e93f170e6069d352b204ff9ce11cd966ae1997/pcqpcq/open-source-android-apps",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 760,
+   "title": "RitOnchain/awesome-free-ai-apis：89 家免费 AI API 清单，82 家不用绑卡",
+   "summary": "12-10 新建的免费 API 地图：89 家供应商、458 条免费模型路线，标注限额、注册门槛、base URL 和可复制代码，含 Claude Code 接入法。总星 2,733，24 小时约 +193。判断：适合——主人偏好免费又无海外卡，挑不用绑卡的永久免费档当 DSH 备用模型源；清单宣称数字需逐家实测再用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e0c2c431fb24348fda6fcb6b26bc2849acdbb3b357596cb9c13099c818996c13/RitOnchain/awesome-free-ai-apis",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 761,
+   "title": "erkamyaman/sleepytoken：睡前把没用完的 AI 额度拿去干活",
+   "summary": "12-08 新出的 Rust CLI，读笔记/TODO/历史会话挑想法，夜里调度本机已登录的 Claude/Codex/Gemini/Antigravity 等 Agent 干活，早上给报告，支持 Windows。总星 1,222，近 3 天约 +494。判断：可试但谨慎——想法对主人胃口，但自动跑额度可能触发平台风控，别拿日区学生价主号试，先用小号/低风险账号。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/erkamyaman/sleepytoken",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1488346047/c734d9d0-18ff-4277-a62e-90006537fee4",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 762,
+   "title": "hoangkien1703/dual-sub-replay：安卓 YouTube 双字幕学语言 App",
+   "summary": "免费开源安卓 App：YouTube 双语字幕、点句重播、点词查义、无字幕视频可用自备免费 Gemini key 生成字幕，还能导 Anki。总星 106，增长未核实，已发 188 个版本、更新活跃。判断：可试——Vivo 直接装 APK、无账号无广告，练英语听力顺手；星数小，先小范围试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/hoangkien1703/dual-sub-replay",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1329358978/4a702581-7c61-4e84-830c-e0b5f7a86df6",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 763,
+   "title": "Gemini Notebook 新增「只看我的资料」开关，免费账号也能关联网搜索",
+   "summary": "12月9日更新后聊天可完全关闭联网、只按自己上传的资料回答，AI订阅用户聊天还换上Gemini 4推理模型。主人有日区AI Pro，拿家族生意账本/文档做问答时能减少胡编，值得试。",
+   "sourceName": "ShippingSkool",
+   "sourceUrl": "https://www.shippingskool.com/guides/gemini-notebook-gemini-4",
+   "category": "ai",
+   "imageUrl": "https://www.shippingskool.com/og?title=Gemini+4+in+Gemini+Notebook%3A+What+Changed+and+How+to+Use+It&amp;kicker=Free+Guide",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 764,
+   "title": "Gemini Live 改版：语音聊着也能打字，安卓已广泛推送",
+   "summary": "12月12日起从Gemini App首页进Live，中间点「Ask Gemini」即可打字且语音不断，还能开口打断朗读。主人在Vivo安卓上可直接更新App试， overlay入口暂时还是旧样式。",
+   "sourceName": "9to5Google",
+   "sourceUrl": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+   "category": "ai",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-live-4.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 765,
+   "title": "12月Gemini各档位核对：Pro上下文100万、一次出图最多10张，价格未变",
+   "summary": "12月13日按官方订阅页核对：免费32k、Plus 128k、Pro/Ultra 100万上下文，Nano Banana 3与Gemini 4 Live免费也能用，第三方编程工具只给Ultra。主人日区AI Pro续订前可对照自己档位到底能用什么。",
+   "sourceName": "瑶瑶AI训练师",
+   "sourceUrl": "https://kw.yaoyao.chat/guide/gemini-dangwei-hedui-202612.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 766,
+   "title": "WhatsApp 12月14日起在多数国家清退第三方通用AI助手",
+   "summary": "Meta以商业API规则移除Instinct等个人AI助手，欧洲、巴西、土耳其因监管要求暂留，自家Muse不受影响。主人若在WhatsApp里挂过第三方助手，今天起可能失效，需换到其App/Telegram等渠道。",
+   "sourceName": "enjoy.dev",
+   "sourceUrl": "https://enjoy.dev/blog/whatsapp-ai-agents-december-14/",
+   "category": "ai",
+   "imageUrl": "https://enjoy.dev/brand/icon-512.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 767,
+   "title": "Crush 1.0 发布：终端编程Agent可接任意模型，Windows能装",
+   "summary": "Charm 12月10日发v1.0，新增共享真终端（密码/2FA时把键盘交回你）、计划存成Markdown、长会话压缩保留最近内容，程序免费、模型自备。主人DSH主力之外可作备选试，winget/npm都能装，注意FSL许可非纯开源。",
+   "sourceName": "AI Core Updates",
+   "sourceUrl": "https://aicoreupdates.com/article/crush-1-0-review-free-terminal-agent-shared-terminal-10-hyper",
+   "category": "ai",
+   "imageUrl": "https://images.pexels.com/photos/5952738/pexels-photo-5952738.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 768,
+   "title": "No Slop UI：给Claude Code/Codex的免费前端设计技能走红",
+   "summary": "12月12日Show HN发布，把反复纠正AI界面的规则做成免费skill，13日登Daily Launch第4。主人做动态App/生意工具界面时可借鉴规则，不必换工具链。",
+   "sourceName": "Daily Launch",
+   "sourceUrl": "https://dailylaunch.org/p/no-slop-ui",
+   "category": "ai",
+   "imageUrl": "https://dailylaunch.org/opengraph-image",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 769,
+   "title": "Polyloqa 上线：ChatGPT/Claude/Grok/Gemini同框轮流答，免费版2个AI",
+   "summary": "12月13日发布的多模型聊天网页，问一次多个AI依次补充核对，自带API key且key只存浏览器，免费覆盖2个AI三轮。主人偏好免费、常多模型交叉核对，可直接在手机浏览器试。",
+   "sourceName": "Nicheloom",
+   "sourceUrl": "https://www.nicheloom.com/launches/146677/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 770,
+   "title": "AidrAI 上线：PDF/图片/音频等免费工具加AI工作室，免安装",
+   "summary": "12月13日发布的浏览器工具集，标准工具免费、AI功能beta有每日限额，含聊天、出图与语音转写。主人处理生意单据图片/PDF时可当免费备选，不用装软件。",
+   "sourceName": "Nicheloom",
+   "sourceUrl": "https://www.nicheloom.com/launches/146657/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 771,
+   "title": "国产旗舰模型开始「先发布、后放权重」：五款今年无权重首发",
+   "summary": "Artificial Analysis 12月11日汇总称MiniMax-M4、Kimi K3.1 Pro、Qwen4 Max、Step 5、GLM-5.4首发均未放权重，DeepSeek V4.1 Flash与小模型仍保持开放许可。主人偏好免费模型，以后别默认新旗舰能免费本地/云端跑。",
+   "sourceName": "SI Agent News",
+   "sourceUrl": "https://siagentnews.com/articles/five-chinese-flagship-ai-models-launched-this-year-with-no-files-to-17dd55.html",
+   "category": "ai",
+   "imageUrl": "https://siagentnews.com/img/art/og/pf-20261113071009-043942-1200.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 772,
+   "title": "Epic 年末神秘免费：Skull and Bones 豪华版0元领到12月18日",
+   "summary": "12月13日汇总显示Epic年末秘密配布开启，该作限时免费领取后永久入库，Steam另有周末免费试玩。主人Windows台式机可先领了再说，不花钱。",
+   "sourceName": "Dig Log",
+   "sourceUrl": "https://diglog.website/2026/12/13/free-games-20261213/",
+   "category": "other",
+   "imageUrl": "https://diglog.website/wp-content/uploads/2026/12/diglog-skull-20261213.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 773,
+   "title": "vivo S70 系列今晚19点国内发布：旗舰版8000mAh+骁龙8s Gen 4",
+   "summary": "12月14日晚发布S70与S70旗舰版，官方已确认大电池、芯片与超声波指纹，价格待发布会公布。主人用Vivo安卓，可看大电池机型定价作换机参照。",
+   "sourceName": "PCQuest",
+   "sourceUrl": "https://www.pcquest.com/smartphones/vivo-s70-series-launch-date-specifications-battery-12903715",
+   "category": "other",
+   "imageUrl": "https://img-cdn.publive.online/fit-in/1200x675/pcq/media/media_files/2026/12/13/vivo-s70-series-2026-12-13-09-22-04.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 774,
+   "title": "OriginOS 7 十二月更新：原生支持第三方图标包，分批推送",
+   "summary": "vivo/iQOO的OriginOS 7十二月版不用第三方桌面即可全局换图标包，另有手电筒亮度与控制中心优化。主人Vivo可去设置-系统升级里看自己机型是否收到。",
+   "sourceName": "PassionateGeekz",
+   "sourceUrl": "https://passionategeekz.com/vivo-iqoo-originos-7-december-update-third-party-icon-packs/",
+   "category": "other",
+   "imageUrl": "https://i0.wp.com/passionategeekz.com/wp-content/uploads/2026/12/image-12.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 775,
+   "title": "肌酸新研究：45-65岁12周每天10g，配合训练增瘦体重更明显",
+   "summary": "Texas A&M 12月13日报道64人研究，不训练组也增约2.4磅瘦体重并提升腿举/卧推，训练组效果更强，但瘦体重含水分。主人力量训练8年，可作补剂证据更新，非用药建议。",
+   "sourceName": "Fit Democracy",
+   "sourceUrl": "https://www.fitdemocracy.com/insights/creatine-muscle-strength-midlife",
+   "category": "other",
+   "imageUrl": "http://static1.squarespace.com/static/54763fe6e4b026b99d9c4ff9/5b047a9e6d2a735b971e391b/6b1f15835d4ee42b526f91f0/1797199600888/2026-12-13-creatine-muscle-strength-midlife.jpg?format=1500w",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 776,
+   "title": "睡前40g乳清或改善力量训练后睡眠：小样本交叉试验",
+   "summary": "9名有训练经验者睡前30分钟喝40g乳清，入睡更快、睡眠效率与总时长优于等热量对照，酸痛也更轻，酪蛋白未达同样显著。主人作息偏晚、训练多年，可参考但样本很小。",
+   "sourceName": "Dialnet",
+   "sourceUrl": "https://dialnet.unirioja.es/servlet/articulo?codigo=10952197",
+   "category": "other",
+   "imageUrl": "https://dialnet.unirioja.es/imagen/dialnet_mg21.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 777,
+   "title": "冒险岛经典世界12月更新隐藏改动：家族标识月费、幸福村每次收费",
+   "summary": "12月9日更新后家族标识显示要按月付金币、进幸福村每次收费，单手武器伤害上调、新增组队任务与42个任务。主人玩冒险岛的话，金币开销和配装要重新算。",
+   "sourceName": "shanneng.top",
+   "sourceUrl": "https://www.shanneng.top/zh/news/maplestory-classic-world-december-update-hidden-changes.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 778,
+   "title": "日元仍在161上方，日本央行12月18日料加息到1.5%",
+   "summary": "12月11日美元兑日元一度161.74，财务大臣警告必要时果断干预，市场预期18日加息。主人日区AI Pro按日元扣费，汇率波动直接影响每月实际成本。",
+   "sourceName": "Japan Times",
+   "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+   "category": "other",
+   "imageUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/578928.jpg?v=3.1",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 779,
+   "title": "原油一周跌约7%收官，霍尔木兹通航骤减仍是下周焦点",
+   "summary": "12月11日布伦特跌6%至84.77美元、WTI 77.20美元，但报道称霍尔木兹船舶通航从31艘降至周末近乎为零。油价与航运会影响国内油价和家族生意送货成本，值得盯。",
+   "sourceName": "株式会社吉半",
+   "sourceUrl": "https://yoshi-han.com/column/2026-12-13/",
+   "category": "other",
+   "imageUrl": "https://yoshi-han.com/column/img/2026/12/keizai-brief-20261213-eyecatch.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 780,
+   "title": "金乡库内蒜偏弱：12月3日一般混级1.70-1.80元/斤、主流跌二三分",
+   "summary": "中蒜通12月3日行情称金乡待售货源偏多、买家压价挑货，蒜米料1.08-1.42元/斤、中大混级2.35-2.45元/斤；近两日未查到更新的金乡日价，此为最近可核实一条。直接关系家族大蒜包装生意出货节奏。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7026",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 781,
+   "title": "习近平抵达迈阿密出席G20峰会，峰会12月14日至15日举行",
+   "summary": "习近平12月13日离京赴迈阿密，出席二十国集团领导人第二十一次峰会并将发表重要演讲。峰会主题围绕促进经济增长和繁荣，中美互动是主要看点。",
+   "sourceName": "中国政府网（NewsNow线索）",
+   "sourceUrl": "https://www.gov.cn/yaowen/liebiao/202612/content_7088621.htm",
+   "category": "other",
+   "imageUrl": "https://www.gov.cn/images/150.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 782,
+   "title": "山东济宁邹城发生3.3级地震，震源深度12千米",
+   "summary": "中国地震台网正式测定，12月13日22时17分山东济宁市邹城市发生3.3级地震，震源深度12千米。济宁本地小震，留意后续速报即可。",
+   "sourceName": "凤凰网山东（NewsNow线索）",
+   "sourceUrl": "https://sd.ifeng.com/c/8yoeFyr3b2d",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_51/9F7A940B157A85F58959624302D7781045823218_size324_w622_h582.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 783,
+   "title": "医保不再为价高药多付费：集采药定额报销将推广全国",
+   "summary": "国家医保局明确用5年左右把集采药品医保支付标准实施到位，同通用名以集采中选价为基准报销，超出部分患者自付。以后选高价原研药，差价要自己掏。",
+   "sourceName": "中华网（NewsNow线索）",
+   "sourceUrl": "https://news.china.com/socialgd/10000169/20261213/50037252.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 784,
+   "title": "OriginOS 7截屏AI识别：取餐码、票券码截图自动进卡包",
+   "summary": "vivo官方说明：开启截屏AI识别和超级卡包后，截取餐码、电影票等二维码会自动识别存入卡包并提醒。主人Vivo可直接按设置路径开启试用。",
+   "sourceName": "vivo官网（NewsNow/酷安线索）",
+   "sourceUrl": "https://www.vivo.com.cn/service/questions/all?categoryId=170&questionId=2197",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 785,
+   "title": "Android Auto门槛提高到Android 11，老安卓手机逐步不能用",
+   "summary": "谷歌已把Android Auto最低系统要求提高到Android 11，Android 9/10设备如初代Galaxy Fold、OnePlus 5、Galaxy S9等将无法继续使用。主人主力机不受影响，旧备用机连车机要注意。",
+   "sourceName": "Engadget（Readhub线索）",
+   "sourceUrl": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
+   "category": "other",
+   "imageUrl": "https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 786,
+   "title": "AI Agent从303款显示器固件里挖出HDCP密钥，4K加密被破",
+   "summary": "研究者用AI Agent分析814个显示器固件、303款型号，恢复12把HDCP 2.x私钥并解开4K受保护视频。吊销密钥可能误伤大批正常显示器，授权方陷入两难。",
+   "sourceName": "MLQ.ai（Hacker News线索）",
+   "sourceUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "category": "ai",
+   "imageUrl": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 787,
+   "title": "实测：给强模型装Superpowers类技能反而更慢更贵",
+   "summary": "42道真实问题实测中，强模型装Superpowers后解决率从65.5%降到54.8%、单题成本涨近3倍，只有弱模型受益。作者日志里Opus/Sonnet七周违反技能规则3787次，建议只留脚本化结果检查。",
+   "sourceName": "Ajay Chavda（Hacker News线索）",
+   "sourceUrl": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 788,
+   "title": "估算：AI每15天写出一个公开互联网的文本量",
+   "summary": "SID研究估算2026年LLM输出已在2月初超过索引公开网页总量，约每15天产出一个公开互联网的文本量。数字是估算，但说明网上AI文本占比正在快速上升。",
+   "sourceName": "SID（Hacker News线索）",
+   "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "category": "ai",
+   "imageUrl": "https://www.sid.ai/share.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 789,
+   "title": "Nimbra：免费开源的原生邮件客户端，支持Windows",
+   "summary": "Product Hunt今日产品：Rust写的原生邮件客户端，支持Mac/Windows/Linux、Gmail/Outlook/IMAP，键盘优先、邮件只存本地，免费开源。台式机可直接装来试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/nimbra",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 790,
+   "title": "Rigvane：一个12MB的Windows桌面小组件看网速CPU显卡FPS",
+   "summary": "免费开源的透明小组件，一个exe免安装、无账号无遥测，显示网速及占用程序、CPU/GPU/内存、真实温度功耗和游戏FPS。未代码签名，首次运行SmartScreen会警告。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/rigvane",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 791,
+   "title": "BrewPing：局域网里用手机遥控电脑上的编码Agent",
+   "summary": "桌面端守在Claude Code/Codex CLI/OpenCode旁，手机同局域网查看运行状态、发指令、批准或拒绝命令，无账号无云中继、免费开源。注意安卓版需自编译、无Play上架，局域网传输暂为明文。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/brewping",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 792,
+   "title": "VORP：电脑间直传文件，点发送前就预先传好",
+   "summary": "免费开源的文件直传工具，好友在线时加密点对点直传、不限大小，还会预测你要发给谁并提前传输。离线时100MB以下等对方上线再传，大文件加密暂存中继2天。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/vorp",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 793,
+   "title": "GPT-6.3 Astra的3倍用量确认为永久政策，Plus也适用",
+   "summary": "OpenAI的Codex负责人确认，GPT-6.3 Astra相对6.2的3倍用量不是临时促销，Plus/Pro/Business都适用。但套餐整体额度没涨，只是用这个模型消耗更慢。",
+   "sourceName": "蓝点网Telegram线索·The Last Three Minutes核实",
+   "sourceUrl": "https://www.thelastthreeminutes.com/en/issues/2026-12-14/stories/1/",
+   "category": "ai",
+   "imageUrl": "https://content.thelastthreeminutes.com/v1/assets/compute-chip-cloud.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 794,
+   "title": "Windows 11四天三更：KB5143899修复蓝牙免提通话",
+   "summary": "微软12月11日推送KB5143899，修复12月例行更新弄坏的蓝牙耳机免提和Phone Link通话，这是4天内第3次自动更新。蓝牙通话异常的话检查更新并重启。",
+   "sourceName": "蓝点网Telegram线索·NextDiff核实",
+   "sourceUrl": "https://nextdiff.com/posts/windows-11-update-kb5143899-bluetooth-calls-fix/",
+   "category": "other",
+   "imageUrl": "https://nextdiff.com/og/posts/windows-11-update-kb5143899-bluetooth-calls-fix.png?v=mxllr1r4",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 795,
+   "title": "Windows 11任务管理器CPU频率显示错误，微软确认不影响性能",
+   "summary": "11月预览更新后任务管理器可能把CPU频率卡在基础频率或低值，12月更新后仍存在，微软已确认是显示问题、实际性能不受影响。看真实频率可用HWiNFO等工具。",
+   "sourceName": "蓝点网Telegram线索·Pureinfotech核实",
+   "sourceUrl": "https://pureinfotech.com/windows-11-task-manager-cpu-speed-bug/",
+   "category": "other",
+   "imageUrl": "https://pureinfotech.com/wp-content/uploads/2026/12/windows-11-task-manager-cpu-stuck-speed-bug-hero.webp",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 796,
+   "title": "希捷2027年机械硬盘产能已售罄，还在涨价试探上限",
+   "summary": "希捷称2027年HDD产能已全部订完，额外产能加价出售仍被抢空，毛利率从约20%升到60%。机械硬盘短期难降价，要加存储的可以早做打算。",
+   "sourceName": "凤凰网科技（蓝点网Telegram线索）",
+   "sourceUrl": "https://tech.ifeng.com/c/8yobD8bajyM",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/res/2026/6F6E2A62137742F2CC57451D7B6D03499FA1A689_size15_w650_h343.webp",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 797,
+   "title": "123云盘Windows客户端3.3.3版被投毒，用过请全盘杀毒",
+   "summary": "123云盘Windows客户端3.3.3版疑似供应链投毒，木马会截微信图、监视剪贴板、给浏览器装恶意扩展，升级3.3.4也不能清除。装过该版本的请全盘杀毒并改浏览器保存的密码。",
+   "sourceName": "LINUX DO（蓝点网Telegram线索）",
+   "sourceUrl": "https://linux.do/t/topic/3347588",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 798,
+   "title": "Codex持久模式：让GPT-6.3 Astra一个任务跑最长24小时",
+   "summary": "Codex新增持久模式，在设置-通用里打开后选GPT-6.3 Astra点∞即可，模型会持续推理反复验证。官方提醒可能大幅多耗额度、更快触限，慎开。",
+   "sourceName": "AI Copilot Telegram线索·Kanaries核实",
+   "sourceUrl": "https://docs.kanaries.net/topics/AICoding/codex-persistent-mode",
+   "category": "ai",
+   "imageUrl": "https://docs-us.oss-us-west-1.aliyuncs.com/img/blog-cover-images/agent-gpt-vs-auto-gpt.png",
+   "publishedAt": "2026-12-14T02:04:39.137Z"
   }
  ]
 }
