@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T02:05:51.181257Z",
+ "generatedAt": "2026-12-15T02:06:58.477697Z",
  "items": [
   {
    "id": 1,
@@ -1939,7 +1939,7 @@
    "sourceName": "Jan-Lukas Else 个人博客",
    "sourceUrl": "https://janlukas.blog/posts/ai-self-hosting",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://janlukas.blog/social-image/e6e1c4a9946f3981/posts/ai-self-hosting.png",
    "publishedAt": "2026-11-27T02:11:22.039Z"
   },
   {
@@ -3129,7 +3129,7 @@
    "sourceName": "CrowdGPT",
    "sourceUrl": "https://www.crowdgpt.net",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://www.crowdgpt.net/static/card.png",
    "publishedAt": "2026-12-01T02:08:26.763Z"
   },
   {
@@ -7921,6 +7921,426 @@
    "category": "ai",
    "imageUrl": "https://docs-us.oss-us-west-1.aliyuncs.com/img/blog-cover-images/agent-gpt-vs-auto-gpt.png",
    "publishedAt": "2026-12-14T02:04:39.137Z"
+  },
+  {
+   "id": 799,
+   "title": "tiann/iDroid：在安卓上原生跑 iOS，免 root 免刷机",
+   "summary": "总星 13,061，2026-12-09 才建仓、12-15 已更新，v0.8 于 12-14 发布（7 天增长未单独核实，新仓星数基本是这几天涨的）。在普通安卓 App 里原生运行未修改的 iOS 到主屏和应用，无 CPU 模拟，README 明说仍是进行中、会有毛边。可试：Vivo 上能直接装着玩，但别指望日常替代 iPhone。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/tiann/iDroid",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/bb5b8b922e53241821922dcc0e03c48beaa11e8f57ccb2064653516dd24206ee/tiann/iDroid",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 800,
+   "title": "Genymobile/scrcpy：电脑上镜像操控安卓手机，免 root",
+   "summary": "总星 157,850，今日约 +310（搜索榜单数据），v5.1 于 12-11 发布、12-14 仍有提交。USB 或 Wi-Fi 把安卓画面投到电脑并用键鼠操控，带音频，不用 root、手机不用装 App。适合：Windows 台式机配 Vivo 正好用得上，免费开源。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Genymobile/scrcpy",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/b200ace33dc35593052414e0f4a9f547901daeae5b498d129e67d106e1545940/Genymobile/scrcpy",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 801,
+   "title": "CherryHQ/cherry-studio：一个客户端接各家模型和 Agent",
+   "summary": "总星 54,429，7 天/当日增长未核实，v2.2.8 于 12-10 发布、12-15 仍在更新。桌面 AI 工作台，统一接多家模型、Agent 和生产力工具。可试：能把免费 API 和现有额度收进一个 Windows 客户端，但主人主力是 DSH，别指望替代它。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/CherryHQ/cherry-studio",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/805155266/692d7ac1-0787-4b91-99b3-a9231ed6151d",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 802,
+   "title": "virgiliojr94/book-to-skill：把书和文档编译成 Agent Skill",
+   "summary": "总星 40,361，7 天/当日增长未核实，v2.1.0 于 12-03 发布、12-13 有提交。把技术书、文档文件夹转成结构化 Skill，供 Claude Code、Codex、OpenCode 等按需调用。适合：把生意流程、训练资料做成 DSH 能查的技能包，思路正对口。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/virgiliojr94/book-to-skill",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/8e748e45bb151cad3899fe993ed504aa79506906e97fad05b6f24ed5d780930e/virgiliojr94/book-to-skill",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 803,
+   "title": "sickn33/agentic-awesome-skills：3800+ 可装 Agent 技能库",
+   "summary": "总星 51,513，7 天/当日增长未核实，v22.4.0 于 12-14 发布。3800 多个 SKILL.md 技能，带本地目录搜索和安装前预览，支持 Codex、Claude Code、Cursor、Gemini CLI。可试：当技能超市逛、挑几个装进 DSH，别整库全塞。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/sickn33/agentic-awesome-skills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/9e6ca6ec091c86853fc215aa34eb453f5cfaa541a66fb258f169ee9dd37a04ba/sickn33/agentic-awesome-skills",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 804,
+   "title": "GopeedLab/gopeed：HTTP/磁力/m3u8 一把抓的下载器",
+   "summary": "总星 29,932，7 天/当日增长未核实，v2.0.0 于 11-25 发布、12-15 仍在更新。跨平台下载管理器，支持 HTTP、BitTorrent、磁力、HLS(m3u8)、FTP、ed2k。适合：Windows 和安卓都能装，日常下视频下文件一个工具搞定，免费。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/GopeedLab/gopeed",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/dac8a1628bb0dbef288dedf154ca6348dd193b2787e37e8cf8241c527a502caf/GopeedLab/gopeed",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 805,
+   "title": "Predidit/Kazumi：开源番剧采集观看 App，带弹幕超分",
+   "summary": "总星 46,135，7 天/当日增长未核实，2.5.0 于 12-13 发布。Flutter 写的番剧采集与在线观看程序，自定义规则导入分享，支持弹幕和 Anime4K 实时超分辨率。可试：安卓直接装，追番体验比网页强，规则源自己配。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Predidit/Kazumi",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/25c5d6a074386270f6eb4676c63b250f773fc7bc86f1303062e1e43884a352f8/Predidit/Kazumi",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 806,
+   "title": "BilibiliSponsorBlock/plugin：B站自动跳过恰饭广告段",
+   "summary": "总星 1,656，2026-12-05 建仓、12-14 仍在更新，v0.25.1 于 12-11 发布（增长未单独核实）。众包标注的浏览器扩展，自动跳过 B 站赞助广告、片头片尾和一键三连提醒。可试：台式机浏览器装上就能用，刷 B 站省时间。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/BilibiliSponsorBlock/plugin",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/91816f19755334c53ce70fa8e828c77d84b45720fef8327d0114cc51ab320db2/BilibiliSponsorBlock/plugin",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 807,
+   "title": "Rover1218/PixelPerch：给 Windows 11 加灵动岛和玻璃 Dock",
+   "summary": "总星 1,008，2026-12-07 建仓、12-14 仍在更新，v1.2.9 于 12-13 发布（增长未单独核实）。Rust 写的小工具，屏幕顶部灵动岛展开是音乐、搜索、剪贴板、笔记、提醒，也可替代任务栏。可试：单个安装包、免费，纯属桌面美化玩票。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Rover1218/PixelPerch",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1486826869/f1c6675e-9b3b-4c90-a254-0d290a5ef7e7",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 808,
+   "title": "qbittorrent/qBittorrent：免费无广告的 BT 下载客户端",
+   "summary": "总星 42,622，今日在 GitHub 日榜（当日增长未核实），5.3.1 于 11-24 发布、12-14 仍有提交。带图形界面和无头服务端的 BitTorrent 客户端，无广告。可试：下大文件、种子资源的经典选择，Windows 直接装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/qbittorrent/qBittorrent",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/3e1fe75607edd2107b88ed1e3920becca27e862781ed6fbbcfffa55564c86885/qbittorrent/qBittorrent",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 809,
+   "title": "ChatGPT把Chat和Work合成一个对话，额度与Codex共用一份",
+   "summary": "12月14日起先推Pro、Plus本周跟进，不再切标签页，同一对话可从提问转到建站做幻灯片；但高推理、语音、生图和Codex共用一份额度，只有Instant文字聊天不限量。重度用Codex的人要留意额度被聊天吃掉。",
+   "sourceName": "e/acc",
+   "sourceUrl": "https://e-acc.ai/items/vd9eheu1xzww55oaoiav9k958",
+   "category": "ai",
+   "imageUrl": "https://e-acc.ai/og/site.png?lang=en",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 810,
+   "title": "豆包手机助手12月14日晚下线系统级智能体，努比亚两款机型受影响",
+   "summary": "核心的AI自动操作手机功能停服，豆包App和语音助手还能用，已购用户可联系努比亚客服谈补偿，恢复时间未公布。说明手机智能体跨App操作这条路仍被各大App生态墙卡着，买AI手机别只看演示。",
+   "sourceName": "凤凰网科技",
+   "sourceUrl": "https://tech.ifeng.com/c/8yqYqXnDv1H",
+   "category": "ai",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_51/DA4A715028B34EB7A9FEE23D7BB2B511233273F6_size39_w807_h447.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 811,
+   "title": "商汤SenseNova 6.9 Flash发布：输入1元百万Token，注册可限免试",
+   "summary": "12月14日发布，主打用代码生成动画视频和可编辑3D场景，已接入小浣熊桌面端和Seko，Token Plan注册用户可限时免费体验。主人可在Windows装小浣熊或网页版免费试，不用先充钱。",
+   "sourceName": "商汤科技官网",
+   "sourceUrl": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+   "category": "ai",
+   "imageUrl": "https://oss.sensetime.com/strapi/uploads/Sense_Nova_6_9_4c6f544c0b.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 812,
+   "title": "Proton Lumo Code：主打隐私的终端编程Agent，Windows能装",
+   "summary": "开源终端编程智能体，只在启动它的项目文件夹内读写，改文件跑命令前先问你；官方模型需付费Lumo套餐，也可接自己的API key。主人若想给DSH找个隐私向备胎可试，免费档别指望官方模型。",
+   "sourceName": "Proton官网",
+   "sourceUrl": "https://proton.me/lumo/code",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 813,
+   "title": "Claude Code 2.1.347发布：会拦住误删家目录的rm命令",
+   "summary": "12月14日更新，新增拦截危险删除命令、/desktop跳到桌面版等。主人主力是DSH，这条主要看Agent安全护栏的风向：自动执行前拦高危命令正在成标配。",
+   "sourceName": "Havoptic",
+   "sourceUrl": "https://www.havoptic.com/r/claude-code-2.1.347",
+   "category": "ai",
+   "imageUrl": "https://www.havoptic.com/images/infographics/claude-code-2.1.347-2026-12-14-1x1-display.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 814,
+   "title": "韩国今天起给全民免费AI智能体：电话短信电视都能用",
+   "summary": "12月15日上午10点上线，SK电讯、KT、Kakao三家用国产模型做，政府出资保免费到2030年，先公测到12月30日。主人用不上，但这是免费AI铺到普通人的样本，值得看它能不能真办事。",
+   "sourceName": "韩联社",
+   "sourceUrl": "https://en.yna.co.kr/view/AEN20261215001300320",
+   "category": "other",
+   "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121416980001300_P4.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 815,
+   "title": "vivo S70系列正式发布：3399元起国补2899元，12月18日开售",
+   "summary": "12月14日晚发布，标准版和旗舰版两款，8000mAh大电池是亮点之一，已开启预售。主人用X200 Ultra不用换机，这条主要看vivo中端机电池和国补价位，给家人选机时可参考。",
+   "sourceName": "新浪科技",
+   "sourceUrl": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-14/doc-inkecisi2301769.shtml",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/finance/transform/667/w400h267/20261214/a165-6e973bfbf30e51f3af1cf23f418535a3.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 816,
+   "title": "Windows 11十二月更新部分机器装不上，报0x800f081f暂无解法",
+   "summary": "微软12月14日确认在调查：装过10月预览更新KB5127936的机器，十二月安全更新KB5135566可能下载成功但安装失败。主人台式机若更新报错先别反复重试，等微软出修复再装。",
+   "sourceName": "Insys",
+   "sourceUrl": "https://www.insys.de/news/windows-11-dezember-update-kb5135566",
+   "category": "other",
+   "imageUrl": "https://www.insys.de/news/og/windows-11-dezember-update-kb5135566.png?v=3",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 817,
+   "title": "谷歌Play服务v26.49推送：安卓新增Gemini功能导览",
+   "summary": "12月14日的Google系统更新带来Gemini功能导览，Play商店把手表Tiles改名为Widgets，功能分批到达可能要等几周。主人Vivo上谷歌服务若更新了，可看看Gemini入口有没有变化。",
+   "sourceName": "9to5Google",
+   "sourceUrl": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
+   "category": "other",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 818,
+   "title": "金乡库内蒜12月4日继续偏弱：一般混级1.70-1.78元/斤，成交下滑二三分",
+   "summary": "中蒜通行情显示金乡货源供应略增、卖家随行售货部分主动让价，买家观望压价、走货量不大，好混级2.10-2.20元/斤。家里生意出货别指望短期反弹，刚需小批量是当前节奏。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7027",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 819,
+   "title": "冒险岛经典世界幸福村清单：每天30个雪球换10只圣诞袜",
+   "summary": "活动到2027年1月5日，10级以上可参加，首次进村要10个软软液体、10根树枝和1000金币，之后每次1000金币；每日雪球和两个每周任务是攒袜子的主线。想拿家具奖励的要算好天数，袜子过期作废。",
+   "sourceName": "MaplelandHub",
+   "sourceUrl": "https://maplelandhub.com/classic/en/guides/classic-happyville-2026",
+   "category": "other",
+   "imageUrl": "https://maplelandhub.com/og/classic-en.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 820,
+   "title": "油价12月15日仍在四个月低位：布伦特约84美元，沙特11月减产超10%",
+   "summary": "霍尔木兹五艘油轮起火、沙特大幅减产也没把油价拉起来，市场更担心2027年供应过剩。油价低位对物流和出行成本是好事，家里送货成本短期压力不大。",
+   "sourceName": "Reuters",
+   "sourceUrl": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 821,
+   "title": "日元12月15日上午在161.8附近，逼近162干预警戒线",
+   "summary": "东京市场美元兑日元升至161.87附近，美联储再加息预期压着日元，12月18日日本央行会议是关键。主人日区AI Pro是日元计费，日元弱时续费更便宜，但要防干预后急涨。",
+   "sourceName": "产经新闻",
+   "sourceUrl": "https://www.sankei.com/article/20261215-YW2XPI56B5LR7AXWDWDD4XLWZA/",
+   "category": "other",
+   "imageUrl": "https://www.sankei.com/resizer/v2/TH2T6XVGORBBPMBBRPYWODEJPY.jpg?auth=82e37ef8ac7788cc22009308a7d6f86b3dc4c1b2e0a54ea27854eac1997863c0&amp;quality=50&amp;focal=422%2C287&amp;width=1200&amp;height=675",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 822,
+   "title": "免费AI额度临期提醒：天翼10亿Token今天截止领，packet.ai明天转收费",
+   "summary": "12月14日核查的免费额度日报：天翼TeleAI领取窗口到12月15日，packet.ai三个模型全免到12月16日起按量计费，领了的记得关自动付费或删Key防扣费。想薅免费额度的今天是最后窗口。",
+   "sourceName": "涛哥AI工作站",
+   "sourceUrl": "https://www.tgjai.cn/article/free-ai-quota-20261214.html",
+   "category": "ai",
+   "imageUrl": "https://pic1.imgdb.cn/i/035EbjXwmffq6oyPc24Vt3.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 823,
+   "title": "OpenAI Skydive 上线：语音实时操控电脑，先上 macOS、Windows 版在路上",
+   "summary": "官方称响应比原 ChatGPT 电脑操控快 17 倍（Default 档），先向 macOS 版 Pro 用户推送，Windows 版随后。主人现在用不上，但这是桌面 Agent 形态的大变化，值得盯 Windows 版。",
+   "sourceName": "Techmeme（OpenAI 官方）",
+   "sourceUrl": "https://openai.com/index/meet-skydive/",
+   "category": "ai",
+   "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 824,
+   "title": "谷歌新 Gemini Agent 免费上线，Gemini Live 同步升级能挂机办任务",
+   "summary": "新 Agent 先在美加澳韩推送，含 Windows/安卓；Gemini Live 智能体能力则全球 70 多种语言免费推送，挂断后任务继续跑。主人的 AI Pro 账号可先试 Live 版。",
+   "sourceName": "Techmeme（Google 官方博客）",
+   "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "category": "ai",
+   "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 825,
+   "title": "Claude 能给安卓桌面做自定义小组件了，Pro 以上 Beta",
+   "summary": "一句话让 Claude 生成桌面小组件，可连已授权应用、15-60 分钟自动刷新，安卓上还能在组件里滚动和打字。需 Pro/Max/Ultra 且计入用量。",
+   "sourceName": "Techmeme（Claude 官方）",
+   "sourceUrl": "https://claude.com/resources/articles/make-widgets",
+   "category": "ai",
+   "imageUrl": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 826,
+   "title": "苹果国行 AI 随 iOS 27.3 正式上线",
+   "summary": "Apple Intelligence 终于在中国区 iPhone 上落地，随 iOS 27.3 推送。主人主力是 Vivo 用不上，但家里人用 iPhone 的可以升级看看。",
+   "sourceName": "Techmeme / NewsNow 微博热搜线索",
+   "sourceUrl": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+   "category": "other",
+   "imageUrl": "https://images.macrumors.com/t/6IhAN8cFSbUneI8wFqZDD6CVN8w=/1780x/article-new/2026/12/apple-intelligence-china.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 827,
+   "title": "DeepSeek V4.1-Flash-1214 上线：强化自动操控电脑，价格不变",
+   "summary": "网页端、App 与 API 已同步切到新版，API 仍用 deepseek-flash、价格不变；官方称可在 DeepSeek Harness 等框架里做长程电脑操作。DSH 里可直接试新版效果。",
+   "sourceName": "Hacker News（DeepSeek 官方文档）",
+   "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "category": "ai",
+   "imageUrl": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 828,
+   "title": "实测 GPT-6.3 Astra 做视频和 3D 建模：Simon Willison 称强得离谱",
+   "summary": "独立开发者实测新模型直接生成视频与 3D 场景的效果和翻车点。想知道这代模型多模态到底到哪一步，看这篇比看发布会实在。",
+   "sourceName": "Hacker News",
+   "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "category": "ai",
+   "imageUrl": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 829,
+   "title": "MiniMax M4 高速版上线：速度快 2-3 倍，API 价格翻倍",
+   "summary": "M4 Highspeed 输出超 200 token/秒，输入 1.60 美元、输出 6.20 美元每百万 token，仅按量付费、订阅套餐暂不含。跑 Agent 嫌慢时可按需切，日常没必要常开。",
+   "sourceName": "Readhub 线索（华尔街见闻）",
+   "sourceUrl": "https://wallstreetcn.com/articles/3788089",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 830,
+   "title": "消费税新规：买车买首饰征收环节后移，纯电车不受影响",
+   "summary": "财政部主管媒体称消费税部分品目征收环节后移、稳妥推进下划地方；专家解读纯电车不受影响、燃油车税负反而可能下降。近期考虑买车的可留意落地细则。",
+   "sourceName": "NewsNow（华尔街见闻）",
+   "sourceUrl": "https://wallstreetcn.com/articles/3788044",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 831,
+   "title": "芯片股领跌拖累美股，标普道指跌入调整区间、英伟达创年内新低",
+   "summary": "美股芯片板块大跌，美债走强、黄金下跌。手里有美股或 AI 相关仓位的注意波动，没仓位当国际动态看即可。",
+   "sourceName": "NewsNow（华尔街见闻）",
+   "sourceUrl": "https://wallstreetcn.com/articles/3788013",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 832,
+   "title": "Anthropic 调查近 50 万人：最不想让 AI 碰的是工作、友情和艺术",
+   "summary": "180 个国家 49 万份访谈里，工作与友情各 12%、艺术 10% 是最希望 AI 别改变的领域；贸易体力服务业对 AI 的正面经历明显多于创意行业。",
+   "sourceName": "今日热榜·36氪线索（腾讯新闻转载）",
+   "sourceUrl": "https://news.qq.com/rain/a/20261214A082G300",
+   "category": "ai",
+   "imageUrl": "https://inews.gtimg.com/news_ls/OHg0dHifquZ8m1IS3kOiIra32DhEQ_WEwbH67l65XjtTAAA_330330/0",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 833,
+   "title": "少数派浏览器扩展合集：又找到 7 款实用有趣的扩展",
+   "summary": "少数派新一期扩展推荐，适合在台式机浏览器上挑一两个装上试。装之前注意权限，别一口气全装。",
+   "sourceName": "今日热榜·少数派",
+   "sourceUrl": "https://sspai.com/post/120053",
+   "category": "other",
+   "imageUrl": "https://rssfile.sspai.com/2026/8/16/article/32a7bbb1-000e-d50f-a8f4-2c321e5c6f18.jpeg?imageMogr2/auto-orient/ignore-error/1",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 834,
+   "title": "一日一技：Windows 11 手动启用新版搜索和运行对话框",
+   "summary": "少数派教程，教在 Win11 上提前打开新版搜索与运行框。主人台式机可照着试，不喜欢能改回去。",
+   "sourceName": "今日热榜·少数派",
+   "sourceUrl": "https://sspai.com/post/119918",
+   "category": "other",
+   "imageUrl": "https://rssfile.sspai.com/2026/12/02/3c872366cf81e604cd8786d90e35fdd9.png?imageMogr2/auto-orient/ignore-error/1",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 835,
+   "title": "PixVerse V7 今日上线 Product Hunt：主打快速精准的 AI 视频生成",
+   "summary": "新一代视频模型强调电影感画面、原生音频和精准控制，网页端可直接试。免费额度与水印限制以站内为准，先小样试再决定要不要付费。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/pixverse",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 836,
+   "title": "Doc2Doodle：把 PDF/文档一键变成带配音的讲解视频",
+   "summary": "上传 PDF、DOCX 或 Notion 页面，选白板/动效等风格和配音语言，几分钟出 MP4，还能通过 MCP 在 Claude/ChatGPT 里调用。做产品说明或课程视频可试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/doc2doodle",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 837,
+   "title": "火狐 v162 新增启动即最大化参数，13 年前的用户请求终于落地",
+   "summary": "启动时加 --start-maximized 即可每次最大化窗口。用火狐的话改一下快捷方式参数就能用上。",
+   "sourceName": "蓝点网（Telegram 线索）",
+   "sourceUrl": "https://www.landian.news/archives/155827.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155827.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 838,
+   "title": "一键清理百度网盘塞进打开方式的智能看图/智能播放器",
+   "summary": "蓝点网脚本可删掉打开方式里的百度网盘菜单项并生成占位防复活。台式机装了百度网盘的可以清理一下，脚本来源先看原文说明。",
+   "sourceName": "蓝点网（Telegram 线索）",
+   "sourceUrl": "https://www.landian.news/download/155443.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155443-1.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 839,
+   "title": "Claude 状态页改按请求成功率统计，529 过载也会计入故障",
+   "summary": "Anthropic 状态页新口径能更及时反映容量不足类故障，但 429 限流不计入。以后 Claude 卡顿时先看这个页判断是官方问题还是自己额度问题。",
+   "sourceName": "蓝点网（Telegram 线索）",
+   "sourceUrl": "https://www.landian.news/archives/155825.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155825-1.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
+  },
+  {
+   "id": 840,
+   "title": "路由器常用的 Dropbear SSH 爆高危漏洞，反复连接可推测私钥",
+   "summary": "2026.95 版已修复；家里路由器或 NAS 开了 SSH 的检查版本，能升级尽快升级，不能升级就限制可信 IP 访问。",
+   "sourceName": "蓝点网（Telegram 线索）",
+   "sourceUrl": "https://www.landian.news/archives/155826.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/155826.png",
+   "publishedAt": "2026-12-15T02:06:00.126Z"
   }
  ]
 }
