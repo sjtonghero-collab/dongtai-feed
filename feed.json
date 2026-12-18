@@ -1,7 +1,397 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T02:06:29.237212Z",
+ "generatedAt": "2026-12-18T02:05:55.813788Z",
  "items": [
+  {
+   "id": 952,
+   "title": "金乡大蒜12月17日行情：供应仍偏多，买家刚需挑货限价，交易清淡",
+   "summary": "金乡产区待售货源略增、整体供应宽松，买家积极性不高，急售货源价格偏弱，市场平稳偏弱。家里备货/出货节奏可结合本地实际成交再定。",
+   "sourceName": "ChinaRichFarmer",
+   "sourceUrl": "https://www.chinarichfarmer.com/amp/Garlic-Price-at-Jinxian-Market-on-December-17-2026-id06284805.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 951,
+   "title": "冒险岛韩服 Selection 更新12月17日上线：等级上限升350，机械师重制联动守望先锋 D.Va",
+   "summary": "六年来首次升等级上限，新增300级地区 Ultimapolis、Burning 冲级至285和挑战者世界第5季。自由转职定在2027年1月21日，国服/国际服时间未同步公布。",
+   "sourceName": "Next2P",
+   "sourceUrl": "https://www.next2p.com/article/maplestory-winter-showcase-selection-level-350-cap-free-job-change-overwatch-collab.html",
+   "category": "other",
+   "imageUrl": "https://www.next2p.com/media/uploads/2026/12/1797134641924575186.webp",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 950,
+   "title": "肌酸试验：45-65岁人不运动也增约2.4磅瘦体重，但不全是新肌肉",
+   "summary": "Texas A&M 12周、64人试验，每天10克一水肌酸；运动加节食组增近3磅瘦体重并减脂。瘦体重含水分、样本小，结论是肌酸放大训练效果、不能替代训练。",
+   "sourceName": "ScienceDaily/Texas A&M",
+   "sourceUrl": "http://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "category": "other",
+   "imageUrl": "https://www.sciencedaily.com/images/1920/man-scooping-creatine-powder-sport-supplement.webp",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 949,
+   "title": "日本央行今日预计加息至1.5%，为1995年以来最高",
+   "summary": "路透称12月18日会议预计把政策利率从1.25%升至1.5%，日本11月核心通胀2.6%。日元与日区订阅价格值得留意，最终以日银决议和植田记者会为准。",
+   "sourceName": "The Straits Times/Reuters",
+   "sourceUrl": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes",
+   "category": "other",
+   "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/aa906e08f81cbddebb978b166208b7d9205b9e7482729f1769f5e19205aa33a7?t=og",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 948,
+   "title": "欧洲央行加息25基点至2.75%，英国央行意外维持4%不变",
+   "summary": "12月17日欧央行今年第三次加息应对能源通胀；英央行5比4按兵不动，暗示最快明年2月再加。欧元英镑资产和海外订阅成本都会受汇率牵动。",
+   "sourceName": "中央社 CNA",
+   "sourceUrl": "https://www.cna.com.tw/news/aopl/202612170365.aspx",
+   "category": "other",
+   "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261217/1024x682_wmkn_907813144143_0.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 947,
+   "title": "油轮遇袭升级推油价连涨：布伦特12月17日收89.66美元，涨4.04%",
+   "summary": "霍尔木兹及波斯湾单日多艘油轮遇袭，美炼厂起火叠加库存下降，WTI 收81.51美元。国内成品油下一调价窗口12月24日，以发改委公告为准。",
+   "sourceName": "新浪财经",
+   "sourceUrl": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepaht1303896.shtml",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/finance/crawl/259/w550h509/20261218/b141-e1f7d1260bd9e91c30534eb2e54a1a94.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 946,
+   "title": "实测 GPT-6.3 Astra 高档位还原微信马赛克文字：提醒打码不等于删干净",
+   "summary": "作者用 High 推理让模型量字体、建候选字库再重打码比对，还原了截图中数处文字并与原记录对上；压缩图、杂乱背景或大格马赛克则不一定成功。发敏感截图前别只靠马赛克。",
+   "sourceName": "龙虾AGI通用实验室",
+   "sourceUrl": "https://myagilab.com/articles/learn/2026-12-16-06bc4c.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 945,
+   "title": "编程 CLI 本周更新汇总：Codex 默认模型切 Astra，Claude Code 子代理上限升至64",
+   "summary": "Codex 0.178.0 对未设模型账号把新对话默认切到 GPT-6.3 Astra；Claude Code 2.1.349-352 提高并发子代理上限并删实验性 XAA 登录，Antigravity CLI 1.6.0 加 Agent View。",
+   "sourceName": "AI News CLI更新汇总",
+   "sourceUrl": "https://022740mix-spec.github.io/AI-News/a/cli-updates-2026-12-18/",
+   "category": "ai",
+   "imageUrl": "https://022740mix-spec.github.io/AI-News/og.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 944,
+   "title": "百度文心智能体平台12月31日停服，能力并入数字人平台百度一镜",
+   "summary": "12月16日公告：届时自建智能体、插件、工作流和知识库都无法访问，有收益需去百度交易平台提现。在该平台留过东西的要提前备份迁移。",
+   "sourceName": "钛媒体",
+   "sourceUrl": "https://www.tmtpost.com/8243750.html",
+   "category": "ai",
+   "imageUrl": "https://images.tmtpost.com/uploads/images/zhaopian/nuxtpic/change_logo3/og_image.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 943,
+   "title": "可灵 Kling 4.5 Preview：单次最长45秒，先480p样片再升1080p",
+   "summary": "12月14日发布，带对白、音乐和音效，新增样片模式降低试错成本，目前会员优先体验。适合想试短剧/短视频生成的人先看样片成本。",
+   "sourceName": "网易科技",
+   "sourceUrl": "https://www.163.com/tech/article/LE6HVSTP00099BK0.html",
+   "category": "ai",
+   "imageUrl": "https://static.ws.126.net/163/f2e/product/post_nodejs/static/logo.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 942,
+   "title": "谷歌 Gemini Agent 新增 Agent 页签：免费连 Gmail、日历和云盘办事",
+   "summary": "12月14日起先在美加澳韩免费推送，同一对话里做后台任务、晨间简报，发送消息和付款前需确认。主人日区账号可留意是否已出现入口，地区未开则还用不了。",
+   "sourceName": "KnowFlowHub（据谷歌官方博客）",
+   "sourceUrl": "https://www.knowflowhub.com/en/content/news/2026-12-15/google-gemini-agent-consumer-launch-2026-12-14",
+   "category": "ai",
+   "imageUrl": "https://www.knowflowhub.com/og/en/content/news/2026-12-15/google-gemini-agent-consumer-launch-2026-12-14.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 941,
+   "title": "Kimi K3 今晚20点下架 App 与 Kimi Code，首款 Flash 模型在路上",
+   "summary": "上线不到5个月的2.8万亿参数旗舰 K3 将于12月18日下架，官方提醒切到 K3.1 Pro，开放平台 API 暂未公告下线。Kimi 被曝准备更快更便宜的 Flash 模型。",
+   "sourceName": "新浪财经/Tech星球",
+   "sourceUrl": "https://cj.sina.com.cn/articles/view/2177386743/81c848f700101hc1k",
+   "category": "ai",
+   "imageUrl": "https://k.sinaimg.cn/n/sinakd20111/399/w1280h719/20261217/ae66-3327f7ebab28344ea2d118f64426f5d6.jpg/w700d1q75cms.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 940,
+   "title": "腾讯混元 Hy Image 3.5 正式版发布：2K 生图 0.20 元/张，可直出透明图",
+   "summary": "12月17日发布，支持文生图/图生图、最多5张参考图和连续编辑，新增透明生成、组图生成与视觉指代。已进元宝、WorkBuddy 等腾讯应用，API 按输出图收费。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/043/296.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 939,
+   "title": "DeepSeek 语音助手上线：四种音色、智能搜索开关，接安卓超级岛",
+   "summary": "DeepSeek新上语音助手，可陪聊、答疑、查信息、帮写帮分析，提供贝壳、白浪、海星、暗潮四种音色与智能搜索开关。安卓端接入荣耀灵动胶囊、小米超级岛等，iOS接灵动岛与实时活动。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/043/783.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 938,
+   "title": "Claude 新增 quick write 与实时翻译：任意应用里按住快捷键口述",
+   "summary": "Anthropic12月17日给Claude桌面版加quick write Beta，Mac/Windows/Linux上按住快捷键即可在几乎任何应用里口述或让Claude改写，免费计划也能用；手机端实时翻译Beta面向Pro以上，两人共用一台手机双向语音翻译。听写语言扩到60种、语音模式50种。",
+   "sourceName": "MacRumors",
+   "sourceUrl": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+   "category": "ai",
+   "imageUrl": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 937,
+   "title": "加拿大监控法 C-22 生效，VPN 服务商 Windscribe 宣布搬离加拿大",
+   "summary": "加拿大《合法访问法》12月16日生效，政府可命令服务商留存最长6个月用户元数据且不得告知用户。无日志VPN Windscribe宣布总部搬离加拿大，称用户不受影响，新址未公布。",
+   "sourceName": "Windscribe",
+   "sourceUrl": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "category": "other",
+   "imageUrl": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 936,
+   "title": "Mistral 5 Nano 与 Flash 开源权重预览发布：API 每百万输入 0.105 美元起",
+   "summary": "Mistral与英伟达联合预训练的Mistral 5 Nano（95B/激活约7B）与Flash（422B/激活24B）12月17日发布预览，均为1M上下文、支持图文输入，权重上Hugging Face。API价格Nano输入0.105美元、Flash 0.21美元每百万token，本地跑需数据中心级显卡，普通电脑别想。",
+   "sourceName": "Tech Past Week",
+   "sourceUrl": "https://techpastweek.com/blog/mistral-5-nano-flash-nemochonk-open-weights-nvidia",
+   "category": "ai",
+   "imageUrl": "https://techpastweek.com/covers/mistral-5-nano-flash-nemochonk-open-weights-nvidia.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 935,
+   "title": "Windows 11 搜索新面板预览：直接算数、换单位、连 VPN",
+   "summary": "Windows 11 Insider预览版26340.10280的新搜索面板可直接计算、转换单位，还能连接VPN、调整任务栏位置、以管理员身份打开终端。仍是实验通道功能，正式版时间未定。",
+   "sourceName": "Windows Forum",
+   "sourceUrl": "https://windowsforum.com/news/windows-11-tests-vpn-connections-and-calculator-actions-in-search.457296/",
+   "category": "other",
+   "imageUrl": "https://windowsforum.com/attachments/windowsforum-windows-11-tests-vpn-connections-and-calculator-actions-in-search-webp.196410/",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 934,
+   "title": "快手涉“幽灵外卖”被罚没 4.17 亿元，暂停新增外卖店铺 3 个月",
+   "summary": "市场监管总局通报：快手对3740家入网餐饮店铺未履行资质审查义务，被罚没4.17亿元并暂停新增网络餐饮店铺3个月，法定代表人与食品安全总监合计被罚327.29万元，涉案店铺已全部下架。",
+   "sourceName": "市场监管总局",
+   "sourceUrl": "https://www.samr.gov.cn/xw/zj/art/2026/art_fbfac4e540aa4fed8bb5c19195f1472f.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 933,
+   "title": "Sign in with Claude 上线 Beta：用 Claude 账号一键注册登录其他应用",
+   "summary": "Anthropic12月16日推出Sign in with Claude，Free到Ultra等计划可用，首批22个插件如Zapier、Vercel、WordPress.com已支持。只共享ID、邮箱与姓名，不共享对话与额度；提醒：账号若被封，关联登录也会受影响，建议事后在各站补设密码与2FA。",
+   "sourceName": "テクノエッジ",
+   "sourceUrl": "https://news.yahoo.co.jp/articles/3fbeaf1800ca9c15d5c88b261b5522f02bd3c4a3",
+   "category": "ai",
+   "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000011-technoed-000-2-view.jpg?exp=10800",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 932,
+   "title": "Gmail 保留第三方地址发信功能：谷歌撤回 2027 年 1 月停用计划",
+   "summary": "谷歌12月16日更新帮助文档，撤回原定2027年1月停用Gmail第三方地址“以其他地址发送”功能的计划，已配置用户不用改设置。但POP收信与Gmailify仍按计划在2027年1月结束。",
+   "sourceName": "TECH+",
+   "sourceUrl": "https://news.mynavi.jp/techplus/article/20261218-5563878/",
+   "category": "other",
+   "imageUrl": "https://news.mynavi.jp/techplus/article/20261218-5563878/ogp_images/ogp.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 931,
+   "title": "微软认输：经典版 Outlook 支持延到至少 2035 年，不再强推新版",
+   "summary": "微软12月16日通知把经典版Outlook支持从2029年延到至少2035年，并取消2027年3月自动迁移到新版Outlook的计划，用户可自行决定迁移时间。注意2035年口径目前明确的是Microsoft 365订阅版，一次性买断版未确认。",
+   "sourceName": "Office Watch",
+   "sourceUrl": "https://office-watch.com/2026/classic-outlook-support-2035/",
+   "category": "other",
+   "imageUrl": "https://office-watch.com/fredagg/uploads/2026/12/classic-outlook-support-2035.webp",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 930,
+   "title": "ZPLAYER：Zune HD 风格的 Spotify 播放器，支持 Windows、安卓与电视",
+   "summary": "Product Hunt今日产品：免费开源的Spotify播放器，大字体加全屏专辑墙界面，最新版加了Android TV扫码配对。需Spotify Premium和自备开发者Client ID，Windows安装包未签名会有SmartScreen提示。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/zplayer",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 929,
+   "title": "Caramel-2：免费开源的 1.1B 语音模型，能笑、能喘气、能停顿",
+   "summary": "Product Hunt今日产品：Cloudy发布的Caramel-2文本转语音模型，1.1B参数、两种英文音色加六种语气，可写入笑声与停顿。Apache 2.0开源免费，可在Apple Silicon的Mac上离线跑。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/caramel-2-3",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 928,
+   "title": "Vocci：把对话录音变成待办，一键发给 Claude 或 Codex 干活",
+   "summary": "Product Hunt今日产品：Vocci戒指与桌面App记录线下对话和线上会议，整理成待办后连同上下文直接发给Claude或Codex。桌面版Mac/Windows可免费开始用，不买戒指也能试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/vocci",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 927,
+   "title": "三星与英伟达合作：HDR10+ GAMING 明年上半年进 GeForce NOW 云游戏",
+   "summary": "三星宣布把HDR10+ GAMING与HDR10+自适应技术带到英伟达GeForce NOW，计划2027年上半年推出。这是云游戏平台首次支持HDR10+ GAMING，不接高性能PC也能在兼容电视上玩。",
+   "sourceName": "Samsung Newsroom",
+   "sourceUrl": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+   "category": "other",
+   "imageUrl": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/17160013/Samsung-TVs-and-Displays-HDR10-ADVANCED-NVIDIA-GeForce-NOW_Thumb932.jpg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 926,
+   "title": "iPhone 6s Plus 与 XS Max 列入停产名单：官方不再维修、不再供件",
+   "summary": "苹果12月17日把iPhone 6s Plus和XS Max列为停产产品，停售超7年后停止一切硬件服务，服务商也订不到部件。两款的较小机型6s与XS因销售周期更长仍属经典产品。",
+   "sourceName": "MacRumors",
+   "sourceUrl": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+   "category": "other",
+   "imageUrl": "https://images.macrumors.com/t/wjJKMr3Ji3VBYx6cRkHOmfs7plI=/1600x/article-new/2023/09/iPhone-XS-Max-Black-Background.jpeg",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 925,
+   "title": "iFixit 拆新 iPad mini（A20 Pro）：可维修性 5/10，标准十字螺丝好评",
+   "summary": "iFixit拆解显示新iPad mini内部结构与布局改进，易剥离泡棉胶加标准十字螺丝，约5分钟拆完，获5分。但仍须先拆屏幕才能碰内部组件，且无法先断电池再拆排线。",
+   "sourceName": "9to5Mac",
+   "sourceUrl": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+   "category": "other",
+   "imageUrl": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ipadmini-teardown.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 924,
+   "title": "一加 Turbo 7 系列发布：标准版 10000mAh 电池，国补到手 2251 元起",
+   "summary": "一加12月17日发布Turbo 7与Turbo 7 Pro，12月18日10点开售。标准版2649元起（国补2251.65元起），配独显芯片A4与10000mAh冰川电池；Pro版3699元起，搭第五代骁龙8与185Hz屏。",
+   "sourceName": "新浪科技",
+   "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemyvn0978706.shtml",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/spider20261217/416/w730h486/20261217/50bf-40bff1804a01981529cc31d9333aff7d.png",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 923,
+   "title": "欧盟罚 TikTok 19.1 亿欧元创纪录：责令关掉无限滚动等成瘾设计",
+   "summary": "欧盟委员会12月17日以成瘾性设计危害未成年人为由重罚TikTok，为《数字服务法》迄今最高罚款。TikTok须在2027年5月底前提交整改计划，包括停用无限滚动、加屏幕休息、夜间限制未成年使用，并表示将上诉。",
+   "sourceName": "Al Jazeera",
+   "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+   "category": "other",
+   "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23d77ec7-1797511038.jpg?resize=1920%2C1440",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 922,
+   "title": "wesmar/wsa-next：微软停更的 WSA 被续命，Windows 上跑 Android 15 带 Play",
+   "summary": "总星 2,215，7天/当日增长未核实，最近更新 2026-12-17。免费 MIT：把 WSA 的安卓系统换成 Android 15+新内核，带 Google Play，一键安装，安卓 App 以普通 Windows 窗口运行。可试：主人 Windows 台式机能直接装来跑安卓 App；要开虚拟机平台、首次启动慢，Play 需按提示注册设备，别拿主力账号乱试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/wesmar/wsa-next",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/28e180f7b8c55176d8a03d1f44eb9c3fddc3d4c97a688546e7b10b8c3637f678/wesmar/wsa-next",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 921,
+   "title": "dotnetdreamer/open-android-dex：免 root 把安卓手机变成桌面，Vivo 也能试",
+   "summary": "总星 431，7天/当日增长未核实，最近更新 2026-12-16。免费开源、无账号无订阅免 root：手机插 Windows 电脑就开出带任务栏的桌面，App 各开一窗，也能只在手机上装启动器用。可试：主人 Vivo X200 Ultra+Windows 台式机正好对口；需开 USB 调试，窗口效果看机型对自由窗口的支持。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/dotnetdreamer/open-android-dex",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/8eebf19d06594dcfbcc886b51e12298a51948536bf011a8eccfc3924aab65286/dotnetdreamer/open-android-dex",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 920,
+   "title": "green-dalii/dsh-plugin-dev-skill：教 Agent 按官方规范写 DSH 插件的技能",
+   "summary": "总星 11，7天/当日增长未核实，最近更新 2026-12-17。星数很小但对口：32 份参考文档覆盖 defineTool、服务、事件、打包与版本迁移，配合 DSH Creator 模式用，一句话就能让 Agent 自己装。适合：主人常让 DSH 写插件/技能，免费装上能少猜 API；星少属小众新项目，先小范围试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/green-dalii/dsh-plugin-dev-skill",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e0064a3f75babd89a193a3d32219020cae4671eb2bfee70cda872ed9d1b84062/green-dalii/dsh-plugin-dev-skill",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 919,
+   "title": "kanghelyu/dsh-deepseek-flow：Markdown 为准的 DSH 可视化工作流编辑器",
+   "summary": "总星 112，7天/当日增长未核实，最近更新 2026-12-17。把 WORKFLOW.md/STEP.md 变成 DSH 里可编辑的流程图，画布与 Markdown 双向同步，工作流本身就是可调用的 DSF Skill。可试：与 workflow-lite 二选一对比即可，免费 MIT；注意作者警告不要从 npm 装旧版，要从 GitHub 源装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/kanghelyu/dsh-deepseek-flow",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/95e788ca4215da368fb1ebaf45181726a9fbea23db26f79033117326053ee149/kanghelyu/dsh-deepseek-flow",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 918,
+   "title": "xiaoso456/dsh-workflow-lite：把 DSH 流程画成画布，跑顺了导出成 Skill",
+   "summary": "总星 342，7天/当日增长未核实，最近更新 2026-12-17。DSH 软工作流插件：画布设计步骤/分支/循环，编译成计划提示词由模型执行，可定时触发、导出成 skill，中文文档全。适合：正对主人 DSH 主力与自动化需求，桌面端插件市场直接装、免费；作者明说实验阶段，别把离不开的自动化压在触发器上。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/xiaoso456/dsh-workflow-lite",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/681afd27559657f5fe616e2cfcaaa15202ceaf85478a682fac24b97b1995c269/xiaoso456/dsh-workflow-lite",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 917,
+   "title": "ardia-browser/ardia：Arc 式侧边栏 Chromium 浏览器，内置 uBlock 与 Agent CLI",
+   "summary": "总星 4,655，12-17 热榜当日 +166，最近更新未核实到具体日期（仓库活跃、514 个 release）。免费开源 Chromium，Arc 侧边栏+分屏+完整 uBlock Origin，有 Windows 与 Android 版，还带给自己 Agent 用的 CLI。可试：Windows 台式机和 Vivo 都能装，免费；但版本才 0.2.51，先当副浏览器别立刻换主力。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ardia-browser/ardia",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1274703665/e082efa3-78ce-41be-8de1-2b70919d4522",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 916,
+   "title": "MemPalace/mempalace：本地优先的 AI 记忆系统，带 DSH 插件目录",
+   "summary": "总星 60,988，7天/当日增长未核实，最近更新 2026-12-16。对话原文存本地、语义检索不做摘要，免费 MIT，仓库含 .dsh-plugin 与 MCP。可试：与主人 OpenViking 记忆层定位重叠，只值得当对照参考；首次需下约80MB embedding 模型，不是本地大模型，但别在台式机重复搭一套。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/MemPalace/mempalace",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/33021a68d0cd1a5257621e494b8eca55e3951539566a31bbdbff4cb60fa8b92a/MemPalace/mempalace",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 915,
+   "title": "nexu-io/opentv：210+ 短剧模板的开源 AI 短剧工作台，支持 DSH",
+   "summary": "总星 1,069，2026-12-14 新建、4 天涨到千星，近24小时约+309（第三方估算），最近更新 2026-12-18。本地优先的短剧/漫剧制作台，210+ 可一键改的模板，能接 DSH/Codex 等 22 个本地 Agent，有 Windows 桌面版。适合：主人看短剧又在做头条内容，免费开源可试；但生成模型多为 BYOK 付费，先看模板别急着充钱。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/nexu-io/opentv",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1496612577/7358644b-58dd-4763-b1b6-95ed4abf6460",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
+  {
+   "id": 914,
+   "title": "google-gemini/gemini-skills：Google 官方 Gemini API 技能包，Antigravity 自带",
+   "summary": "总星 6,002，当日 +265（github.day 12-18 榜），最近更新 2026-12-17。官方技能覆盖 Gemini API/SDK、生图、TTS、视频与 Live 接口，README 称装上后生成正确 API 代码率明显提升。适合：主人有日区 AI Pro 且桌面走 Antigravity/Gemini，免费装进 DSH/Codex 都能少踩过时 API 的坑。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/google-gemini/gemini-skills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/b4648c4d958163118302d3d75ccf96a672f199a9e9bc6127df012cab08e19c69/google-gemini/gemini-skills",
+   "publishedAt": "2026-12-18T02:04:34.502Z"
+  },
   {
    "id": 913,
    "title": "手机扫码管库存的免费工具：QR 标签加对账快照，可连 AI 助手",
@@ -199,7 +589,7 @@
    "sourceName": "New York Post",
    "sourceUrl": "https://nypost.com/2026/12/16/us-news/china-claims-trump-will-give-beijing-more-computer-chips-amid-export-crackdown/",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/12/2309956909-e1797463439371.jpg?quality=75&strip=all&w=1024",
    "publishedAt": "2026-12-17T02:05:09.379Z"
   },
   {
@@ -6059,7 +6449,7 @@
    "sourceName": "CNN",
    "sourceUrl": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic?cid=external-feeds_iluminar_meta",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2287379479.jpg?c=16x9&q=w_800,c_fill",
    "publishedAt": "2026-11-30T02:05:41.566Z"
   },
   {
