@@ -1,7 +1,347 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T02:05:55.813788Z",
+ "generatedAt": "2026-12-19T02:07:33.582926Z",
  "items": [
+  {
+   "id": 986,
+   "title": "冒险岛经典世界 v3.1.0 补丁：牧师治疗仍未加强，组队任务多处修复",
+   "summary": "12 月 17 日经典世界补丁修复 Forgotten Hollow 组队任务等问题，但社区期待的牧师 Heal 加强仍未出现。主人若回坑经典世界，组队前先看这版改动再定职业。",
+   "sourceName": "MelechGachaGaming Instagram",
+   "sourceUrl": "https://www.instagram.com/reel/DhGeXGVuXCs/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 985,
+   "title": "新研究：哑铃飞鸟与哑铃卧推的胸肌增肌效果相近",
+   "summary": "创作者介绍 2026 年 11 月《力量与体能研究杂志》研究，称哑铃飞鸟与哑铃卧推带来的胸大肌肥大相近；样本细节未核实。主人胸日可把飞鸟当正经增肌动作排量，不必只当收尾泵感。",
+   "sourceName": "Dan the Hypertrophy Man Instagram",
+   "sourceUrl": "https://www.instagram.com/reel/DhHG9XdNMqU/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 984,
+   "title": "肌肥大综述：高机械张力是目前最站得住的增肌信号",
+   "summary": "Menno Henselmans 解读 2025 年《美国生理学杂志》综述，称高机械张力是唯一较可能的主要增肌机制。主人练肌肥大时，优先保证目标肌群在足够负荷下接近力竭，而非堆花哨泵感技巧。",
+   "sourceName": "Menno Henselmans Instagram",
+   "sourceUrl": "https://www.instagram.com/p/DhD5RPQnzkl/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 983,
+   "title": "英国税务局被黑 850 万人数据被盗却没通知：监管机构公开谴责",
+   "summary": "The Record 称英国数据监管机构谴责 HMRC 未修补 2017 年已披露的 Oracle WebLogic 漏洞，导致 850 万人数据被盗且未通知当事人。主人有英国号码与相关账户，警惕冒充英国机构的钓鱼短信邮件。",
+   "sourceName": "The Record",
+   "sourceUrl": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "category": "other",
+   "imageUrl": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 982,
+   "title": "北海道以东 7.1 级地震：日俄均有震感，海啸威胁曾发布",
+   "summary": "USA TODAY 称 12 月 18 日北海道附近发生 7.1 级地震，俄罗斯与日本均感到摇晃，当局一度发布海啸威胁。近期去日本旅行或买日区服务前可留意余震与交通消息。",
+   "sourceName": "USA TODAY Threads",
+   "sourceUrl": "https://www.threads.com/@usatoday/post/DhGPafOlJgM",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 981,
+   "title": "日本央行确认加息至 1.5%：7 比 2 通过，31 年最高",
+   "summary": "路透报道日本央行已批准把政策利率升至 1.5%，为 31 年高位并暗示后续可能再加息，这是昨天预期落地的确认。主人日区订阅以日元计价，留意日元汇率对每月扣款的影响。",
+   "sourceName": "Reuters Japan Threads",
+   "sourceUrl": "https://www.threads.com/@reutersjapan/post/DhE7lcnjtbw",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 980,
+   "title": "谷歌搜索未登录只能看前 3 页：第 4 页起要登录",
+   "summary": "谷歌 12 月 16 日起对部分未登录用户限制搜索翻页，前 3 页后要求登录，意在打击 AI 爬虫抓取。主人查资料时登录主号即可，自动化抓取工具则可能受影响。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156145.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 979,
+   "title": "Claude 误封正常账号获员工承认：申诉别重注册新号",
+   "summary": "蓝点网称 Anthropic 员工承认近期加强治理滥用时误封部分正常账号，建议用被封账号申诉、不要新注册；有付费用户靠发帖才获解封或退款。主人 Claude 账号本就敏感，这条说明近期更别折腾新号与同环境切换。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156138.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 978,
+   "title": "Scape Mail：Windows 也能用的 Gmail/Outlook 客户端，免费版够收发",
+   "summary": "少数派派评介绍 Scape 支持 Windows/macOS/iOS，多 Gmail/Outlook 账户合一、AI 分类与结合上下文起草回复，免费版可满足基本收发。主人多 Gmail 号可装 Windows 版试，AI 功能 Plus 20 美元/月不必急着买。",
+   "sourceName": "少数派",
+   "sourceUrl": "https://sspai.com/post/120675",
+   "category": "ai",
+   "imageUrl": "https://rssfile.sspai.com/2026/10/12/article/1926b815-450d-537e-9104-5dc718a79dff.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 977,
+   "title": "Perplexity 宣布变身编程智能体：官方预告片已发",
+   "summary": "Perplexity 官方账号发布其编程智能体能力预告，主打在编辑器里直接改代码；具体额度与可用范围未核实。主人可先看是否给免费档开放，再决定要不要拿来补 DSH 之外的查资料改代码。",
+   "sourceName": "Perplexity Instagram",
+   "sourceUrl": "https://www.instagram.com/reel/DhDxhDPSvQR/",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 976,
+   "title": "GPT-Live-1.2 发布：能边听边说边看，安卓可共享屏幕问 ChatGPT",
+   "summary": "OpenAI 新语音模型支持全双工视频与手机屏幕共享，Plus 以上为默认语音模型，免费档用 Quip 版。主人 Vivo 安卓可试共享屏幕让它逐步指导设置，实时视频则需付费档。",
+   "sourceName": "OpenAI 官方",
+   "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "category": "ai",
+   "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 975,
+   "title": "Gemini Helium 正式发布：成 Gemini App 默认日常模型，Antigravity 同步上线",
+   "summary": "谷歌称 Helium 默认思考档追平 Hydrogen 最高智能、输出 token 少 40% 以上，API 输入 1.50 美元/百万 token，并已进 Gemini App、AI Studio 与 Antigravity。主人有日区 AI Pro，可直接在 Antigravity/Gemini 里试它做子代理快活。",
+   "sourceName": "Google 官方博客",
+   "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "category": "ai",
+   "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 974,
+   "title": "Nabbra：用现有手机和耳机给听力下降的人把人声变清楚",
+   "summary": "Product Hunt今日产品，安卓/iPhone/Chrome可用，先做听力测试再按听力曲线调音，通话、电视、嘈杂场合人声更清楚。不是医疗器械、不替代助听器，家里长辈听不清时可免费试试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/nabbra",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 973,
+   "title": "Vaultite：免费开源的AI共写知识库，就是一堆本地Markdown文件",
+   "summary": "Product Hunt今日产品，Apache 2.0免费、无需账号，笔记/日记/人物/看板都是本地Markdown，Obsidian库可直接打开，还能连Claude/ChatGPT读写。主人记忆层已有OpenViking，这个当本地可读备份思路看看。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/vaultite",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 972,
+   "title": "MAO：把Claude Code、Codex、Gemini摆一张画布上组队干活",
+   "summary": "Product Hunt今日产品，Win/Mac/Linux原生桌面应用，各Agent用自己已有登录并排跑、连线交接，git worktree隔离互不踩改动。7天免费试用免绑卡，之后20美元买断，和主人多Agent遥控的玩法对路。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 971,
+   "title": "ulpaso：AI写歌还能逐轨改，八声部合唱不用注册就能试",
+   "summary": "Product Hunt今日产品，浏览器里描述一首歌或打开录音后可单独听贝斯、把某两小节鼓声调小、自己弹钢琴轨。合唱和钢琴功能免注册可玩，适合随手玩玩不花钱。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/ulpaso-2",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 970,
+   "title": "Hintora：跟能看见你屏幕的AI视频通话，它一步步指给你点哪",
+   "summary": "Product Hunt今日产品，Mac/Windows免费试用，AI在屏幕上以视频通话形式看你操作、高亮点击位置并用步骤板讲解，号称兼容2000+应用。学新软件时比翻教程直观，隐私条款自己先瞄一眼。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/hintora",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 969,
+   "title": "Inflow AI：任意输入框按一个键，AI带着你的工作上下文帮你写回复",
+   "summary": "Product Hunt今日产品，支持Mac与Windows 11，记忆存在本机、按一个键在任何文本框生成带人名日期细节的回复，还能经MCP把上下文给Claude/ChatGPT。各档7天免费试用，先试再决定付不付。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/meridian-16",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 968,
+   "title": "免费VMware Workstation Pro 26H2发布：修USB-C蓝屏等一堆问题",
+   "summary": "博通免费虚拟机26H2新增支持Win11 26H2与Fedora 45，修复Win版连USB-C/雷电设备蓝屏，并修3个安全漏洞。台式机若装了VMware可覆盖升级，没有需求不用凑热闹。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/download/156292.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 967,
+   "title": "Claude也能快捷登录第三方了，但封号连带风险先想清楚",
+   "summary": "Sign in with Claude面向含免费用户的所有账号开放，网站申请接入后可一键登录。风险是Claude账号一旦被封、第三方也可能登不进去，真要用记得事后在各站补设密码/2FA/通行密钥。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156146.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 966,
+   "title": "OpenCode桌面版甩掉Electron用Rust重构：Win版界面内存最低约40MB",
+   "summary": "开源AI编程工具OpenCode 2.6.0桌面版改用Rust+Rune，不再内置Chromium，官方称首次绘制等特性最高快100倍（别当整机100倍）。Windows可直接下新版试，旧图形插件可能要适配。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156158.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 965,
+   "title": "明年每20台新手机就有1台用回收内存：低价机先中招",
+   "summary": "Counterpoint预计2027年超5000万台新手机用翻新存储芯片，占出货约4.9%，主要在入门低价机的LPDDR4/eMMC/UFS上，能省40%-60%成本但寿命和批次质量参差。给家人买低价机时更要看品牌和保修。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156148.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 964,
+   "title": "1Password攻击报告：保险库和主密码没被偷，但要防冒充钓鱼邮件",
+   "summary": "攻击者冒充招聘钓鱼工程师、偷GitHub令牌把恶意代码推进生产，泄露的是姓名邮箱等账号资料，保险库/主密码/安全密钥未泄露、不用改密码。主人正用1Password，近期对冒充官方的邮件多留个心。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156155.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 963,
+   "title": "微信零点击漏洞已修复：陌生人发好友申请就能触发，记得升最新版",
+   "summary": "公民实验室披露以色列间谍软件商利用微信服务端2个+安卓版4个漏洞，不用点链接、不用同意好友申请即可运行恶意代码。腾讯10月已阻断、安卓版8.0.80起修复，Vivo上微信保持最新即可。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156153.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 962,
+   "title": "Win11十二月更新装到99%失败？微软：先等自动修复，别急着重装",
+   "summary": "部分Win11 24H2/25H2/26H2装KB5135566时报0x800f081f，微软已推自动缓解并在做永久修复。台式机若中招可先暂停更新等修复，真要走恢复重装务必先备份。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156152.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 961,
+   "title": "苹果收紧大陆账号换区：转入国区后90天不能再换，多账号切换不受影响",
+   "summary": "外区账号转入中国大陆须绑+86号码验证，转入后90天内不得再次换区；2027年1月21日起国区转出后也要等90天才能转回。主人那种多区账号在App Store里切换下载不受影响，别手贱改账号地区。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156151.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 960,
+   "title": "tweak-for-me/impulse：Windows 游戏修改器轻量客户端，手机也能遥控",
+   "summary": "总星 1,271（原仓库实查）；github.day 12-18 新项目榜 1,229 星，7天增长未核实。下载 Impulse.zip 解压即用，整合 Wand 修改器与 Cheat Engine 表，热键/悬浮窗/手机扫码控制。可试：主人 Windows 台式机单机游戏能直接试，冒险岛等网游别用以免封号。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/tweak-for-me/impulse",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1465579986/43a78dd8-3721-4640-975b-e134ca7d236e",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 959,
+   "title": "azakhary/humanoit：浏览器里捏 3D 角色，脸型发型服装动画一站式",
+   "summary": "总星 2,249（原仓库实查，12-15 新建）；github.day 12-18 新项目榜 1,716 星，7天增长未核实。桌面 Chrome/Edge 打开编辑器，本地 Companion 准备文件，可导出 GLB/OBJ/PNG，无需 AI 账号。可试：主人台式机浏览器就能玩捏人做头像/短剧角色，首次下载约186MB、硬盘紧先想好。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/azakhary/humanoit",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/6e6f07763dc097cb6e9ec563a072fbc5ce421a7987a0429d1e4477f9d4a16860/azakhary/humanoit",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 958,
+   "title": "LewisOrton/tailremote：0.5MB 远程桌面，浏览器打开就能控 Windows",
+   "summary": "总星 11,156（原仓库实查）；github.day 当日 +958，近7天约 +10,492。Windows 主机端仅0.49MB，手机/浏览器扫码连接，支持局域网模式也支持 Tailscale。不适合（暂）：主人已放弃 Tailscale 且手机 VPN 只给 Clash，局域网内可试、异地别为它重装通道。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/LewisOrton/tailremote",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/950f619e0e3aa47b7a3d36091102c0d76077fbcd02c6cf997c8106dd14606b88/LewisOrton/tailremote",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 957,
+   "title": "wrong-nebula/sculta：1.2MB 的 Agent 3D 建模引擎，免装 Blender",
+   "summary": "总星 32,338（原仓库实查，12-14 后仍更新）；github.day 当日 +996，近7天约 +13,819。纯 Rust 小体积 CLI/MCP/Skill，npx 零安装生成 GLB/STL/STEP 并渲染预览图。可试：主人台式机让 DSH 调它做包装/设备示意模型很轻，但偏专业、日常用不上就别装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/wrong-nebula/sculta",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/521e0dab59643eddd6ed8fef26f89e7f7b6b6fb78449f39435b0b29d778a023b/wrong-nebula/sculta",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 956,
+   "title": "cbingb666/115master：115网盘增强脚本，原画播放+字幕+MCP管文件",
+   "summary": "总星 1,097（原仓库实查，持续更新）；github.day 12-18 新项目榜 1,083 星，7天增长未核实。Chrome+脚本猫/油猴安装，内置播放器、封面预览、批量管理，另装 MCP 可让 AI 管离线任务。可试：主人 Windows 浏览器今天就能装，前提是有115网盘在用，没有就跳过。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/cbingb666/115master",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/921857502/005c64a6-c38a-453f-a955-58e5b966ab4c",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 955,
+   "title": "PopostAI/popost：贴链接复刻爆款视频/图文，明确支持 DSH",
+   "summary": "总星 4,825（原仓库实查）；github.day 12-18 新项目榜 3,794 星，7天/当日增长未核实。把抖音/小红书/B站等链接变成可编辑工程，200+模板，README 明说支持 DSH/WorkBuddy，本地免费跑（模型服务另计）。适合：主人做头条内容、台式机 DSH 直接装技能试复刻，避开照搬他人素材商用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/PopostAI/popost",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/08560b92785f748da5a493a8a7da75a4bc474d17c0285151c4e5abf9c2b8e836/PopostAI/popost",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 954,
+   "title": "fastrepl/anarlog：本地优先 AI 会议笔记，不派机器人进会议",
+   "summary": "总星 10,588（原仓库实查）；HotRepo 日榜第12、github.day Trending +24，7天增长未核实。录设备音频本地转写，笔记存本地 SQLite，可自带 API key，Windows 版为 Beta。可试：主人台式机能装、免费本地优先合偏好，但会议场景不多，Windows 仍 Beta 别当主力。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/fastrepl/anarlog",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
+  {
+   "id": 953,
+   "title": "Leonxlnx/cinetic：让编码 Agent 用代码做电影级发布片和动态设计",
+   "summary": "总星 4,082（原仓库实查，2026-12-16 后仍在更新）；github.day 当日增长 +993、Trending +677，近7天约 +2,208。给 Agent 一句简报，它写脚本、做动画、配乐并导出可编辑影片与源码，技能可一键装进编码 Agent。可试：主人 Windows 台式机主力 DSH 能装技能做头条/产品短片，本地渲染需 Python+FFmpeg，先小片试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Leonxlnx/cinetic",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e570cf2f041cca37378991b61ffc4d95d9505414f592cf6acf241ff326d4e1c7/Leonxlnx/cinetic",
+   "publishedAt": "2026-12-19T02:06:08.775Z"
+  },
   {
    "id": 952,
    "title": "金乡大蒜12月17日行情：供应仍偏多，买家刚需挑货限价，交易清淡",
