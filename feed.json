@@ -1,7 +1,437 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T02:07:33.582926Z",
+ "generatedAt": "2026-12-20T02:16:24.125316Z",
  "items": [
+  {
+   "id": 1029,
+   "title": "微信整治账号名称：冒充官方、夹带违规信息的名称将被封号",
+   "summary": "微信12月18日公告从严处置名称冒充、身份伪装账号，今年已处置98052个、关闭2950个。主人做头条和家族生意账号命名别蹭官方和媒体字样。",
+   "sourceName": "中华网",
+   "sourceUrl": "https://news.china.com/socialgd/10000169/20261219/50063758.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1028,
+   "title": "ChatY2K发布：知识停在1999年的复古AI聊天机器人",
+   "summary": "200亿参数模型只用2000年前文本训练，对21世纪一无所知，演示站可直接打开玩，权重将开放。主人可当个乐子试试，也能测AI预测能力。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/044/638.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1027,
+   "title": "土耳其发生5.5级地震，已展开大规模搜救",
+   "summary": "12月20日05时36分土耳其凡省发生5.5级地震，震源深度10千米，已有17次余震。近期去土耳其方向出行需留意。",
+   "sourceName": "华尔街见闻",
+   "sourceUrl": "https://wallstreetcn.com/livenews/3218024",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1026,
+   "title": "机构：中国AI核心产业规模2027年将达2.1万亿元",
+   "summary": "赛迪顾问研判2027年办公助手、AI Coding加快从给答案走向交付结果，存储产业规模迈向6400亿元。主人做个人Agent和家族生意数字化正赶上这波。",
+   "sourceName": "金十数据",
+   "sourceUrl": "https://flash.jin10.com/detail/20261220094536680800",
+   "category": "ai",
+   "imageUrl": "https://cdn.jin10.com/assets/img/commons/logo_v3_s.jpg",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1025,
+   "title": "美股三大指数涨超1%，Anthropic涨近13%市值首破2万亿美元",
+   "summary": "12月18日美股收涨，Anthropic报155.07美元创IPO以来新高，下周纳入纳指100。主人关注的Claude母公司估值再上台阶。",
+   "sourceName": "财联社",
+   "sourceUrl": "https://www.cls.cn/detail/2566695",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1024,
+   "title": "OpenAI用AI给Kimi、DeepSeek提速：DeepSeek解码最高快116%",
+   "summary": "OpenAI模型在Etched芯片上28小时写出Kimi K3计算内核，DeepSeek-V3.1高并发解码提升116%。国产模型以后可能更快更便宜，主人日常调用能受益。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/044/481.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1023,
+   "title": "民航局：非必要不带充电宝乘机，旧3C充电宝新规生效前仍可带",
+   "summary": "充电宝新国标过渡期未定，现行安检不变：3C标识清晰、非召回批次仍可随身携带，机上全程不得使用。主人出行前自查充电宝标识，别托运。",
+   "sourceName": "澎湃新闻",
+   "sourceUrl": "https://www.163.com/dy/article/LE9S83A60514R9P4.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1022,
+   "title": "OpenAI首份公益报告：周活超12亿，今年两次暂停前沿模型训练",
+   "summary": "报告披露每周超12亿人用OpenAI产品、九成以上免费，同时两次暂停前沿训练并扣留GPT-6.1 Astra。主人用ChatGPT/Codex的节奏可能受这种放缓影响。",
+   "sourceName": "36氪",
+   "sourceUrl": "https://www.36kr.com/p/4118368645189897",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1021,
+   "title": "iOS 27.3：国行Apple智能落地，Fitness+新增4周力量训练计划",
+   "summary": "国行首批有写作工具、通知摘要、照片消除等，Siri靠千问答题；Fitness+可按器材和训练历史生成4周渐进力量计划。主人主力是安卓，看看国行AI进度即可。",
+   "sourceName": "少数派",
+   "sourceUrl": "https://sspai.com/post/120587",
+   "category": "ai",
+   "imageUrl": "https://rssfile.sspai.com/2026/12/15/article/27e1e535-8ac8-b642-a763-4f022f069c17.png?imageMogr2/auto-orient/ignore-error/1",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1020,
+   "title": "Vercel Token Pass：5美元/月可用GLM 5.3、DeepSeek V4.1 Flash等模型",
+   "summary": "5美元档共享额度最高约合100美元用量（GLM 5.3计100、DeepSeek V4.1 Flash计50、Kimi K3计25），有5小时窗口上限，20美元档无窗口限制。Hobby个人账号可订，主人可拿来喂编程Agent比价。",
+   "sourceName": "Vercel",
+   "sourceUrl": "https://vercel.com/docs/ai-gateway/token-pass",
+   "category": "ai",
+   "imageUrl": "https://vercel.com/api/docs-og?title=Vercel%20Token%20Pass&format=docs&sig=1de6d5cdd286c2eb7b39961230d3f6b67aa08bc5f20b719634166f05a46ad359&category=Build%20AI%20apps",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1019,
+   "title": "Immich 3.4.3安全更新：上传特制照片可能触发远程代码执行",
+   "summary": "自托管相册Immich修复ExifTool漏洞，允许他人上传的实例风险更高，建议尽快升3.4.3并先备份。主人若在NAS或云服务器上跑Immich，记得升级。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156149.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156149.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1018,
+   "title": "欧盟接受速卖通整改方案，此前罚款5.5亿欧元",
+   "summary": "速卖通须在2027年9月4日前加强违法商品识别、商家处罚和品牌核验，并接受独立审计。主人海淘时假货和违规商品的审核会更严。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156150.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156150.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1017,
+   "title": "服务器DDR5内存较高点跌38%，但台式机内存几乎没降",
+   "summary": "32GB服务器内存现货从约2200美元跌到1300多美元，消费级DDR5同期仅跌0.14%，64GB套装仍约5400元。主人台式机近期别指望内存降价，等消费级真跌再说。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156154.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156154.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1016,
+   "title": "博客园给GEO黑产发170万篇软文污染AI搜索，被罚100万元",
+   "summary": "博客园收500万元批量发虚假软文投喂AI语料，被责令停付费发帖、清理软文并罚款100万元。主人用AI搜索查资料时，博客园这类高权重站的结果也要多留个心眼。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156159.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156159.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1015,
+   "title": "88.com完美邮箱1月18日停服：曾宣传终身享用，记得提前导出换绑",
+   "summary": "完美邮箱2027年1月18日24时停运，停服后无法登录、收验证码和找回密码，靓号退款补偿未明确。主人若有账号绑这个邮箱，要提前逐个换绑，别等停服。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156160.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156160.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1014,
+   "title": "Signal桌面版删聊天后仍留联系人信息：加密未破但元数据残留",
+   "summary": "干净设备测试发现，删除Signal桌面版对话后，本地数据库仍保留对方资料名、备注、账号标识与加密记录，但没有剩余消息记录。主人若在Windows上用Signal，删聊天不等于彻底清除联系人痕迹，这点要知道。",
+   "sourceName": "DevPlace / RESIDENT.NGO",
+   "sourceUrl": "https://devplace.net/news/b5e37dc9dd27-signal-desktop-retains-contact-info-after-you-delete-a-chat",
+   "category": "other",
+   "imageUrl": "https://resident.ngo/lab/wp-content/uploads/2026/10/what-signal-desktop-keeps-after-you-delete-a-chat-1024x437.jpg",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1013,
+   "title": "HN用户控诉LinkedIn Premium诱导付费：付费后请求列表消失",
+   "summary": "用户称LinkedIn用服务请求通知诱导开通Premium，付费后列表却变空，客服为AI且拒绝转人工，最后靠信用卡拒付才获退款承诺，评论区对是否构成欺诈有争议。主人以后遇到付费解锁类订阅，先截图留证、别急着付款。",
+   "sourceName": "Hacker News / Zeli",
+   "sourceUrl": "https://zeli.app/story/50968901",
+   "category": "x",
+   "imageUrl": "https://zeli.app/favicon.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1012,
+   "title": "肌酸不运动也增肌？批评指出样本仅13人且DXA分不清水分",
+   "summary": "针对此前肌酸试验的批评称，不运动组每组仅13人，DXA把肌酸带入细胞的水分也算进瘦体重，不能等同于新长肌肉。主人正常训练，肌酸价值仍在帮训练多做几下，别被不运动增肌标题带偏。",
+   "sourceName": "The First Cohort",
+   "sourceUrl": "https://thefirstcohort.com/articles/2026-12-15-the-no-workout-creatine-headline-rests-on-13-people-and-a-scan-that-can-t-tell",
+   "category": "other",
+   "imageUrl": "https://thefirstcohort.com/og/2026-12-15-the-no-workout-creatine-headline-rests-on-13-people-and-a-scan-that-can-t-tell.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1011,
+   "title": "最少练多少还能长肌肉：Sean Nalewanyj谈最小有效训练量",
+   "summary": "视频讨论忙时用最小有效量维持增肌的思路，适合时间被生意与日常挤占的阶段。主人已有8年训练基础，这条当作减量周或忙碌期保底方案参考即可，不必推翻现有计划。",
+   "sourceName": "Instagram / Sean Nalewanyj",
+   "sourceUrl": "https://www.instagram.com/reel/DhF2mXgxNVh/",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1010,
+   "title": "肌肥大容量荟萃分析图：单次训练量与增肌、力量关系分开看",
+   "summary": "SuppVersity引用Remmert等人2026年67项研究、2058人的贝叶斯荟萃回归，图解单次训练量对肌肉大小与力量的不同关系。主人练肌肥大多年，这条适合对照自己每肌群单次组数是否堆过头。",
+   "sourceName": "Facebook / SuppVersity",
+   "sourceUrl": "https://www.facebook.com/SuppVersity/posts/pfbid0GaqgE1NUiZmjSV96oSiNsMMiraY2hkfLVGE2NWo7oBXaVjHFgJspnx9RWLxu2rwKl",
+   "category": "x",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1009,
+   "title": "ElevenLabs Voice Changer v2成默认：说话唱歌都能换声，48kHz输出",
+   "summary": "新版可把录好的说话或唱歌转成目标音色并保留节奏情绪，在App与Flows中已设为默认，价格与上一代相同。主人若做短视频配音可网页端直接试，不用在台式机装本地模型。",
+   "sourceName": "Aileron Daily",
+   "sourceUrl": "https://ailerondaily.com/elevenlabs-releases-voice-changer-v2-which-converts-speech-and-singing-into-a-target-voice-at-48khz-and-makes-voice-design-v4-its-default/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1008,
+   "title": "马斯克给Grok排期：4.8下周发，4.9约三四周后",
+   "summary": "马斯克称Grok 4.8下周发布、4.9约三四周后跟进，但暂无官方发布说明、价格与入口信息，且此前日期已多次落空。主人不用为预告切换工具，等真上线、能免费试了再看。",
+   "sourceName": "GrokMag",
+   "sourceUrl": "https://grokmag.com/news/grok-4-8-next-week/",
+   "category": "x",
+   "imageUrl": "https://grokmag.com/wp-content/uploads/2026/10/gm-og-card-1200x630-1.png",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1007,
+   "title": "Proton Lumo Code：免费开源编程Agent，支持Windows自带Key",
+   "summary": "Proton推出免费开源的终端编程Agent，支持Windows、macOS与Linux，可接自有API key或本地模型，主打不拿请求训练。主人不装本地模型，可用自有Key在台式机上试，但免费的是工具本身、模型调用仍要付费或耗额度。",
+   "sourceName": "Tech or Coffee",
+   "sourceUrl": "https://techorcoffee.com/blog/proton-lumo-code-is-a-free-open-source-ai-coding-agent",
+   "category": "ai",
+   "imageUrl": "https://images.techorcoffee.com/featured/media-generation-lumo-code-featured-0-8607d204-9-20261210-07420518.webp",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1006,
+   "title": "Freebuff免费编程Agent靠广告赚钱：新隐私政策12月26日生效",
+   "summary": "Freebuff主打完全免费不限量，但靠广告变现，新政策涉及发送前草稿、提示词与项目文件等数据收集，Agent还以本机账号权限运行。主人偏好免费也别直接把家族生意或私人项目喂进去，先看清政策再决定。",
+   "sourceName": "The Benchmarque",
+   "sourceUrl": "https://thebenchmarque.com/articles/2026-12-16-freebuff-free-ai-coding-agent-ads-privacy-policy-audit",
+   "category": "ai",
+   "imageUrl": "https://thebenchmarque.com/covers/2026-12-16/freebuff-free-ai-coding-agent-ads-privacy-policy-audit.jpg",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1005,
+   "title": "Gemini Managed Agents：一次调用开云端Linux沙箱，预览期算力免费",
+   "summary": "Gemini API的Managed Agents预览可开托管Linux沙箱写代码、管文件、联网搜索并定时运行，预览期沙箱算力不收费、模型token照常计费。主人有Gemini免费档且台式机不装本地模型，可小规模试，但免费额度很小、别挂高频定时任务。",
+   "sourceName": "DEV Community",
+   "sourceUrl": "https://dev.to/paullovelace/gemini-api-managed-agents-now-spin-up-a-hosted-linux-sandbox-one-call-cron-jobs-and-free-preview-nhb",
+   "category": "ai",
+   "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-api-managed-agents-hosted-linux-sandbox-cron-free-preview-cover.webp",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1004,
+   "title": "Claude Code桌面版能在干活中途回消息，不用等任务跑完",
+   "summary": "桌面版更新后，任务运行中可直接问进度或追加要求，Claude会快速回复且不打断当前工作，正在逐步推送。主人主力是DSH，这条主要作交互体验参考：长任务中途能插话确认，值得DSH侧对照。",
+   "sourceName": "Claudefolio",
+   "sourceUrl": "https://claudefolio.com/blog/claude-code-desktop-answers-while-working",
+   "category": "ai",
+   "imageUrl": "https://claudefolio.com/uploads/blog/featured/1797622970914-1cdef071a534527a.webp",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1003,
+   "title": "Anthropic：下一代Opus将拒绝帮所有人做大模型预训练研究",
+   "summary": "从下一代Opus起，预训练数据、分词器、架构、优化器与缩放相关请求将被可见拦截并回退到旧模型，普通编码与非大模型机器学习不在拦截范围。对主人日常用Claude写代码影响不大，但误拦风险官方已承认。",
+   "sourceName": "Sulat AI & Tech News",
+   "sourceUrl": "https://news.sulat.com/2026/12/19/anthropic-research-safeguards/",
+   "category": "ai",
+   "imageUrl": "https://news.sulat.com/wp-content/uploads/2026/12/anthropic-research-safeguards-boom-barrier-logo.jpg",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1002,
+   "title": "ChatGPT Skydive登陆Windows：Plus每周免费1小时至1月2日",
+   "summary": "Skydive已进Windows版ChatGPT桌面应用，符合条件的Plus用户到2027年1月2日前每周可免费试1小时、与Codex额度分开，之后回到Pro档。主人是Windows台式机且Plus已到期，是否值得为这一小时续订要先算清。",
+   "sourceName": "AI Frontier Post",
+   "sourceUrl": "https://aifrontierpost.com/articles/openai-skydive-windows-plus-free-hour-jan2-dec18/",
+   "category": "ai",
+   "imageUrl": "https://aifrontierpost.com/articles/openai-skydive-windows-plus-free-hour-jan2-dec18/cover.webp",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1001,
+   "title": "OpenQodex：开源AI代码审查，用自己现有订阅换模型复核",
+   "summary": "本地免费运行，可用现有ChatGPT或Claude订阅、无需另开账号或API key，写代码与审查可用不同模型交叉复核。主人Codex暂时搁置、主力DSH，这条更适合当作以后给改动做第二意见的备选。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/openqodex",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 1000,
+   "title": "Botato：把你已有的AI Agent带进Google Meet和Teams会议",
+   "summary": "已有Agent可进会听会、被@后在聊天或语音里回答、共享屏幕出图表，会后把纪要与待办交回Agent，前3次会议免费免卡。主人若以后用Agent处理家族生意对账会，可先免费试，但注意会议内容权限要自己把关。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/botato-2",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 999,
+   "title": "HN热帖：别按Claude API价付费，同等能力每任务贵数倍",
+   "summary": "作者用Artificial Analysis指数按每任务成本重算，称除Fable 5.2外Claude模型在成本与智能上都被竞品压过，差距主要来自每任务消耗更多token。主人偏好免费与性价比，给DSH选模型时应看每任务总价、别只看每百万token单价。",
+   "sourceName": "Hacker News / lukasschwab.me",
+   "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 998,
+   "title": "日本发布北海道巨震提示：未来一周8级以上地震概率升至约1%",
+   "summary": "北海道以东强震后，日本对182个市町村发布约一周的后续巨震提示，官方强调这不是预测、也不是疏散令，且暂无伤亡与重大损坏报告。主人近期若有赴日计划，需留意后续通报。",
+   "sourceName": "Channel NewsAsia",
+   "sourceUrl": "https://www.channelnewsasia.com/east-asia/japan-earthquake-hokkaido-warning-advisory-6726611",
+   "category": "other",
+   "imageUrl": "https://dam.mediacorp.sg/image/upload/s--jmeMJ9eS--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/19/ap26352598947505.jpg?itok=d0UEpXyN",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 997,
+   "title": "布伦特收90.02美元创两月最大周涨幅：油轮遇袭推高油价",
+   "summary": "伊朗袭击中东至少8艘油轮后，布伦特周五收90.02美元、WTI收81.25美元，周涨幅为两个月最大。油价若维持高位，会传导到主人日常出行与家族生意运输成本。",
+   "sourceName": "Gulf Times",
+   "sourceUrl": "https://www.gulf-times.com/article/740560/business/oil-prices-steady-after-middle-east-tanker-attacks",
+   "category": "other",
+   "imageUrl": "https://www.gulf-times.com/gulftimes/uploads/images/2026/12/19/532295.jpg",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 996,
+   "title": "金乡大蒜12月19日行情：跌势放缓，一般混级1.46-1.56元/斤",
+   "summary": "金乡库内蒜待售货源仍充裕，买家刚需挑低价货限价压价，成交量较昨日略增、主流价轻微下行；好混级1.80-2.00元/斤，中大混级2.10-2.26元/斤。跟家族生意包装与周转节奏直接相关，值得主人盯走货量是否持续回升。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7049",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 995,
+   "title": "career-ops-hq/career-ops：本地跑的 AI 求职助手，投递键永远你自己按",
+   "summary": "扫招聘门户、按简历给岗位 1 到 5 分、改简历和求职信、备面试并跟踪投递，在本地 AI CLI 里跑、不自动提交。总星 89,535，近 7 天约 +1,403。可试：以后帮家人筛岗改简历可借它的评分和跟踪思路，国内平台覆盖要先验。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/career-ops-hq/career-ops",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1201476594/716cf0d7-165f-4d85-bad7-b6c4f0697e2c",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 994,
+   "title": "SimonSchubert/omalauncher：能喊编码 Agent 的安卓桌面启动器",
+   "summary": "Omarchy 风格安卓主屏，底部输入框直接给 Claude Code、Codex、opencode 发活，可选免 root 的 Arch Linux 环境。总星 1,560，本周约 +182。可试：Vivo 能装着玩小组件和 Agent 入口，但换默认桌面影响日常，先别设为常驻。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/SimonSchubert/omalauncher",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/bb67521c7ef6e78f0e1267c72b5631daad5ad830a21337f39d4d404a8dea0d35/SimonSchubert/omalauncher",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 993,
+   "title": "InlitX/GymMane：无账号无广告无联网的安卓健身记录",
+   "summary": "点肌肉图生成训练、记组数重量和 RIR、看力量曲线，500 多个动作带动画，数据只存手机可导出备份。总星 2,598，近 7 天约 +165（12 月 16 日榜）。适合：主人肌肥大训练正用得上，Vivo 装 APK 或 F-Droid 版即可，免费。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/InlitX/GymMane",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1323999388/c104aedb-ff87-4552-997b-812a8409064d",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 992,
+   "title": "hugohe3/ppt-master：文档一键变真能编辑的 PowerPoint",
+   "summary": "在任意 Agent 工具里把文档或主题生成原生 PPTX，形状、图表、动画都能在 PowerPoint 里继续改，数据留在本地。总星 85,664，近 7 天约 +1,511。可试：免费开源、只花模型额度，做汇报或给家人做材料时比图片版 PPT 实用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/hugohe3/ppt-master",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/b5f644bfab08cab25685446044745760e751bd939f0da1c4cd3ed56adb4ca5d9/hugohe3/ppt-master",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 991,
+   "title": "ghorbelhamdi/buddy-android：悬浮球让 Agent 读屏点按操作安卓手机",
+   "summary": "免 root、免电脑，悬浮气泡里用 Antigravity、OpenCode 免费模型等 Agent 读屏、点按、打字，发送付款删除前先问你。总星 569，本周约 +121。可试：正补主人想让 AI 后台操作手机的念头，但无障碍权限很强，先小任务试、别碰支付和验证码。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ghorbelhamdi/buddy-android",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1408730569/56107817-d207-47ee-93e0-3db6d08291b1",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 990,
+   "title": "yuga-hashimoto/and-code：Vivo 上直接跑 Antigravity 等编码 Agent 的安卓 App",
+   "summary": "原生安卓界面在手机本地跑 OpenCode、Claude Code、Codex 和 Google Antigravity，不用终端和电脑，APK 在 Releases 下载。总星 565，本周约 +57。可试：主人有 Antigravity 账号，装 Vivo 上就能试手机端 Agent，Beta 状态别放重要活。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/yuga-hashimoto/and-code",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/48a5b90f696ffd12c6697d8042619d94336b4ebb86f7dddd890f215fd74c27c6/yuga-hashimoto/and-code",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 989,
+   "title": "cyberofficial/dsh-plugin-chrome-controller：让 DSH 直接操作你已登录的 Chrome",
+   "summary": "Chrome 扩展加 DSH 插件配对后，Agent 能在已登录标签页里填表、翻页抓表、改在线表格，提交类点击先暂存等你批准。总星 9，7 天增长未核实。可试：台式机 Windows 加 Chrome 125 以上就能装，但要给已登录浏览器开调试权限，先拿小号页面试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/cyberofficial/dsh-plugin-chrome-controller",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/2d36b072e7a61cceb99355eec8c62192f611ea3db12d5f9f8a92a889a5e1dbd8/cyberofficial/dsh-plugin-chrome-controller",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 988,
+   "title": "7starsseeker/dsh-fact-check：给 DSH 的多源核查技能，先分题型再搜证",
+   "summary": "核查传闻、数字和对比时强制联网多源交叉、国内外分开搜、反向搜辟谣，每条结论带链接出处，报告可导成图片。总星 6，7 天增长未核实，2.x 仍在验证期。可试：正对主人查羊毛和截图真假的习惯，但星少、成熟度要自己验。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/7starsseeker/dsh-fact-check",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/4dcaecb6f8e69e93a3455e8578d837cb5238f6c72192911333d3f2905046c587/7starsseeker/dsh-fact-check",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
+  {
+   "id": 987,
+   "title": "oh-my-dsh/dsh-plugin-upgrade-skill：DSH 升级插件前先让 AI 查坑的技能包",
+   "summary": "276 张版本升级说明卡加 12 个 skill，教 Agent 把老 DSH 插件安全迁到新版本，先出计划再确认。总星 329，7 天增长未核实。适合：主人 DSH 是主力，升级宿主或插件前装上能少踩启动不了的坑。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/8b7b12bcd27fb145ab098bf2be8cda4c771bf012aa988998d5b40876ca0b9477/oh-my-dsh/dsh-plugin-upgrade-skill",
+   "publishedAt": "2026-12-20T02:15:01.680Z"
+  },
   {
    "id": 986,
    "title": "冒险岛经典世界 v3.1.0 补丁：牧师治疗仍未加强，组队任务多处修复",
@@ -69,7 +499,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156145.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156145.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -79,7 +509,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156138.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156138.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -189,7 +619,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/download/156292.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156292.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -199,7 +629,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156146.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156146.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -209,7 +639,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156158.html",
    "category": "ai",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156158.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -219,7 +649,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156148.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156148.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -229,7 +659,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156155.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156155.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -239,7 +669,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156153.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156153.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -249,7 +679,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156152.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156152.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
@@ -259,7 +689,7 @@
    "sourceName": "蓝点网",
    "sourceUrl": "https://www.landian.news/archives/156151.html",
    "category": "other",
-   "imageUrl": null,
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156151.png",
    "publishedAt": "2026-12-19T02:06:08.775Z"
   },
   {
