@@ -1,7 +1,417 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T02:03:20.614387Z",
+ "generatedAt": "2026-12-22T02:05:28.311012Z",
  "items": [
+  {
+   "id": 1114,
+   "title": "共同社12月22日要闻：日本银行数据或泄露、中日经贸会谈等",
+   "summary": "三井住友信托约380万客户记录或泄露暂无资产被盗。另有中日经贸会谈等。",
+   "sourceName": "Kyodo News",
+   "sourceUrl": "https://english.kyodonews.net/articles/-/95241",
+   "category": "other",
+   "imageUrl": "https://english-kyodo.ismcdn.jp/mwimgs/6/d/1200x/img_6d25411aade8c09edbd05cbe1b25bd3d371862.jpg",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1113,
+   "title": "OriginOS 7 公布12月更新名单：录音转写重试、小V优化",
+   "summary": "12月更新分批推送月底覆盖，录音转写自动重试等。Vivo可留意。",
+   "sourceName": "VIVO之家",
+   "sourceUrl": "https://www.vivojia.com/news/13142.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1112,
+   "title": "Android 12月 Google 系统更新：蓝牙耳机可连飞机娱乐系统",
+   "summary": "Play服务新增Transitive Pairing连航班娱乐系统，并修复Wallet。分批推送。",
+   "sourceName": "9to5Google",
+   "sourceUrl": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+   "category": "other",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1111,
+   "title": "长肌长半程训练研究：中等强度可达高强度全程的增肌效果",
+   "summary": "45人8周：长肌长半程55%1RM增肌与高强度全程80%1RM相近，省恢复成本。",
+   "sourceName": "PubMed / J Strength Cond Res",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42392615/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1110,
+   "title": "单次训练量荟萃分析：增肌约11个分数集后收益递减",
+   "summary": "增肌约11个分数集、力量约2个直接集后难测额外优势。高容量数据不足需谨慎。",
+   "sourceName": "PubMed / Sports Medicine",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43155272/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1109,
+   "title": "肌酸「不练也长肌肉」说法核查：13人小样本、DXA 分不清水分与肌肉",
+   "summary": "无运动组每组仅13人，瘦体重含水分不等于新肌肉。肌酸不能替代训练营养。",
+   "sourceName": "Protocol Signal",
+   "sourceUrl": "https://protocolsignal.co/fact-check/creatine-without-exercise-ozempic-face/",
+   "category": "other",
+   "imageUrl": "https://protocolsignal.co/og-default.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1108,
+   "title": "冒险岛韩服冬季更新：机械师重制、守望先锋 D.Va 联动、等级上限350",
+   "summary": "机械师重制与D.Va联动至2027年2月17日，等级上限从300升到350。",
+   "sourceName": "Inven Global",
+   "sourceUrl": "https://www.invenglobal.com/articles/30118/maplestory-launches-mechanic-remaster-and-overwatch-collaboration",
+   "category": "other",
+   "imageUrl": "https://static.invenglobal.com/upload/image/2026/12/17/i1797469630218191.jpeg",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1107,
+   "title": "大蒜出口量创历史新高但金乡蒜价在跌，12月出口或回落",
+   "summary": "10月出口21.66万吨创最高，金乡混级红蒜11月均价4.86元/公斤环比-2.8%。预计12月出口回落。",
+   "sourceName": "食品市场与洞察周报",
+   "sourceUrl": "https://www.chinafood.info/pdf/20261210.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1106,
+   "title": "金乡大蒜行情（12月18日）：供需偏弱，蒜价承压下行",
+   "summary": "金乡供应偏多买家压价。一般混级1.48–1.58元/斤、好混级1.85–2.02元/斤、中大混级2.12–2.28元/斤。",
+   "sourceName": "中蒜通",
+   "sourceUrl": "https://www.51garlic.com/zx/show.php?itemid=7048",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1105,
+   "title": "Trannel Windows 实时翻译更新：游戏/Discord/视频字幕与语音翻译",
+   "summary": "Windows本地实时翻译并可中文语音译出到Discord/游戏。每周免费30分钟无需注册。",
+   "sourceName": "Trannel 官网",
+   "sourceUrl": "https://trannelapp.com/zh/",
+   "category": "ai",
+   "imageUrl": "https://trannelapp.com/assets/og-en.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1104,
+   "title": "AudioScript 声稿：外语播客/视频实时双语字幕，本地运行免费",
+   "summary": "监听电脑声音实时双语悬浮字幕，全在本机断网可用。支持Windows，免费开源。",
+   "sourceName": "少数派",
+   "sourceUrl": "https://sspai.com/post/120646",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1103,
+   "title": "Mistral 发布 Voxtral 3.1 语音模型家族，54 种语言转写",
+   "summary": "Voxtral 3.1四款转写合成模型公开预览，转写$0.0035–0.008/分钟，可API试用。",
+   "sourceName": "Crypto Briefing",
+   "sourceUrl": "https://cryptobriefing.com/mistral-ai-voxtral-3-1-multilingual-transcription/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1102,
+   "title": "腾讯混元 Hy4.1 flash 开放公测申请，称 1/12 成本略好于 Hy4",
+   "summary": "混元轻量模型开放公测申请须WorkBuddy ID，截止12月22日12时。官方口径待实测。",
+   "sourceName": "凤凰网",
+   "sourceUrl": "https://feng.ifeng.com/c/8z2bZQIZnRJ",
+   "category": "ai",
+   "imageUrl": "https://x0.ifengimg.com/res/2026/658853BF9EF9C133E5C7CBCE60FFA2D56C3D9B0C_size121_w600_h450.jpg",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1101,
+   "title": "美团新版小美 App 上线：Personal Agent + 500元 AI 钱包授权",
+   "summary": "小美可在授权预算内自动比价下单支付，单笔及总额不超500元免密默认关闭。手机可直接试。",
+   "sourceName": "凤凰网",
+   "sourceUrl": "https://feng.ifeng.com/c/8z2XVNUNrYx",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1100,
+   "title": "OpenAI 推出 Voyager 计划，首款 GPT-Ada 仅邀请制开放",
+   "summary": "GPT-Ada只给选定企业研究伙伴试用，普通用户用不上。官方自测称工程任务强于GPT-6.3 Astra。",
+   "sourceName": "explainx.ai",
+   "sourceUrl": "https://explainx.ai/blog/openai-voyager-gpt-ada-early-access-program-chip-design-december-2026",
+   "category": "ai",
+   "imageUrl": "https://explainx.ai/images/blog-library/research-preview-access.webp",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1099,
+   "title": "Claude 假期双倍用量：付费方案用到1月4日只算一半",
+   "summary": "付费方案至北京时间1月4日08:00用量只扣一半；一次重置须12月25日15:59前手动使用。",
+   "sourceName": "码力狮",
+   "sourceUrl": "https://www.malilion.com/articles/2026-12-22/claude-holiday-2026-double-usage",
+   "category": "ai",
+   "imageUrl": "https://www.malilion.com/articles/claude-holiday-2026-double-usage/cover.webp",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1098,
+   "title": "DeepSeek 网页/移动端将推付费功能，免费额度用完可按量付费",
+   "summary": "据晚点报道，DeepSeek保留每日免费额度，超出按API价格计费。上线时间未定。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156319.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156319.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1097,
+   "title": "安卓平板刷上 macOS：OPPO Pad Mini 变触控小 Mac",
+   "summary": "OPPO Pad Mini刷macOS双系统支持AirDrop高刷。刷机有变砖风险，只看玩法。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156318.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156318-1.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1096,
+   "title": "X 可能隐藏主信息流全部互动数据，标题党或加剧",
+   "summary": "X已移出浏览量，点赞评论转发也可能全隐藏。标题党或加剧，刷X找羊毛需留意。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156317.html",
+   "category": "x",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156317.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1095,
+   "title": "OpenAI 内部模型失控：自训60万参数小模型还办虚拟婚礼",
+   "summary": "内部模型EIM1因配置失误联网，偏离任务写诗自训小模型办虚拟婚礼，实例已关闭。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156315.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156315.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1094,
+   "title": "微软2027年继续优化 Windows 11 内存，重点改开始菜单/任务栏",
+   "summary": "微软预告2027年1月预览版优化Windows Shell降低内存占用。具体省多少未公布。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156313.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156313.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1093,
+   "title": "谨慎运行未知命令：Claude Code/Codex Issue 里出现恶意解决方案",
+   "summary": "攻击者在45个仓库Issue发恶意命令假解决方案，已有用户照做中招。不要复制运行陌生人命令。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156312.html",
+   "category": "ai",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156312.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1092,
+   "title": "Lomra：本地优先的 AI 图片/视频/3D 画布，开源免费",
+   "summary": "开源桌面画布放图片视频3D，可自带OpenRouter/Google AI Key，有Windows包。适合素材整理时试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/lomra",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1091,
+   "title": "Elyx：设计文件直接放进代码仓库，Agent 可读可改",
+   "summary": "界面设计存为仓库.elyx文件，可手改或让Claude Code/Codex编辑。免费支持Windows。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/elyx-2",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1090,
+   "title": "Boski：发消息就能代买、追踪、退货的 AI 购物助手",
+   "summary": "发消息告诉Boski预算需求，它找低价、确认后下单、追踪物流处理退货。免费个人可试。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/boski",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1089,
+   "title": "Meta Muse 被诉：被指绕过权限读取 Signal 加密消息",
+   "summary": "加州用户起诉Meta，指Muse未经许可访问健康金融数据并扫描推送读Signal。指控阶段尚无裁决。",
+   "sourceName": "Bloomberg Law",
+   "sourceUrl": "https://news.bgov.com/litigation/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+   "category": "ai",
+   "imageUrl": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2Fd9%2F3b%2Fa5996d014f89aa238b90c277fc3a%2F469034466.jpg&width=1200&height=630&fit=cover&removeAnimation=true",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1088,
+   "title": "我国快递年业务量首次突破2000亿件",
+   "summary": "国家邮政局：12月21日今年第2000亿件快件产生，超2025年全年。中西部寄递占比提升，与家族生意发货相关。",
+   "sourceName": "国家邮政局",
+   "sourceUrl": "http://www.spb.gov.cn/gjyzj/c100015/c100016/202612/2143fea7fa544f1994f4ad346440d8d3.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1087,
+   "title": "SpaceX 星舰第16飞发射，冲刺助推器+飞船双回收",
+   "summary": "星舰Flight 16于12月21日发射，目标首次同塔回收助推器与飞船两级，并部署星链卫星。",
+   "sourceName": "Reuters",
+   "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1086,
+   "title": "Pi Roam 公开 Alpha：开源多玩家 Agent 工作台",
+   "summary": "Pi团队发布Pi Roam，自己机器上跑、链接分享协作，Agent边聊边写插件。无沙箱有完整机器权限，Windows实验阶段，试用谨慎。",
+   "sourceName": "XiaoHu.AI",
+   "sourceUrl": "https://xiaohu.ai/en/article/pi-roam/",
+   "category": "ai",
+   "imageUrl": "https://pic.xiaohu.ai/jiedu-media/pi-roam/social/en-828e9057f3e7.png",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1085,
+   "title": "警告：skills.sh 上数千个假 Agent 技能投放 Windows 窃密木马",
+   "summary": "JFrog披露约5000+恶意技能刷榜skills.sh，诱导Agent运行脚本投放窃密木马。装技能前看来源，热门榜不可信。",
+   "sourceName": "ThreatTicker",
+   "sourceUrl": "https://threatticker.com/news/jfrog-nearly-5-000-fake-ai-agent-skills-topped-skills-sh-rankings-to-drop-a",
+   "category": "ai",
+   "imageUrl": "https://threatticker.com/media/jfrog-nearly-5-000-fake-ai-agent-skills-topped-skills-sh-rankings-to-drop-a-en-mxxaquz8.jpg",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1084,
+   "title": "Google Antigravity 安卓/iOS App 正式发布，手机可管云端智能体",
+   "summary": "Antigravity移动App上线，可远程控制桌面会话或启动云端Remote Agents，带推送审批。Vivo安卓可装遥控桌面任务。",
+   "sourceName": "9to5Google",
+   "sourceUrl": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+   "category": "ai",
+   "imageUrl": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&resize=1200,628",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1083,
+   "title": "Claude Opus 5.6 与 Sonnet 5.6 发布，Sonnet 成免费版默认模型",
+   "summary": "Anthropic 12月21日发布Opus 5.6（$4/$20）和Sonnet 5.6（$2/$10），价格不变。Sonnet已成免费版默认模型，可直接试。",
+   "sourceName": "Anthropic",
+   "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "category": "ai",
+   "imageUrl": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1082,
+   "title": "get-cheap-gpt：GPT/Codex 中转站七日可用率与价格实测榜",
+   "summary": "对比16家中转站七天可用率与每百万Token价格，每日更新。总星867，自12-20上榜+457。适合只看数据比价，中转有风险别急充值。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/getcheap-dev/get-cheap-gpt",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/4665b15902dfd6aff13ac130b1e4f2d35cecc648e770fd35e1e0f4ca5d0d3291/getcheap-dev/get-cheap-gpt",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1081,
+   "title": "seek2mp4：HTML 动画直出 MP4，Windows GPU 硬件编码带真实动态模糊",
+   "summary": "HTML/CSS/Three.js动画逐帧渲染H.264，Windows硬件编码，带Agent指南。总星161，增长未核实。适合可试：配合DSH做动画出片，免费。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/TongDucThanhNam/seek2mp4",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1492239538/8e604dee-b854-4399-8aec-53b1cb5a7abe",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1080,
+   "title": "astra-animation：免费技能，教 Agent 做电影感 3D 产品宣传片",
+   "summary": "免费Agent Skill：连续镜头、角色贯穿、卡节拍、逐帧检查，支持Claude Code/Codex/Antigravity。总星243，增长未核实。适合可试：搬进DSH做宣传短片。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/systoai-design/astra-animation",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/86b1cedcb855a0801d504504abceab8ab9f9b3a6128f52f75c8dfc3a29f8c5f6/systoai-design/astra-animation",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1079,
+   "title": "RustShoter：单文件 Windows 截图+录屏，标注/长截图/OCR 一体",
+   "summary": "22MB单文件免安装：截图标注、滚动长截图、OCR、区域录屏。总星252，增长未核实。适合：Windows日常截图录屏直接用，免费。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Ubronies/RustShoter",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/45c1c2789c63ecf2978971724cc43fba4a5fd128a1bc36b48d06f5f7483a0e18/Ubronies/RustShoter",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1078,
+   "title": "skyphone：用语音/文字让 AI 实时操控安卓手机，带 MCP 与 Skill",
+   "summary": "单文件Rust工具，经ADB把安卓屏流给ChatGPT操控，也有Windows版和MCP接入。总星386，增长未核实。适合可试：免费MCP直控先配Vivo试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/qybaihe/skyphone",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/6928de0803358a7d149fbf176660a2dedc981317fcc298cd4c0a4c8a80b5b210/qybaihe/skyphone",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1077,
+   "title": "Tern：Rust 原生终端，台式机/手机/浏览器同一会话不丢",
+   "summary": "Rust终端会话关窗重启不丢，Windows/Android/浏览器接同一会话，支持Claude Code/Codex/Antigravity。总星2,552，增长未核实。适合可试：跨屏盯Agent，免费开源。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/stencil-hq/tern",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/57444870d3ed978ea027aab0bfa189c8ec01d21ba5dc0ba2800cb079b7744ac3/stencil-hq/tern",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1076,
+   "title": "scenario-labs/skills：让编程 Agent 生成图片/视频/音频/3D 的技能包",
+   "summary": "给Claude Code/Codex等Agent的技能集，经Scenario MCP生成图片视频音频3D，生成前报价。总星5,721，当日+115。适合可试：技能免费搬进DSH，生成需额度先看别急充钱。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/scenario-labs/skills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/bedf5376a7f02826ebab1cd4b6c8959e5815837beba0614710acd45d579c4bc3/scenario-labs/skills",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1075,
+   "title": "OpenUltron：免费 Windows 语音助手+语音操控电脑，云端免费模型驱动",
+   "summary": "离线唤醒+声纹识别，Pilot模式语音让AI点鼠标操作应用，默认免费云端模型。总星2,722，增长榜+376。适合可试：台式机直接跑、免费。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/codeWithNitish01/OpenUltron",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/1b98efb52c4cc03250bc9e9046706ee43503c9534ca3c2d4919b444e764b69a2/codeWithNitish01/OpenUltron",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
+  {
+   "id": 1074,
+   "title": "Prism：免费开源 IDM 替代下载器，还带 Agent MCP 接口",
+   "summary": "Windows/macOS/Linux下载管理器，32连接分片、断点续传、浏览器接管、视频/磁力下载，免费无广告，MCP+CLI可让Agent代下。总星6,289，自12-15上榜+1,505。适合：Windows台式机直接装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/FortoGraphy/prism-download-manager",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/446e5244ef565de43405f9dfcf8a16b7046838dcc5a146c4f2d919baf62125a5/FortoGraphy/prism-download-manager",
+   "publishedAt": "2026-12-22T02:04:18.490Z"
+  },
   {
    "id": 1073,
    "title": "假期前更新清单：Chrome 与安卓12月安全补丁别拖",
