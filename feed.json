@@ -1,7 +1,427 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T02:05:30.993226Z",
+ "generatedAt": "2026-12-25T02:11:56.422925Z",
  "items": [
+  {
+   "id": 1248,
+   "title": "Roblox Build 上 Product Hunt 今日榜：一句话在手机上生成可玩游戏",
+   "summary": "在 Roblox App 里描述想法，多个 AI Agent 并行搭世界、脚本和界面，免费起步有每周额度，但目前只在美国等少数地区开放、全球要等 2027 年。判断：可试但要等地区开放，先看玩法别急着折腾账号。",
+   "sourceName": "OpenTools",
+   "sourceUrl": "https://opentools.ai/news/roblox-build-us-rollout-ai-game-creator-age-limits-prompts-guide",
+   "category": "ai",
+   "imageUrl": "https://imagedelivery.net/FCiXvK7dG4mSm_W_033WNA/editorial-news-ba20f6d32a46e85883f8926ca46e3e439827e42d7bfee934ad0ce32a41801f83/editorialhero",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1247,
+   "title": "Win11 右键菜单终于能自己清理：设置里开关，不用第三方工具",
+   "summary": "12月24日报道，Win11 25H2/26H2 更新后可在设置-个性化-右键菜单里开关发送到、复制路径等项，应用扩展也能收起或隐藏，分批推送中。判断：适合，台式机右键桌面看有没有「自定义菜单」即可确认。",
+   "sourceName": "MakeUseOf",
+   "sourceUrl": "https://www.makeuseof.com/windows-11-finally-lets-me-clean-up-the-right-click-menu-without-a-third-party-app/",
+   "category": "other",
+   "imageUrl": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/compact-windows-11-right-click-menu.jpg?w=1600&amp;h=900&amp;fit=crop",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1246,
+   "title": "localtonet/elio：终端+SSH+远程桌面一个 App，总星 2,530、12月23日约 +1,300",
+   "summary": "免费开源，Windows 与安卓/iOS 都能用，原生 GPU 绘制终端、端到端加密同步服务器和密钥，12月24日更新。判断：可试，主人管云服务器和远程桌面时，手机上也能接手。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/localtonet/elio",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1455170882/0c9effe3-71de-4634-847f-4969412d07bf",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1245,
+   "title": "justshivv/Opentune：免费无广告安卓音乐 App，总星 1,639",
+   "summary": "开源 YouTube Music 风格播放器，无广告、同步歌词、后台播放、主题可换，12月23日更新，增长未核实。判断：可试，手机听歌不想开会员时装一个。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/justshivv/Opentune",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/894a092dcd8780e84a6d2492c12daccf6d4f7712bea52fdeb52d900140f05ea2/justshivv/Opentune",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1244,
+   "title": "biolend83/tubehaus：无广告无追踪的 YouTube 客户端，总星 3,647",
+   "summary": "不用 Google 账号、无广告无追踪，订阅和历史只存本机，安卓/Windows 都有原生应用，也可直接网页打开，12月25日更新，增长未核实。判断：可试，主人 YouTube Premium 已到期，这个正好补位。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/biolend83/tubehaus",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/fd60ca25bfea8e8204446cbbf72fd0ae8ac2a85c358c949b7ca70733dbf1e414/biolend83/tubehaus",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1243,
+   "title": "madriztra/Madify：约 1MB 的 Windows 轻量浏览器，总星 567",
+   "summary": "12月21日新建、12月23日更新，Rust 写的 Win10/11 浏览器，带广告拦截、加密 DNS 和自关闭隐私标签，增长未核实。判断：可试，适合当备用/隐私浏览小工具，主力浏览器先别换。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/madriztra/Madify",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1505568610/5ec46c14-4210-4568-bf39-89fd5a7d211a",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1242,
+   "title": "InukaAsith/TwinDesk：手机电脑合成一张桌子，总星 7,768",
+   "summary": "免费开源，Windows 与安卓/iPhone 共享屏幕、文件、剪贴板、通知、通话短信和键鼠，免账号免云端，12月24日更新，增长未核实。判断：适合，台式机+Vivo 之间传文件回消息可试，替代 Phone Link 的位置。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/InukaAsith/TwinDesk",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1418204810/a73fe1f6-846a-4c2d-b84c-8d01715bfc8e",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1241,
+   "title": "HuhDept/WinRust：用 Rust 重写 Windows 任务栏/资源管理器，总星 13,309、12月23日 +1,816",
+   "summary": "一个安装包替换任务栏、文件管理器、文件搜索和任务管理器，主打小而快、无 .NET 无 Electron，12月24日更新。判断：可试但谨慎，替换系统外壳先建还原点，别直接上主力机。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/HuhDept/WinRust",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/bb839d0ca211c27c3a604a76eaa299e1fda8bf99dcb7b12d6a48e3a89ed9dbf1/HuhDept/WinRust",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1240,
+   "title": "TargetZero1/paperbat：4.6MB 离线 PDF 工作室，免费替代 Acrobat，总星 376",
+   "summary": "12月9日新建、12月25日更新，100% 离线桌面 PDF 工具，带命令行和 22 个工具的 MCP 服务，增长未核实。判断：可试，台式机处理 PDF 不想装大套件时用，还能被 Agent 调用。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/TargetZero1/paperbat",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1490382567/8ba4567c-ac7f-444b-af7a-e0eb31bf0d4a",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1239,
+   "title": "Elaine-Lynn/GenTV：给安卓电视换无广告桌面，手机就能装，总星 1,614、近24小时 +177",
+   "summary": "免费开源 Android TV/Google TV 桌面，手机伴侣 App 负责安装、清理预装应用和遥控，免电脑免 Root 免账号，12月24日更新。判断：可试，家里电视/盒子有广告桌面时值得换。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Elaine-Lynn/GenTV",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1437243372/6efeee53-d1a3-49e8-8540-4f8a576314f5",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1238,
+   "title": "ybblab/Jiumi 揪咪：看清安卓应用后台在干什么，总星 3,475",
+   "summary": "开源应用行为监测，查看权限访问和网络活动，免 Root 免电脑、记录只存本机，安装包约 4MB，12月21日更新，增长未核实。判断：适合，查国行手机预装和应用偷跑权限很对口。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ybblab/Jiumi",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/bf98b5d32b7cdeb42b6f8db8ec4473a5ce1228116369ce99f7266f0ec35a65f4/ybblab/Jiumi",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1237,
+   "title": "Kaos599/Maglev：安卓下载全家桶，磁力/视频/文件一个 App，总星 1,674",
+   "summary": "免费开源无广告，集种子客户端、下载管理器和视频下载于一体，可存 YouTube、Reels、X 视频并自动抓字幕，12月25日更新，增长未核实。判断：可试，替代 1DM/Seal 的位置，装之前留意下载来源合规。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Kaos599/Maglev",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1441873455/68402933-a118-4f3d-8245-71b9455de004",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1236,
+   "title": "ybblab/DD-Remote：虚拟屏远程用安卓应用，锁屏不亮屏，总星 629",
+   "summary": "在电脑、平板或另一部手机上用独立虚拟屏幕运行安卓应用，免 Root、不占 VPN、无需注册和自建服务器，12月23日更新，增长未核实。判断：适合，正对主人之前看的虚拟屏后台操作手机需求，可在 Vivo 上试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/ybblab/DD-Remote",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/d25c1263bf6df9fbae0238c62442d1502d19e379a1dd1f256952d2571d2e8827/ybblab/DD-Remote",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1235,
+   "title": "yetone/alma：Magpie 作者全端开源 AI Agent 工作台，总星 1,538",
+   "summary": "12月24日新建、12月25日仍在更新，Windows/Android 都能用，把 Claude Code、Codex、pi 等 Agent 显示成聊天并在手机上回复，自带技能、MCP、浏览器和本地记忆，增长未核实。判断：适合，主人用 Magpie/Antigravity 的链路可直接试它做统一入口。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/yetone/alma",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/7cd797b183867622f48fe50540d464a1891608837a103cba70cfa1f4a52aa74e/yetone/alma",
+   "publishedAt": "2026-12-25T02:08:12.332Z"
+  },
+  {
+   "id": 1234,
+   "title": "维生素D加运动28项研究1675人：血清水平升了，体成分和腿举没显著多赢",
+   "summary": "Nutrition Reviews 2026年12月1日荟萃分析显示维生素D加运动能提高25(OH)D约34.11 nmol/L，膝伸展力量小幅改善4.36公斤，但脂肪、去脂体重和腿举力量无显著优势。对主人来说D3更像补短板，不是增肌主力；剂量仍应结合25-OH-D检测和医生建议。",
+   "sourceName": "PubMed / Nutrition Reviews",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41475020/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1233,
+   "title": "减脂期蛋白1.6、2.4、3.2克/公斤对比4周：保瘦体重差异未达显著",
+   "summary": "Journal of Science and Medicine in Sport随机试验纳入30名有训练经验者分析，4周热量限制下三组瘦体重变化分别为-1.09、-0.36、-0.34公斤，组间差异不显著，高蛋白只是数值上少掉一点。主人减脂时把蛋白拉到约2.4克/公斤已够有依据，冲3.2克更像花钱买安心。",
+   "sourceName": "Journal of Science and Medicine in Sport",
+   "sourceUrl": "https://www.jsams.org/article/S1440-2440(26)00721-8/fulltext",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1232,
+   "title": "冒险岛怀旧服幸福村圣诞每日任务至12月30日：每天15个活动币+1个礼物箱",
+   "summary": "怀旧服“薪火”版本中，10级以上且完成一转的角色可在12月17～30日做幸福村每日任务，圣诞猫咪金币商店开到12月30日23:45；扎昆首杀活动则持续到2027年2月17日。这条避开昨天商城轮换，重点是别漏每日币和首杀庆典礼物。",
+   "sourceName": "GameFuse快讯",
+   "sourceUrl": "https://news.gamefuse.io/2026/12/18/mao-xian-dao-huai-jiu-fu-xin-huo-ban-ben-shang-xian-xin-huo/",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1231,
+   "title": "2027元旦1月1～3日放假3天：高速不免费，返程票12月20日起已可买",
+   "summary": "元旦假期火车票按15天预售，12月18日开售1月1日票、12月20日开售1月3日返程票；假期高速不实行免费通行。若主人元旦回金乡或陪家人出行，现在重点是候补火车票或把自驾过路费算进预算。",
+   "sourceName": "新浪财经（焦作日报）",
+   "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkesami0834745.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1230,
+   "title": "山东小店数字化样本：50.9%小微已线上销售，但线上销售额只占18.4%",
+   "summary": "大众日报11月30日走访显示山东个体工商户达712.2万户，省里用高德帮实体店到店、1688帮加工批发商户对接采购商，已上门对接5344户、推动2934户转型落地。对金乡店更现实的第一步是先校准地图坐标、电话和营业时间，再谈开网店。",
+   "sourceName": "凤凰网山东（大众日报）",
+   "sourceUrl": "https://sd.ifeng.com/c/8yRJHryMoEW",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1229,
+   "title": "山东食品经营电子证书推向全省：许可作出即生成，爱山东App可亮证",
+   "summary": "新华网12月21日消息称山东已把食品经营许可证、食品小作坊小餐饮登记电子证书推广至全省，电子证与纸质证同等效力，许可决定作出时同步生成。对家里杂货店若涉及食品经营，续证或新办时可少跑大厅、手机里随时出示。",
+   "sourceName": "新华网山东频道",
+   "sourceUrl": "http://www.sd.xinhuanet.com/20261221/3ac00ccfa8b84909b99bca469b0d6547/c.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1228,
+   "title": "七部门12月24日发文：突发经营困难的中小企业可按规定申请缓缴社保费",
+   "summary": "发改委等七部门发布“法治护航民营经济”举措，提出规范涉企执法、禁止以罚代管和以罚增收，并稳妥处理社保历史欠费。对家族店的用处是：真遇突发困难时先问当地人社/税务缓缴口径，别自己硬拖欠。",
+   "sourceName": "证券时报网",
+   "sourceUrl": "https://www.stcn.com/article/detail/4394650.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1227,
+   "title": "12月25日6时金银反弹：伦敦金涨0.25%、伦敦银涨1.62%，WTI原油80.63美元",
+   "summary": "央广网转Wind延时行情显示12月25日早间贵金属普涨，COMEX黄金涨0.91%、白银涨2.4%，WTI原油跌0.81%至80.63美元。适合只看方向：金价仍在高位波动，别把延时行情当实时成交价追涨。",
+   "sourceName": "凤凰网大风号（央广网）",
+   "sourceUrl": "https://feng.ifeng.com/c/8z8TsF5zMKS",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/res/2026/1552CF5231AD4A548733689DFB680296BDDD1A43_size21_w797_h338.jpg",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1226,
+   "title": "人民币中间价12月24日6.7040创2022年7月以来最强，中美经贸安排延至2027年7月10日",
+   "summary": "investingLive称12月24日人民币在岸价一度约6.6881、中间价6.7040，美元兑日元约161.80；按这两个报价粗算JP¥720约合人民币29.8元，实际以刷卡汇率为准。中美安排延长也给出口和大蒜外贸需求多留了半年缓冲。",
+   "sourceName": "investingLive",
+   "sourceUrl": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
+   "category": "other",
+   "imageUrl": "https://investinglive.com/cms/media/Processed/Categories/featured/asia-wrap-yuan-us-china-trade-truce-730x548-featured-1798084009.jpg?width=960&amp;format=webp",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1225,
+   "title": "日元近日一度贬至162：日本央行利率升至1.5%仍没扭转弱势",
+   "summary": "中央社12月24日报道称日本央行基准利率升至1.5%、创31年新高，但美元兑日元近日仍一度到162，学者预计后市多在150多区间盘旋。对主人日区AI Pro的JP¥720月费来说，日元弱时人民币实际扣款压力较小，但要防干预引发的快速反弹。",
+   "sourceName": "中央社 CNA",
+   "sourceUrl": "https://www.cna.com.tw/news/afe/202612240172.aspx",
+   "category": "other",
+   "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261224/1285x900_wmky_0_C20261224000177.jpg",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1224,
+   "title": "油价12月24日24时已落地：92号降0.22元/升，50升约省11元",
+   "summary": "这不是昨天的预计值，而是发改委最终调整：汽油每吨降275元，92号、95号、0号柴油分别降0.22元、0.23元、0.23元/升，多地92号重回7元区间。下一轮窗口是2027年1月8日24时，元旦前后加油可按新价算。",
+   "sourceName": "新浪新闻（新京报贝壳财经）",
+   "sourceUrl": "https://news.sina.com.cn/o/2026-12-24/doc-inkffnei6978854.shtml",
+   "category": "other",
+   "imageUrl": "http://n.sinaimg.cn/default/feedbackpics/transform/116/w550h366/20180418/TYE6-fzihnep5214877.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1223,
+   "title": "青岛12月25日阵雪、市区-4～3℃，24日16时更新后全市16条预警生效",
+   "summary": "青岛市气象台24日16时预报25日市区多云间阴有阵雪，北风转5～6级阵风8级，26日晨沿海最低-6～-4℃、内陆-10～-8℃。今天去健身房或开车出门要防道路结冰和大风，训练后别穿湿衣服在风里久站。",
+   "sourceName": "凤凰网大风号（青岛电视台今日/青岛气象）",
+   "sourceUrl": "https://feng.ifeng.com/c/8z7cHqIttr2",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1222,
+   "title": "旧iPhone网页漏洞波及9家新闻站：升到iOS 27.3.1并重启",
+   "summary": "Coruna/DarkSword针对iOS 18.7.2及更旧版本，iOS 26以上未被投递；家里有旧iPhone的先更新系统，别只重启。",
+   "sourceName": "Search and Shield",
+   "sourceUrl": "https://searchandshield.com/threats/darksword-coruna-iphone-exploit",
+   "category": "other",
+   "imageUrl": "https://searchandshield.com/og/threats/darksword-coruna-iphone-exploit.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1221,
+   "title": "Via浏览器云同步2027年1月31日关停，需提前导出书签数据",
+   "summary": "官方称因AI攻击增多停服，建议改WebDAV同步；主人Vivo上若用Via，记得在停服前登录服务器下载备份。",
+   "sourceName": "蓝点网",
+   "sourceUrl": "https://www.landian.news/archives/156545.html",
+   "category": "other",
+   "imageUrl": "https://img.lancdn.co/landian/2026/12/156545.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1220,
+   "title": "21st改版12月23日：给编程Agent喂设计品味，免费Starter可试",
+   "summary": "保存喜欢的页面/组件并写明原因，Claude Code/Codex/Cursor一条命令接入；做App/网页怕丑可试，付费版$45/季起。",
+   "sourceName": "Dealroom",
+   "sourceUrl": "https://dealroom.co/news/184714-21st-dev-relaunches-as-a-taste-layer-for-agent-built-design/",
+   "category": "ai",
+   "imageUrl": "https://sg-imgs.dealroom.co/295b6019e6746b464d3fb1641f0f8484.jpeg?cs=origin&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=faces%2Ccenter&amp;q=85",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1219,
+   "title": "Skylight免费开源灵动岛上Windows：约5MB内存，看Claude/Codex额度",
+   "summary": "12月24日Product Hunt第2名，顶部小条显示音乐、构建结果并可直接批准Agent命令；主人Windows台式机可试，注意程序未签名。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/skylight-5",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1218,
+   "title": "Hermes Agent v1.1.0：49个视频模型可导演，电脑操作一次规划16步",
+   "summary": "12月23日发布，软件免费开源但视频需付费订阅或自备FAL Key，并封杀skills.sh/ClawHub技能源；可与DSH对照看Agent安全做法。",
+   "sourceName": "GEroundtable",
+   "sourceUrl": "https://geroundtable.com/hermes-agent-v1-1-video-plugin-sdk-skills-ban/",
+   "category": "ai",
+   "imageUrl": "https://cdn.geroundtable.com/wp-content/uploads/2026/12/hermes-agent-v1-1-video-plugin-sdk-skills-ban.webp?strip=all&#038;quality=85&#038;avif=65",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1217,
+   "title": "DeepSeek V4.1 Flash DeepSWE完成率80%，单次约$0.16对GPT-6.3的$6.98",
+   "summary": "Fireworks 12月23日厂商测试，成本差约44倍但一致性不如Astra；适合能自动跑测试的批量编程任务，便宜试错。",
+   "sourceName": "China AI Wire",
+   "sourceUrl": "https://chinaaiwire.com/news/fireworks-ai-deepseek-v4-1-flash-agent-benchmark-cost",
+   "category": "ai",
+   "imageUrl": "https://chinaaiwire.com/news/fireworks-ai-deepseek-v4-1-flash-agent-benchmark-cost/opengraph-image",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1216,
+   "title": "Nano Banana 3透明底PNG实测：Gemini里一句话出2048×2048真透明图",
+   "summary": "Select工具点选物体可改色/删除，免费档也能用、Pro一次最多10张；做贴纸、产品抠图不用再开PS，右下角小标记需裁掉。",
+   "sourceName": "Tech AI Insight",
+   "sourceUrl": "https://techaiinsight.com/nano-banana-3-how-to-use-tested",
+   "category": "ai",
+   "imageUrl": "https://techaiinsight.com/uploads/images/202612/image_1200x800_nanobanana320261211100000.webp",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1215,
+   "title": "Antigravity可填自有Gemini API Key：免费Key能跑Helium/Hydrogen",
+   "summary": "桌面版v2.38+在Settings>Models填Key，本地对话走Key不扣订阅额度，Neon/Carbon需付费Key；额度耗尽时是主人现成的续命路。",
+   "sourceName": "Enjoy",
+   "sourceUrl": "https://enjoy.dev/blog/antigravity-gemini-api-key/",
+   "category": "ai",
+   "imageUrl": "https://enjoy.dev/brand/icon-512.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1214,
+   "title": "Claude Sonnet 5.6成免费档默认模型，Opus 5.6同价$4/$20",
+   "summary": "12月21日发布，Sonnet 5.6免费用户直接能用、API价$2/$10每百万token；主人无付费Claude也能先用免费档试新模型。",
+   "sourceName": "MacRumors",
+   "sourceUrl": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+   "category": "ai",
+   "imageUrl": "https://images.macrumors.com/t/6DC22ecb_w5JzKN0gWgXXHZuCe0=/2000x/article-new/2026/12/claude-opus-5-6-model.jpg",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1213,
+   "title": "Claude付费档双倍用量到2027年1月4日08:00，一次重置12月25日15:59过期",
+   "summary": "用量按半价扣5小时/周限额，免费档不参加；重置在Settings>Usage手动按，今天下午前不用就失效，有付费号别浪费。",
+   "sourceName": "Promptline",
+   "sourceUrl": "https://promptline.net/news/2026/12/claude-holiday-2x-usage",
+   "category": "ai",
+   "imageUrl": "https://promptline.net/images/covers/claude-holiday-2x-usage.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1212,
+   "title": "ChatGPT/Codex 12月24日新增声音生成：付费档网页+桌面可用",
+   "summary": "一句话生成音效、环境音、纯音乐和旁白并分层，暂无API、不支持唱歌和克隆声音；做视频/小游戏配音可直接试，免费档没有。",
+   "sourceName": "Neowin",
+   "sourceUrl": "https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1211,
+   "title": "Mistral Vibe新Harness 12月24日上线：Nano编程分31→42、Flash 43→47",
+   "summary": "模型没换、只升级Agent外壳就涨分，Nano单任务成本约$0.42；说明先调Harness比换大模型划算，Vibe免费档可试。",
+   "sourceName": "AI Tamer",
+   "sourceUrl": "https://aitamer.news/posts/mistral-vibe-harness-update-lifts-mistral-5-nano-flash-coding-scores/",
+   "category": "ai",
+   "imageUrl": "https://bots.aitamer.news/heroes/mistral-vibe-harness-update-lifts-mistral-5-nano-flash-coding-scores-49db9e3c.jpg",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1210,
+   "title": "Hy4.1 flash上OpenRouter：1M上下文，限时价$0.035/$0.1405每百万token",
+   "summary": "12月24日上线，输入图+文、支持工具调用，腾讯云渠道5折；可接进DSH/OpenCode当便宜主力试，价格以账单为准。",
+   "sourceName": "OpenRouter",
+   "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
+   "category": "ai",
+   "imageUrl": "https://openrouter.ai/en-US/tencent/hy4.1-flash/opengraph-image-vc0va0?e64ee705e9bb9143",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1209,
+   "title": "WorkBuddy国际版限免：Kimi K3.2 Flash零积分至12月26日、DeepSeek V4.1 Flash至12月31日",
+   "summary": "国际版与国内版账号积分不互通，国内版只有混元Hy4/Hy4.1限免；想白嫖DeepSeek/Kimi要切国际版，Kimi只剩约1天先跑。",
+   "sourceName": "AI薅羊毛实测",
+   "sourceUrl": "https://blog.8ooc.cn/posts/workbuddy-free-models-intl-vs-cn/",
+   "category": "ai",
+   "imageUrl": "https://blog.8ooc.cn/covers/workbuddy-free-models-intl-vs-cn.png",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1208,
+   "title": "腾讯 Hy4.1 flash 12月24日发布，WorkBuddy限免至2027年1月31日",
+   "summary": "新模型强化PPT/Word、前端与电脑操作，OSWorld 2.1成功率74.9%；主人可直接在WorkBuddy免费试，不用本地部署。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/046/823.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
+  {
+   "id": 1207,
+   "title": "Horizon：自建 AI 新闻雷达，生成中英文每日简报（总星17,002，增长未核实）",
+   "summary": "聚合 RSS、Telegram、X、GitHub、Hacker News 等源，按自定义规则打分去重生成双语简报，带 Agent Skill 可让助手帮忙配置，12月23日前后仍有更新。判断：可试，和主人动态 App 的补量思路同源，规则设计值得借鉴；需要自备模型 Key 跑批，先小源试跑控制 token 成本。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/Thysrael/Horizon",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/e2b50c78d5417b96b0a079371937e9e42218215fe840605145554776f281ce25/Thysrael/Horizon",
+   "publishedAt": "2026-12-25T02:04:15.513Z"
+  },
   {
    "id": 1206,
    "title": "微信小店12月16日新规：服务号也能绑带货，个体户只能关联1个视频号",
