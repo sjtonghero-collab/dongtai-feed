@@ -1,7 +1,417 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T02:06:27.401780Z",
+ "generatedAt": "2026-12-31T02:10:53.980949Z",
  "items": [
+  {
+   "id": 1493,
+   "title": "coreyhaines31/marketingskills：50多个营销技能包，文案、SEO、转化优化",
+   "summary": "总星69,905，当日+313，7天约+1,529。可单个挑选安装。判断：可试，挑copywriting/content-strategy几个装进DSH即可，整包偏营销团队别全装。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/4cb3e58f9bb5acb073ddeb77092a7c4be3b133cd71ac48f15c953c3457a165ef/coreyhaines31/marketingskills",
+   "publishedAt": "2026-12-31T02:10:01.053Z"
+  },
+  {
+   "id": 1492,
+   "title": "京沪联合约谈美团、淘宝闪购、京东外卖，承诺不强制自动跟价",
+   "summary": "12-29京沪市监局联合约谈三家外卖平台，三家承诺12项措施，包括不强制自动跟价、不得未经同意代登录商家后台。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/049/824.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1491,
+   "title": "元旦假期日均出入境预计236万人次，同比增7%",
+   "summary": "国家移民管理局预计元旦假期日均出入境236万人次，高峰在12-31晚与1月1日。",
+   "sourceName": "湖南政府英文网/新华社",
+   "sourceUrl": "http://www.engHunan.gov.cn/hneng/News/Text_News/202612/t20261230_34138072.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1490,
+   "title": "中国游客转赴韩国，韩国对华团体免签延至2027年底",
+   "summary": "2026年1–11月赴韩中国游客657万人次同比增29.1%，赴日约406万人次同比降53.7%；韩国对华团体免签延至2027-12-31。",
+   "sourceName": "Herald Business",
+   "sourceUrl": "https://biz.heraldcorp.com/article/10983582",
+   "category": "other",
+   "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/30/news-p.v1.20261230.53e0056f199a4da9be3a9f4438767e9d_P1.jpg",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1489,
+   "title": "荣耀畅玩90 Pro上架：8300mAh电池，2599元起",
+   "summary": "12月30日20:58上架：6.87英寸120Hz LCD、8300mAh电池、IP68/69/69K，6+256GB 2599元起，主打长续航耐用。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/050/022.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1488,
+   "title": "vivo预告Y700 Pro Max：12300mAh半固态电池，1月5日发布",
+   "summary": "12月30日预告，定档1月5日，主打12300mAh抗极寒蓝海电池、抗摔微晶玻璃与6年流畅，耐用机定位。",
+   "sourceName": "网易/IT之家",
+   "sourceUrl": "https://www.163.com/dy/article/LFCTB0OF0511B8LM.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1487,
+   "title": "vivo OriginOS 7第二批尝鲜：14款机型，12月31日推送10万名",
+   "summary": "第二批覆盖X90系列、S30、iQOO 11等14款，12-31推送10万名申请用户，1月1日起此前申请者统一收到。X200 Ultra不在本批名单里。",
+   "sourceName": "中关村在线",
+   "sourceUrl": "https://mobile.zol.com.cn/1290/12902644.html",
+   "category": "other",
+   "imageUrl": "https://doc-fd.zol-img.com.cn/t_s120x75/g8/M00/0C/07/ChMkLWsx-KWIS7t1AAD4C_IFeTMAAKwzANWkrAAAPgj346.jpg",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1486,
+   "title": "微信聊天记录云备份开测（iOS灰测），安卓与价格未公布",
+   "summary": "12月30日报道：微信iOS版灰测聊天记录云备份，加密上云、可选范围、每日自动备份，空间不足时图片视频换小版本。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/050/047.htm",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1485,
+   "title": "2027年汽车国补：燃油车退出，新能源直接新购最高补1.3万元",
+   "summary": "12月29日政策发布：新能源报废更新最高补2万元、置换最高1.5万元、直接新购最高1.3万元，燃油车退出中央补贴。",
+   "sourceName": "界面新闻",
+   "sourceUrl": "https://www.jiemian.com/article/15503504.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1484,
+   "title": "2027年手机国补退出全国统一补贴，深圳等四地地方补位最高1000元",
+   "summary": "2027年手机、冰箱、电视退出全国统一以旧换新补贴；深圳、包头、武汉光谷等地另有地方补贴，买机优惠看所在地政策。",
+   "sourceName": "新浪财经/时代周报",
+   "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxrrw9252070.shtml",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1483,
+   "title": "金饰克价一天降20元至约1060元/克，为年内低点",
+   "summary": "12-30多家金饰牌价约1060元/克、单日降约20元，较12月初每克降约100元，相关产品销量大增。",
+   "sourceName": "央视网/央视财经",
+   "sourceUrl": "https://jingji.cctv.cn/2026/12/31/ARTI4QUGXZ2nyvN0yVKy68Ot261231.shtml",
+   "category": "other",
+   "imageUrl": "https://p3.img.cntv.cn/photoAlbum/templet/common/DEPA1618991691963959/jingji.jpg",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1482,
+   "title": "油价连跌5天，人民币在岸收6.6626，现货金约3522美元",
+   "summary": "12月31日06:36：WTI收77.31美元/桶跌2.05%，布伦特87.08美元；在岸人民币兑美元6.6626、升96点。人民币偏强，海外订阅换汇相对友好。",
+   "sourceName": "新浪财经",
+   "sourceUrl": "https://finance.sina.cn/futuremarket/qsyw/2026-12-31/detail-inkfynvu1042016.d.html",
+   "category": "other",
+   "imageUrl": "https://n.sinaimg.cn/finance/crawl/293/w550h543/20261231/9bb1-75fb583f754f14bdd9381367d22b8d98.png",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1481,
+   "title": "Epic限时免费《蟹蟹寻宝奇遇》，领至12月31日深夜",
+   "summary": "12月31日08:00报道：《Another Crab's Treasure》Epic限时免费，类魂动作冒险、支持官方中文，领了永久入库，窗口到今晚。",
+   "sourceName": "中关村在线",
+   "sourceUrl": "https://game.zol.com.cn/1290/12909477.html",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1480,
+   "title": "肌酸与睡眠：小样本结论不一致，不建议当助眠剂",
+   "summary": "12月26日更新综述：肌酸主要价值仍是帮训练练得更狠，睡眠问题持续应就医，别指望它助眠。",
+   "sourceName": "Body Science Review",
+   "sourceUrl": "https://bodysciencereview.com/blog/creatine-sleep-recovery/",
+   "category": "other",
+   "imageUrl": "https://bodysciencereview.com/_astro/creatine_sleep_recovery.CfZ-M-R2.webp",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1479,
+   "title": "减脂期高蛋白越多越好吗？1.6/2.4/3.2g/kg对比无显著差异",
+   "summary": "抗阻训练者能量限制4周，1.6、2.4、3.2 g/kg三组瘦体重与股直肌厚度变化无显著组间差异。预印版，12月15日接受。",
+   "sourceName": "JSAMS",
+   "sourceUrl": "https://www.jsams.org/article/S1440-2440(26)00721-8/pdf",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1478,
+   "title": "大蒜批发价格指数：12月30日147.73点，近30日上涨2.1%",
+   "summary": "12-30大蒜批发价格指数147.73点，较12-29涨0.7%、较11-30涨2.1%，数据来自农业农村部。",
+   "sourceName": "同花顺/iFinD",
+   "sourceUrl": "https://field.10jqka.com.cn/20261230/c683437792.shtml",
+   "category": "other",
+   "imageUrl": "https://www.10jqka.com.cn/s.thsi.cn/cd/news-p-fe-app-news-flow-home/newsDetail/_next/static/media/og-logo.b0df97d2.png",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1477,
+   "title": "跨年夜青岛地铁延时运营：台东末车延至次日01:30",
+   "summary": "12月31日青岛地铁1、2、3、4、8号线及蓝谷/西海岸快线延时，台东末车延至次日01:30，五四广场多方向至01:00。",
+   "sourceName": "凤凰网青岛",
+   "sourceUrl": "https://qd.ifeng.com/c/8zFqWxN649V",
+   "category": "other",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_01/9495CAD7B9F114D13E849BC0867508F37A84FB4F_size1280_w1920_h1440.jpg",
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1476,
+   "title": "山东继续发布寒潮蓝色预警：1月1日早晨沿海最低-8至-6℃",
+   "summary": "12月31日07:34发布，寒潮持续至1月1日，沿海北风6～7级阵风8～9级。回金乡/送货按严寒和大风准备。",
+   "sourceName": "凤凰网山东",
+   "sourceUrl": "https://sd.ifeng.com/c/8zHcAXuSVA8",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1475,
+   "title": "元旦假期青岛天气：12月31日阵雪易结冰，1月1日最低-9至-6℃",
+   "summary": "青岛12-31下午到夜间阵雪、易积雪结冰，北风陆地5～6级阵风8级；1月1日最低-9～-6℃，2–3日回升。跨年出行防滑防风。",
+   "sourceName": "搜狐/信网",
+   "sourceUrl": "https://3g.k.sohu.com/t/n1095626236?serialId=293cfd6f8040acfbff6faceb230b0113&showType=&&display=",
+   "category": "other",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:09:27.578Z"
+  },
+  {
+   "id": 1474,
+   "title": "Claude假期用量只算一半，到1月4日08:00（北京时间）",
+   "summary": "活动期12月21日至1月3日PT，仍在有效期。Pro/Max/Ultra等订阅5小时与周限额消耗折半，API/Bedrock等通道不算；一次性重置已过期。",
+   "sourceName": "K8N",
+   "sourceUrl": "https://www.k8n.com/article/1434.html",
+   "category": "ai",
+   "imageUrl": "https://www.k8n.com/uploads/d6c2a246c4e4537747b441b0bb334a83.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1473,
+   "title": "国内个人AI助手对比：腾讯小元安卓版12月29日上线",
+   "summary": "12月30日发布/核实：小元iOS 12月25日、安卓12月29日。对比小元/小豆/千问Go!/JoyAI的邀请、免费额度与生态，千问Go!与JoyAI可先免费试，小元/小豆需邀请码。",
+   "sourceName": "allone.top",
+   "sourceUrl": "https://www.allone.top/guides/china-personal-ai-assistants",
+   "category": "ai",
+   "imageUrl": "https://www.allone.top/opengraph-image",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1472,
+   "title": "YapShelf：把ChatGPT/Claude/Gemini对话存成本地第二大脑，免费开源",
+   "summary": "Product Hunt今日榜，免费开源Chrome扩展，本地保存/搜索多家AI对话、加笔记，可经本地MCP让Claude/Cursor查旧答案。无账号无追踪。",
+   "sourceName": "Product Hunt",
+   "sourceUrl": "https://www.producthunt.com/products/yapshelf",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1471,
+   "title": "Ladybird浏览器首个Windows alpha可下载，自研引擎非Chromium套壳",
+   "summary": "12月30日发布2026.53.0，支持Windows 10+ x64。仍是alpha、无安全保证，只适合尝鲜，别登重要账号。",
+   "sourceName": "SiliconANGLE",
+   "sourceUrl": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/",
+   "category": "other",
+   "imageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ladybirdbrowser.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1470,
+   "title": "SpaceX被曝曾用Claude训练Grok，Anthropic投诉后切断",
+   "summary": "12月30日NYT报道、Reuters转述：称SpaceX工程师秘密用Anthropic模型训练Grok，上月投诉后切断相关访问。双方未立即回应，马斯克称用量微不足道。",
+   "sourceName": "Reuters",
+   "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1469,
+   "title": "Google确认Gemini 4两款模型代码圣诞期间被窃",
+   "summary": "12月29日Google确认并提交SEC披露：攻击者用员工凭证漏洞进云测试环境，窃取Gemini 4 Hydrogen/Carbon代码副本。官方称未见模型篡改及用户/训练数据被访问，权重是否被窃未说明。",
+   "sourceName": "钜亨网",
+   "sourceUrl": "https://news.cnyes.com/news/id/6709091",
+   "category": "ai",
+   "imageUrl": "https://news.cnyes.com/assets/images/og-image.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1468,
+   "title": "Anthropic CEO：新一年安全列最高优先，哪怕拖慢模型开发",
+   "summary": "北京时间12月31日报道其周三表态：称本周攻击未被入侵，1月再加大安全投入，支持把AI研发算力与安全里程碑挂钩立法。",
+   "sourceName": "凤凰网科技",
+   "sourceUrl": "https://tech.ifeng.com/c/8zIVQVTAaNw",
+   "category": "ai",
+   "imageUrl": "https://x0.ifengimg.com/ucms/2026_01/B1862C2ACC2075A7A1B044E3451E86DFBC499DA0_size901_w975_h549.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1467,
+   "title": "阶跃Step Code Desktop上线，打开可领限量免费Credits",
+   "summary": "近2天发布帖称打开桌面端领限量100M免费Credits、无需订阅。支持macOS/Windows、内置Step 5，主会话+子代理并行改文件，免费额度以客户端显示为准。",
+   "sourceName": "掘金沸点",
+   "sourceUrl": "https://juejin.cn/pin/7724567228180332594",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1466,
+   "title": "OpenClaw 2026.12.24发布：升级回滚不再丢聊天",
+   "summary": "12月30日发布，692个PR。失败回滚保留聊天与HEARTBEAT.md，插件安装先审查；旧同步插件接口2027年1月起移除，升级前看插件兼容。",
+   "sourceName": "News Cast",
+   "sourceUrl": "https://www.newscast.tech/openclaw-2026-12-24-release-rollback-projectid",
+   "category": "ai",
+   "imageUrl": "https://newscast.tech/img/openclaw-2026-12-24-release-rollback-projectid.jpg",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1465,
+   "title": "豆包工作上线「创作」入口，点选模板批量出图",
+   "summary": "12月30日上线，面向电商带货、社媒营销、品牌视觉，不用写复杂提示词，可选模型/比例/视频时长。对家族生意商品图可试，免费额度未公布。",
+   "sourceName": "网易订阅/上游新闻",
+   "sourceUrl": "https://www.163.com/dy/article/LFDBG2C6053469M5.html",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1464,
+   "title": "Antigravity年底再重置Gemini额度，周刷新时间不变",
+   "summary": "北京时间12月29日05:11宣布全体用户Gemini额度回满，原每周刷新照常，等于多送一份。适合年底赶任务时用。",
+   "sourceName": "Superbash",
+   "sourceUrl": "https://www.superbash.ai/reset-tracker/history/",
+   "category": "ai",
+   "imageUrl": "https://www.superbash.ai/og-default.svg",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1463,
+   "title": "Codex假期第5波额度重置已落地，称近期最后一次",
+   "summary": "12月30日09:37北京时间宣布启动，自动回满不用领，覆盖档位原帖未公布、以自己用量页为准。重置不与剩余额度叠加。",
+   "sourceName": "AI薅羊毛实测",
+   "sourceUrl": "https://blog.8ooc.cn/posts/quota-reset-monitor/",
+   "category": "ai",
+   "imageUrl": "https://blog.8ooc.cn/covers/quota-reset-monitor.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1462,
+   "title": "小米发布Xiaomi-Robotics-2通用机器人基座模型，计划开源+API",
+   "summary": "12月30日官宣，同一套权重未见环境完成200+开放任务，汽车工厂连续20小时折3294个料箱。数据为官方自报，未独立复现。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/049/685.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1461,
+   "title": "OpenBMB开源MiniCPM-o 5.5全双工全模态模型，Apache 2.0",
+   "summary": "12月29日开源权重，35B-A3B，边看视频边听边说边调工具、可中途打断。量化版约24GB，台式机本地跑门槛高，先用官方API/平台试。",
+   "sourceName": "GPUJournal",
+   "sourceUrl": "https://gpujournal.ai/story/openbmb-minicpm-o-5-5-open-weights-dec-29",
+   "category": "ai",
+   "imageUrl": "https://gpujournal.ai/assets/og-image.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1460,
+   "title": "阿里发布Qwen-Audio-4语音系列，TTS登顶Artificial Analysis",
+   "summary": "12月30日发布：Live全双工实时交互、TTS合成/声音复刻、ASR识别153种语言。Live API低至0.18元/分钟，支持语音编程中途改任务。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/049/674.htm",
+   "category": "ai",
+   "imageUrl": null,
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1459,
+   "title": "阿里发布Qwen-Image-3.5：连改上百轮不走样，最多融合10张参考图",
+   "summary": "12月30日发布，百炼/QwenCloud上线，1K输出$0.012/张。文生图、图生图、多轮编辑合一，原生透明背景PNG、多语言文字，权重未开放。",
+   "sourceName": "XiaoHu.AI",
+   "sourceUrl": "https://xiaohu.ai/article/qwen-image-3-5/",
+   "category": "ai",
+   "imageUrl": "https://pic.xiaohu.ai/jiedu-media/qwen-image-3-5/social/zh-07d27809c443.png",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1458,
+   "title": "MengTo/fil：本地AI创作画布，提示词/图片/文档连成节点串联多模型",
+   "summary": "总星338，12月30日增长+49。串联图像、视频、3D、代码与音频模型，内置编辑器和MCP。判断：可试，画布免费看，生成需自备API Key按量付费，不当免费主力。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/MengTo/fil",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/a2a7901305f3c3120b9a4d062ec0d021207434a7f19708c6d472cc595d292008/MengTo/fil",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1457,
+   "title": "xskysharma/1-wave：Android+Windows音乐播放器，无广告无账号",
+   "summary": "总星396，增长未核实。支持本地无损文件、下载、歌词、电台和YouTube Music等来源。判断：可试，Vivo和台式机都能装；在线曲库稳定性取决于网络与来源。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/xskysharma/1-wave",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1512918578/0437205c-98c6-47a5-89e9-ef156d766a5b",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1456,
+   "title": "thumanggors/cancut：Windows+Android免费视频剪辑器，无水印无账号",
+   "summary": "总星454，12月30日增长+141。多轨时间线、关键帧、本地字幕、去背景，文件留在本机。判断：可试，双端都合主人设备且免费；界面目前只有印尼语。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/thumanggors/cancut",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1514621812/e5218e4c-e2c2-4489-9e10-e5a4ece81bfb",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1455,
+   "title": "bubugx/lumo：本地优先AI工作台，手机跟进Agent进度和审批",
+   "summary": "总星976，增长未核实。支持MCP、Skills、插件与定时任务，有Windows版和Android预览。判断：可试，与DSH/Orca比手机跟进体验，不建议直接替换主力。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/bubugx/lumo",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/dd502fa75e2dd76d4b4cda34e00e4109f5c75d6b344daec3099dbad89e8ad6ce/bubugx/lumo",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1454,
+   "title": "NarYuki/Droidmony：在普通Android App内运行HarmonyOS 7，不用root",
+   "summary": "总星2,723，当日+99，12月28日创建、v0.2.0于12月29日发布。可装.hap应用，容器至少约13GB。判断：可试但谨慎，Vivo天玑平台不在最稳支持范围，围观或备用机试。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/NarYuki/Droidmony",
+   "category": "github",
+   "imageUrl": "https://repository-images.githubusercontent.com/1514814516/fbaace49-a1ca-45da-b2c4-624f87df5d69",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
+  {
+   "id": 1453,
+   "title": "thtbee/nectarlink：Android与Windows协同，通知/短信/剪贴板/文件/投屏集中到电脑",
+   "summary": "总星11,453，当日+137。本地直连、端到端加密、无账号无云端。判断：适合，正对Vivo+Windows台式机组合，免费开源；敏感权限默认关闭，逐项开启。",
+   "sourceName": "GitHub",
+   "sourceUrl": "https://github.com/thtbee/nectarlink",
+   "category": "github",
+   "imageUrl": "https://opengraph.githubassets.com/2120a861090d0857e64ead48ab7fe06cccde223c7c152100f40ab80a6561a5ec/thtbee/nectarlink",
+   "publishedAt": "2026-12-31T02:08:32.824Z"
+  },
   {
    "id": 1452,
    "title": "元旦假期出行预订冲刺：境内酒店预订预计增9%",
